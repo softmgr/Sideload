@@ -26,8 +26,8 @@
         {
           "version": "1.1.3",
           "buildVersion": "14",
-          "date": "2026-12-21T03:42:19Z",
-          "downloadURL": "https://github.com/softmgr/Sideload/releases/download/internal-v1.1.3/MFiles-Unsigned-internal.ipa",
+          "date": "2026-12-21T04:02:09Z",
+          "downloadURL": "https://github.com/softmgr/Sideload/releases/download/1.1.3/MFiles-Unsigned-internal.ipa",
           "size": 5418196,
           "sha256": "b8131d97421064061f856a74a3680d2e2d4fbc8a36aa5abd9512f98f019917ec",
           "minOSVersion": "14.0",
