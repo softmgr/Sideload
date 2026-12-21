@@ -1,0 +1,40 @@
+{
+  "name": "传送门 (MFiles) Public",
+  "identifier": "com.softmgr.mfiles.source.public",
+  "subtitle": "跨路由局域网文件与剪贴板互通（正式版）",
+  "description": "传送门 (MFiles) iOS Public 正式版软件源，兼容 AltStore / SideStore / Feather 及 LiveContainer。支持 iOS 14.0+。",
+  "iconURL": "https://softmgr.github.io/Sideload/assets/source.png",
+  "headerURL": "https://softmgr.github.io/Sideload/assets/header.png",
+  "sourceURL": "https://softmgr.github.io/Sideload/source-public.json",
+  "website": "https://github.com/softmgr/MFiles-Public",
+  "tintColor": "#0A84FF",
+  "featuredApps": [
+    "com.mfiles.transfer"
+  ],
+  "news": [],
+  "apps": [
+    {
+      "name": "传送门",
+      "bundleIdentifier": "com.mfiles.transfer",
+      "developerName": "softmgr",
+      "subtitle": "跨路由局域网文件与剪贴板互通",
+      "localizedDescription": "传送门 (MFiles) 正式版，支持 Windows / Android / iOS 跨路由加密互传文件与同步剪贴板，内置文件管理、回收站与传输历史。",
+      "iconURL": "https://softmgr.github.io/Sideload/assets/apps/mfiles-public.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.3",
+          "buildVersion": "14",
+          "date": "2026-12-21T03:42:19Z",
+          "downloadURL": "https://github.com/softmgr/MFiles-Public/releases/download/v1.1.3/MFiles-Unsigned-public.ipa",
+          "size": 5418193,
+          "sha256": "69f64a9859c8258e22ea5cc5955892ccca5e59f44590c14bc49e477e5083a506",
+          "minOSVersion": "14.0",
+          "localizedDescription": "Public 正式版 1.1.3（build 14）。兼容 iOS 14–27，支持 SideStore 与 LiveContainer 安装。",
+          "marketingVersion": "1.1.3"
+        }
+      ]
+    }
+  ]
+}
