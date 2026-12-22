@@ -7,13 +7,17 @@
   <style>
     body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 560px; margin: 48px auto; padding: 0 20px; color: #1c1c1e; }
     .card { border: 1px solid #e5e5ea; border-radius: 12px; padding: 16px; margin-bottom: 16px; }
+    .card h3 { margin: 0 0 8px; }
+    .desc { margin: 0 0 8px; font-size: 13px; color: #636366; }
     a.btn { display: inline-block; padding: 8px 14px; border-radius: 8px; text-decoration: none; color: #fff; margin-right: 8px; margin-top: 8px; font-size: 14px; }
     .pub { background: #0A84FF; }
     .int { background: #FF9500; }
+    .zc { background: #DB2C99; }
     code { display: block; background: #f2f2f7; padding: 8px; border-radius: 6px; word-break: break-all; font-size: 12px; margin-top: 8px; }
-    .footer { margin-top: 20px; font-size: 13px; color: #636366; word-break: break-all; }
+    .footer { margin-top: 24px; padding-top: 16px; border-top: 1px solid #e5e5ea; font-size: 13px; color: #636366; line-height: 1.7; word-break: break-all; }
     .footer a { color: #0A84FF; text-decoration: none; }
     .footer a:hover { text-decoration: underline; }
+    .copyright { margin-top: 8px; font-size: 12px; color: #8e8e93; word-break: normal; }
   </style>
 </head>
 <body>
@@ -24,8 +28,16 @@
     <a class="btn pub" href="sidestore://source?url=https://softmgr.github.io/Sideload/source-public.json">添加到 SideStore</a>
     <a class="btn pub" href="altstore://source?url=https://softmgr.github.io/Sideload/source-public.json">添加到 AltStore</a>
   </div>
-  <div class="footer">
-    Public 发布版：<a href="https://github.com/softmgr/MFiles-Public/releases" target="_blank" rel="noopener noreferrer">https://github.com/softmgr/MFiles-Public/releases</a>
+  <div class="card">
+    <h3>zContainer（第三方镜像源）</h3>
+    <p class="desc">同步自 getzeus.app（Zeus Team，基于 LiveContainer / AGPL）。</p>
+    <code>https://softmgr.github.io/Sideload/source-zcontainer.json</code>
+    <a class="btn zc" href="sidestore://source?url=https://softmgr.github.io/Sideload/source-zcontainer.json">添加到 SideStore</a>
+    <a class="btn zc" href="altstore://source?url=https://softmgr.github.io/Sideload/source-zcontainer.json">添加到 AltStore</a>
   </div>
+  <footer class="footer">
+    <div>Public 发布版：<a href="https://github.com/softmgr/MFiles-Public/releases" target="_blank" rel="noopener noreferrer">https://github.com/softmgr/MFiles-Public/releases</a></div>
+    <div class="copyright">© 2026 <a href="https://github.com/softmgr" target="_blank" rel="noopener noreferrer">softmgr</a>. 保留所有权利。第三方软件归各自原作者所有。</div>
+  </footer>
 </body>
 </html>
