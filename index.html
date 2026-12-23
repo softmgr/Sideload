@@ -11,49 +11,134 @@
     .desc { margin: 0 0 8px; font-size: 13px; color: #636366; }
     a.btn { display: inline-block; padding: 8px 14px; border-radius: 8px; text-decoration: none; color: #fff; margin-right: 8px; margin-top: 8px; font-size: 14px; }
     .pub { background: #0A84FF; }
-    .int { background: #FF9500; }
     .zc { background: #DB2C99; }
     .lc-std { background: #2563EB; }
     .lc-ult { background: #7C3AED; }
-    code { display: block; background: #f2f2f7; padding: 8px; border-radius: 6px; word-break: break-all; font-size: 12px; margin-top: 8px; }
-    .footer { margin-top: 24px; padding-top: 16px; border-top: 1px solid #e5e5ea; font-size: 13px; color: #636366; line-height: 1.7; word-break: break-all; }
+    .url-row { display: flex; align-items: stretch; gap: 8px; margin-top: 8px; }
+    .url-row code { flex: 1; min-width: 0; display: block; background: #f2f2f7; padding: 8px 10px; border-radius: 6px; word-break: break-all; font-size: 12px; line-height: 1.45; }
+    .copy-btn { flex-shrink: 0; min-width: 64px; padding: 0 10px; border: 1px solid #d1d1d6; border-radius: 6px; background: #fff; color: #1c1c1e; font-size: 13px; font-family: inherit; cursor: pointer; white-space: nowrap; transition: background 0.15s, border-color 0.15s, color 0.15s; }
+    .copy-btn:hover { background: #f2f2f7; }
+    .copy-btn:active { background: #e5e5ea; }
+    .copy-btn.copied { background: #34C759; border-color: #34C759; color: #fff; }
+    .copy-btn.failed { background: #FF3B30; border-color: #FF3B30; color: #fff; }
+    .footer { margin-top: 24px; padding-top: 16px; border-top: 1px solid #e5e5ea; font-size: 13px; color: #636366; line-height: 1.7; }
     .footer a { color: #0A84FF; text-decoration: none; }
     .footer a:hover { text-decoration: underline; }
-    .copyright { margin-top: 8px; font-size: 12px; color: #8e8e93; word-break: normal; }
+    .copyright { margin-top: 8px; font-size: 12px; color: #8e8e93; }
   </style>
 </head>
 <body>
   <h2>传送门 (MFiles) iOS 软件源</h2>
   <div class="card">
     <h3>传送门 Public 正式版</h3>
-    <code>https://softmgr.github.io/Sideload/source-public.json</code>
+    <div class="url-row">
+      <code>https://softmgr.github.io/Sideload/source-public.json</code>
+      <button type="button" class="copy-btn" aria-label="复制源地址">复制</button>
+    </div>
     <a class="btn pub" href="sidestore://source?url=https://softmgr.github.io/Sideload/source-public.json">添加到 SideStore</a>
     <a class="btn pub" href="altstore://source?url=https://softmgr.github.io/Sideload/source-public.json">添加到 AltStore</a>
   </div>
   <div class="card">
     <h3>zContainer（第三方镜像源）</h3>
     <p class="desc">同步自 getzeus.app（Zeus Team，基于 LiveContainer / AGPL）。</p>
-    <code>https://softmgr.github.io/Sideload/source-zcontainer.json</code>
+    <div class="url-row">
+      <code>https://softmgr.github.io/Sideload/source-zcontainer.json</code>
+      <button type="button" class="copy-btn" aria-label="复制源地址">复制</button>
+    </div>
     <a class="btn zc" href="sidestore://source?url=https://softmgr.github.io/Sideload/source-zcontainer.json">添加到 SideStore</a>
     <a class="btn zc" href="altstore://source?url=https://softmgr.github.io/Sideload/source-zcontainer.json">添加到 AltStore</a>
   </div>
   <div class="card">
     <h3>LiveContainer+SideStore（精简版）</h3>
     <p class="desc">内含 LinkPass888 版与 zContainer（均已移除小组件，源内两款可共存）。与「LiveContainer Ultimate（精简版）」源请二选一添加。</p>
-    <code>https://softmgr.github.io/Sideload/source-lc-sidestore-lite.json</code>
+    <div class="url-row">
+      <code>https://softmgr.github.io/Sideload/source-lc-sidestore-lite.json</code>
+      <button type="button" class="copy-btn" aria-label="复制源地址">复制</button>
+    </div>
     <a class="btn lc-std" href="sidestore://source?url=https://softmgr.github.io/Sideload/source-lc-sidestore-lite.json">添加到 SideStore</a>
     <a class="btn lc-std" href="altstore://source?url=https://softmgr.github.io/Sideload/source-lc-sidestore-lite.json">添加到 AltStore</a>
   </div>
   <div class="card">
     <h3>LiveContainer Ultimate（精简版）</h3>
     <p class="desc">内含 123huaiyy 主题版与 zContainer（均已移除小组件，源内两款可共存）。与「LiveContainer+SideStore（精简版）」源请二选一添加。</p>
-    <code>https://softmgr.github.io/Sideload/source-lc-ultimate-lite.json</code>
+    <div class="url-row">
+      <code>https://softmgr.github.io/Sideload/source-lc-ultimate-lite.json</code>
+      <button type="button" class="copy-btn" aria-label="复制源地址">复制</button>
+    </div>
     <a class="btn lc-ult" href="sidestore://source?url=https://softmgr.github.io/Sideload/source-lc-ultimate-lite.json">添加到 SideStore</a>
     <a class="btn lc-ult" href="altstore://source?url=https://softmgr.github.io/Sideload/source-lc-ultimate-lite.json">添加到 AltStore</a>
   </div>
   <footer class="footer">
-    <div>Public 发布版：<a href="https://github.com/softmgr/MFiles-Public/releases" target="_blank" rel="noopener noreferrer">https://github.com/softmgr/MFiles-Public/releases</a></div>
+    <div><a href="https://github.com/softmgr/MFiles-Public/releases" target="_blank" rel="noopener noreferrer">传送门 Public 发布页</a></div>
     <div class="copyright">© 2026 <a href="https://github.com/softmgr" target="_blank" rel="noopener noreferrer">softmgr</a>. 保留所有权利。第三方软件归各自原作者所有。</div>
   </footer>
+  <script>
+    (function () {
+      var timers = new WeakMap();
+
+      function fallbackCopy(text) {
+        var textarea = document.createElement("textarea");
+        textarea.value = text;
+        textarea.setAttribute("readonly", "");
+        textarea.style.position = "fixed";
+        textarea.style.top = "0";
+        textarea.style.left = "0";
+        textarea.style.width = "1px";
+        textarea.style.height = "1px";
+        textarea.style.opacity = "0";
+        textarea.style.border = "0";
+        textarea.style.padding = "0";
+        textarea.style.fontSize = "16px";
+        textarea.style.pointerEvents = "none";
+        document.body.appendChild(textarea);
+        textarea.focus();
+        textarea.select();
+        textarea.setSelectionRange(0, text.length);
+        var ok = false;
+        try {
+          ok = document.execCommand("copy");
+        } catch (e) {
+          ok = false;
+        }
+        document.body.removeChild(textarea);
+        return ok;
+      }
+
+      function copyText(text) {
+        if (navigator.clipboard && window.isSecureContext) {
+          return navigator.clipboard.writeText(text).then(
+            function () { return true; },
+            function () { return fallbackCopy(text); }
+          );
+        }
+        return Promise.resolve(fallbackCopy(text));
+      }
+
+      function showFeedback(btn, ok) {
+        clearTimeout(timers.get(btn));
+        btn.classList.remove("copied", "failed");
+        btn.textContent = ok ? "已复制" : "失败";
+        btn.classList.add(ok ? "copied" : "failed");
+        timers.set(
+          btn,
+          setTimeout(function () {
+            btn.textContent = "复制";
+            btn.classList.remove("copied", "failed");
+          }, 1800)
+        );
+      }
+
+      document.querySelectorAll(".copy-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var row = btn.closest(".url-row");
+          var codeEl = row ? row.querySelector("code") : null;
+          if (!codeEl) return;
+          copyText(codeEl.textContent.trim()).then(function (ok) {
+            showFeedback(btn, ok);
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
