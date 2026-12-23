@@ -1,0 +1,139 @@
+{
+  "name": "LiveContainer Ultimate 精简源",
+  "identifier": "io.github.softmgr.sideload.lc-ultimate-lite",
+  "subtitle": "123huaiyy 主题版 + zContainer",
+  "description": "收录 LiveContainer Ultimate (Lite) 与 zContainer (Lite)。\n【重要说明】LiveContainer+SideStore 与 LiveContainer Ultimate 的 Bundle ID 均为 com.kdt.livecontainer，二者只能二选一安装（后者会覆盖前者）。zContainer 使用独立 Bundle ID，可单独安装，也可在 10 个 App ID 额度内与前者之一共存。\n如需改用 LinkPass888 版，请订阅 source-lc-sidestore-lite.json。",
+  "website": "https://github.com/softmgr/Sideload",
+  "tintColor": "#7C3AED",
+  "iconURL": "https://softmgr.github.io/Sideload/icons/livecontainer-ultimate.png",
+  "featuredApps": [
+    "com.kdt.livecontainer",
+    "app.reiko.zcontainer"
+  ],
+  "apps": [
+    {
+      "name": "LiveContainer Ultimate (Lite)",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "123huaiyy",
+      "subtitle": "123huaiyy 主题版 · 与标准版二选一 · 预计 4 个 App ID",
+      "localizedDescription": "【安装提示】本应用与 LiveContainer+SideStore 共享 com.kdt.livecontainer，请二选一安装。\n\n上游项目：https://github.com/123huaiyy/LiveContainer-Ultimate\n精简状态：已移除 LiveWidgetExtension.appex\n保留插件：LaunchAppExtension.appex, LiveProcess.appex, ShareExtension.appex\n预计占用 App ID：4 个（含主程序与扩展）\nBundle ID：com.kdt.livecontainer\nSHA-256：fa0b54ac156a96746c93f2be878d9b6ede673eb796e8c1e26e7aa4484f82e089",
+      "iconURL": "https://softmgr.github.io/Sideload/icons/livecontainer-ultimate.png",
+      "tintColor": "#7C3AED",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.8.15",
+          "buildVersion": "3.8.15",
+          "date": "2026-12-23T12:53:19+08:00",
+          "localizedDescription": "已移除 LiveWidgetExtension.appex；保留插件：LaunchAppExtension.appex, LiveProcess.appex, ShareExtension.appex；预计占用 4 个 App ID。上游：https://github.com/123huaiyy/LiveContainer-Ultimate",
+          "downloadURL": "https://github.com/softmgr/Sideload/releases/download/livecontainer-lite-20261223/LiveContainer-SideStore-3.8.15-Ultimate-ThemeMod.ipa",
+          "size": 81337502,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSAlarmKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSAppleMusicUsageDescription": "The guest app is requesting for this permission.",
+          "NSBluetoothAlwaysUsageDescription": "The guest app is requesting for this permission.",
+          "NSBluetoothPeripheralUsageDescription": "The guest app is requesting for this permission.",
+          "NSCalendarsFullAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSCalendarsWriteOnlyAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSCameraUsageDescription": "The guest app is requesting for this permission.",
+          "NSContactsUsageDescription": "The guest app is requesting for this permission.",
+          "NSFaceIDUsageDescription": "The guest app is requesting for this permission.",
+          "NSFallDetectionUsageDescription": "The guest app is requesting for this permission.",
+          "NSGKFriendListUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthClinicalHealthRecordsShareUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthShareUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthUpdateUsageDescription": "The guest app is requesting for this permission.",
+          "NSHomeKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSIdentityUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocalNetworkUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationWhenInUseUsageDescription": "The guest app is requesting for this permission.",
+          "NSMicrophoneUsageDescription": "The guest app is requesting for this permission.",
+          "NSMotionUsageDescription": "The guest app is requesting for this permission.",
+          "NSNearbyInteractionAllowOnceUsageDescription": "The guest app is requesting for this permission.",
+          "NSNearbyInteractionUsageDescription": "The guest app is requesting for this permission.",
+          "NSPhotoLibraryAddUsageDescription": "The guest app is requesting for this permission.",
+          "NSPhotoLibraryUsageDescription": "The guest app is requesting for this permission.",
+          "NSRemindersFullAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSSensorKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSSiriUsageDescription": "The guest app is requesting for this permission.",
+          "NSSpeechRecognitionUsageDescription": "The guest app is requesting for this permission.",
+          "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
+        }
+      }
+    },
+    {
+      "name": "zContainer (Lite)",
+      "bundleIdentifier": "app.reiko.zcontainer",
+      "developerName": "getzeusapp",
+      "subtitle": "getzeusapp 分支 · 可单独安装或共存 · 预计 4 个 App ID",
+      "localizedDescription": "【安装提示】独立 Bundle ID，可单独安装，也可与 Ultimate 或 LiveContainer+SideStore 之一共存。\n\n上游项目：https://github.com/getzeusapp/LiveContainer\n精简状态：已移除 LiveWidgetExtension.appex\n保留插件：LaunchAppExtension.appex, LiveProcess.appex, ShareExtension.appex\n预计占用 App ID：4 个（含主程序与扩展）\nBundle ID：app.reiko.zcontainer\nSHA-256：125d04684b1e15f5a562f5a4bfa18d79451af22bec475034df2c7c8538b2283f",
+      "iconURL": "https://softmgr.github.io/Sideload/icons/zcontainer.png",
+      "tintColor": "#0D9488",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.0",
+          "buildVersion": "19",
+          "date": "2026-12-23T12:43:37+08:00",
+          "localizedDescription": "已移除 LiveWidgetExtension.appex；保留插件：LaunchAppExtension.appex, LiveProcess.appex, ShareExtension.appex；预计占用 4 个 App ID。上游：https://github.com/getzeusapp/LiveContainer",
+          "downloadURL": "https://github.com/softmgr/Sideload/releases/download/livecontainer-lite-20261223/zContainer-2.0-19.ipa",
+          "size": 55929904,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSAlarmKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSAppleMusicUsageDescription": "The guest app is requesting for this permission.",
+          "NSBluetoothAlwaysUsageDescription": "The guest app is requesting for this permission.",
+          "NSBluetoothPeripheralUsageDescription": "The guest app is requesting for this permission.",
+          "NSCalendarsFullAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSCalendarsWriteOnlyAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSCameraUsageDescription": "The guest app is requesting for this permission.",
+          "NSContactsUsageDescription": "The guest app is requesting for this permission.",
+          "NSFaceIDUsageDescription": "The guest app is requesting for this permission.",
+          "NSFallDetectionUsageDescription": "The guest app is requesting for this permission.",
+          "NSGKFriendListUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthClinicalHealthRecordsShareUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthShareUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthUpdateUsageDescription": "The guest app is requesting for this permission.",
+          "NSHomeKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSIdentityUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocalNetworkUsageDescription": "zContainer uses it to turn on JIT through LocalDevVPN. An app inside zContainer may be asking for it too.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationWhenInUseUsageDescription": "The guest app is requesting for this permission.",
+          "NSMicrophoneUsageDescription": "The guest app is requesting for this permission.",
+          "NSMotionUsageDescription": "The guest app is requesting for this permission.",
+          "NSNearbyInteractionAllowOnceUsageDescription": "The guest app is requesting for this permission.",
+          "NSNearbyInteractionUsageDescription": "The guest app is requesting for this permission.",
+          "NSPhotoLibraryAddUsageDescription": "The guest app is requesting for this permission.",
+          "NSPhotoLibraryUsageDescription": "The guest app is requesting for this permission.",
+          "NSRemindersFullAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSSensorKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSSiriUsageDescription": "The guest app is requesting for this permission.",
+          "NSSpeechRecognitionUsageDescription": "The guest app is requesting for this permission.",
+          "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
+        }
+      }
+    }
+  ],
+  "news": [
+    {
+      "title": "精简版安装说明（livecontainer-lite-20261223）",
+      "identifier": "news-io.github.softmgr.sideload.lc-ultimate-lite-livecontainer-lite-20261223",
+      "caption": "本源为 Ultimate 主题版组合（与 LinkPass888 版二选一）；zContainer 可单独安装或共存。",
+      "date": "2026-12-23T13:18:32+08:00",
+      "tintColor": "#7C3AED",
+      "notify": false
+    }
+  ]
+}
