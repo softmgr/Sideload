@@ -1,4 +1,4 @@
-# 传送门 (MFiles) iOS 软件源
+# 传送门 (MFiles) 软件源
 
 托管 **传送门 (MFiles)** 正式版，并精选收录部分 iOS 侧载软件源（兼容 **SideStore**、**AltStore** 及其他支持同类 JSON 格式的工具，如 **BariStore**；部分应用亦支持通过 **TrollStore** 直接安装）。
 
