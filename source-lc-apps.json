@@ -37,7 +37,7 @@
       "name": "APP降级",
       "bundleIdentifier": "com.pxx917144686.App",
       "developerName": "pxx917144686",
-      "localizedDescription": "系统版本要求：iOS 17.0+\nAppStore多区账号切换、IPA降级/提取与签名助手",
+      "localizedDescription": "系统版本要求：iOS 17.0+\n多区账号切换、IPA降级/提取与签名助手",
       "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/pxx917144686-app.png",
       "tintColor": "#007AFF",
       "category": "other",
@@ -57,7 +57,7 @@
           "sha256": "947369803f6e054091e3dcfc159c72c2d038757406b3197599190bb71aac2d54"
         }
       ],
-      "subtitle": "AppStore多区账号切换、IPA降级/提取与签名助手"
+      "subtitle": "多区账号切换、IPA降级/提取与签名助手"
     },
     {
       "name": "哔哩哔哩",
