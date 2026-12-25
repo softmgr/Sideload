@@ -17,7 +17,6 @@
       "category": "other",
       "version": "1.1.3",
       "versionDate": "2026-12-13T12:27:27Z",
-      "versionDescription": "新增 断点续传：当文件名和文件内容完全相同时续传文件。\n修复 iOS/安卓 在连续删除文件时相关的 BUG。\n优化 iOS/安卓 后台保活逻辑。\n修复已知的 BUG。",
       "downloadURL": "https://github.com/softmgr/MFiles-Public/releases/download/1.1.3/MFiles-Unsigned-public.ipa",
       "size": 5418193,
       "versions": [
@@ -44,7 +43,6 @@
       "category": "other",
       "version": "3.3.1",
       "versionDate": "2026-12-24T08:52:22Z",
-      "versionDescription": "1.修改：修改一些内容",
       "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
       "size": 70117452,
       "versions": [
@@ -71,7 +69,6 @@
       "category": "other",
       "version": "8.89.0",
       "versionDate": "2026-11-19T07:47:01Z",
-      "versionDescription": "功能\n- 重构插件设置页面，从b站设置页面右上角的「插件」按钮进入\n- 增加搜索选项\n- 增加直播间观看人数选项\n- 增加直播收入面板选项\n- 增加[首页-标签]选项\n- 移除[我的-联系客服]\n- 移除[搜索-热搜]\n- 移除[直播-运营添加的广告，比如仰望汽车直播]\n- 移除[首页-推荐-图文]\n- 移除[首页-推荐-漫画卡片]",
       "downloadURL": "https://github.com/TouchFriend/BiliBiliMApp/releases/download/3.2.0/BiliBiliMApp_8.89.0.v3.2.0.ipa",
       "size": 283797631,
       "versions": [
@@ -98,7 +95,6 @@
       "category": "other",
       "version": "1.0",
       "versionDate": "2026-12-02T03:48:31Z",
-      "versionDescription": "CatLoc 1.0（Build 7），最低支持 iOS 18.0。\n\n- 支持外设直连和虚拟定位。\n- 新增首页「关于」入口，可再次打开使用说明并访问 GitHub 项目。\n- 主应用和隧道扩展的版本号及构建号已统一。\n\n附件为未签名 IPA，包含外设直连所需的 MFi 资源。安装前需要签名。\n\n2026-12-25 更新\n- 此版本不上传 testflight，请需要 WLOC MITM 的自签。\n- 新增 MITM 定位。在首页或设置中切换到「MITM」，选点后点击「开始 MITM 定位」。会话期间可更新目标坐标，选择路线时会以路线起点作为定点目标。\n- MITM 模式需要 iPhone 真机及支持 Packet Tunnel Provider 的签名，会占用系统 VPN。可在设置的「MITM 本机代理」中查看兼容性和隧道状态。\n\n下载新版未签名 IPA（CatLoc-Unsigned-20261225.ipa）",
       "downloadURL": "https://github.com/iiranlin/CatLoc/releases/download/v1.0.0-build.7/CatLoc-1.0-7-unsigned.ipa",
       "size": 3606183,
       "versions": [
@@ -125,7 +121,6 @@
       "category": "other",
       "version": "3.2.0",
       "versionDate": "2026-12-24T15:18:04Z",
-      "versionDescription": "DouDuo 3.2.0\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n- 电视遥控器：手机控制整个电视，一键打开抖多 TV；能看到电视正在放哪条，可以点赞、收藏、转发\n- 安装到电视：同一个 Wi‑Fi 下，把抖多 TV、果多 TV 直接装进安卓电视或盒子\n- 电视桌面和电视壁纸：给电视装 Aerial 桌面（随时能恢复），把手机里的图片、视频或抖音链接设成电视壁纸\n- 壁纸广场：浏览大家分享的电视壁纸，一键传到电视，也能下载到相册；上传可匿名\n- 转发面板可以直接「设为电视壁纸」或「发到壁纸广场」\n- 视频弹幕显示官方表情，输入条加了表情面板\n\n优化\n- 设置归成几类，点进去再看；「更多」里加了壁纸广场入口\n\n修复\n- 登录被抖音作废时会提示重新登录\n- 概念模式：右侧按钮让开时间和电量，胶囊不会过大\n- 评论面板开合时，右侧按钮不再压在面板上\n\n使用前要知道\n- 安装到电视、电视桌面和壁纸，需要先在电视上打开 ADB 调试\n- 抖音链接类壁纸由手机直接向抖音读取，作者删除或设为私密后就看不了\n- 壁纸广场的内容可以举报，侵权举报会先隐藏再复核\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。官网 oneduo.app 是长期固定入口。",
       "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.2.0/DouDuo-3.2.0-unsigned.ipa",
       "size": 25280361,
       "versions": [
@@ -152,7 +147,6 @@
       "category": "other",
       "version": "1.2.4",
       "versionDate": "2026-12-22T17:32:00Z",
-      "versionDescription": "English | 简体中文\n\nBuild 12230121.\n\nFixed\n\n- Fixed MobileGestalt token acquisition failing on iOS 27.3.1 after the App Group container path switches to another UUID.\n- Improved LiveContainer handling: safely supports an additional empty App Group on iOS 27.3+ while active and protected containers remain blocked.\n- Removed the ineffective legacy fallback after iOS 27.3+ race failures.",
       "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
       "size": 7142403,
       "versions": [
@@ -179,7 +173,6 @@
       "category": "other",
       "version": "2.6.0",
       "versionDate": "2026-12-24T14:35:38Z",
-      "versionDescription": "更新说明\n增加账号订阅功能查看订阅记录；\n修复一些已知bug",
       "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.6.0/iPadn-2.6.0.ipa",
       "size": 69736731,
       "versions": [
@@ -206,7 +199,6 @@
       "category": "other",
       "version": "1.1.0",
       "versionDate": "2026-12-10T12:20:10Z",
-      "versionDescription": "- Anti-Reselling & Disclaimer: Added clear anti-reselling notices and legal disclaimers.\n- Fixed Plaintext MFi-v3 Credential Exposure in IPA: Removed plaintext MFi/ files from the .ipa bundle and switched to encrypted embedded credential protection.\n- Comprehensive AI-Assisted UI & UX Polish: Refined the UI and interaction experience across all screens with AI assistance for a cleaner interface and smoother, friendlier interactions.\n- Anti-Snapback & Background Keep-Alive Enhancements: Eliminated void-fix gaps during live updates and soft reconnects, added high-authority distant NMEA output, smooth micro-drift, CLBackgroundActivitySession authorization guards, and expanded gs-loc anti-snapback rules.\n- Copy & Localization Refinements: Polished user-facing copy across all 6 languages into clear, plain guidance and added Settings navigation hints to the PiP refresh overlay.",
       "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
       "size": 6845016,
       "versions": [
@@ -233,7 +225,6 @@
       "category": "other",
       "version": "2.3.0",
       "versionDate": "2026-03-12T08:39:59Z",
-      "versionDescription": "- 优化增加各种问题",
       "downloadURL": "https://github.com/Mac-XK/KMusic/releases/download/%E6%AD%8C%E4%B8%80%E5%88%802.3.0/_2.3.0_22.2.ipa",
       "size": 3836900,
       "versions": [
@@ -260,7 +251,6 @@
       "category": "other",
       "version": "0.4.2",
       "versionDate": "2026-12-12T09:20:32Z",
-      "versionDescription": "Fixed\n\n- AutoMix: with smart transitions on, back-to-back tracks from the same album played in order hand over gapless instead of being crossfaded, so albums made to flow from one track into the next play as intended (#263).\n\n修复\n\n- AutoMix：开着智能过渡时，同一张专辑里按顺序相邻的两首歌改为无缝衔接，不再交叉淡入，前后连成一体的专辑能按原样听完（#263）。",
       "downloadURL": "https://github.com/missuo/kumone/releases/download/v0.4.2/Kumone-iOS-0.4.2.ipa",
       "size": 4772249,
       "versions": [
@@ -287,7 +277,6 @@
       "category": "other",
       "version": "1.0.80",
       "versionDate": "2026-12-16T09:35:29Z",
-      "versionDescription": "新功能\n\n- 首页 ASMR 频道（默认不显示，在 设置 › 外观与布局 › 导航布局 › 首页频道 里添加）：\n  - 顶上是「全部收听」「随机」「定时关闭」和频道内搜索（搜 UP 主、触发音）；定时关闭开着时按钮上显示剩余时间。\n  - 按触发音分类：推荐、助眠、耳语、敲击、口腔音、采耳、按摩、翻书、心跳、情景、白噪音；可按综合、最多播放、最新发布、最多收藏排序，按时长筛选。\n  - 自动去掉和 ASMR 无关的视频（游戏实况、翻唱、测评之类），充电专属（只能试听）的不显示。\n  - 点一下视频，就以听视频的方式从这一条开始连着听当前列表，锁屏也不停；正在听的那条封面角上显示「收听中」。长按或 ⋮ 菜单里可以「看视频」「加入待播」。\n  - iPad 和 iPhone Duo 展开时按首页推荐那样的卡片排列。\n\n改进\n\n- 听视频起播更快：从头播时音频的索引和开头一次取回；在 Wi-Fi 下会预先取好前后各一个，切过去基本不用等（走流量、低数据模式不预取）。手机 Wi-Fi 实测点下到出声：视频页切听视频约 0.6–0.9 秒，自动连播到下一 P 约 0.5 秒。\n- 视频页播放器下面那排按钮换成官方的图标：字幕是「CC」框（开着字幕时是实心的），全屏是四角框，播放/暂停也换成官方那套。\n- iPhone Duo 展开竖着拿时，视频页（含番剧）收起状态栏，画面和弹幕顶到屏幕最上面，不再空着一条黑带。\n\n修复\n\n- 下拉刷新拉得远一点时，列表会上下抽一下（各个列表页都有）；刷新很快就回来时，收回刷新图标那一下也会跳。\n- 1.0.79 起在 App 里看视频时灵动岛一直显示正在播放：撤回了「前台播放也登记到控制中心和锁屏」，改回 1.0.78 的样子（开着后台播放离开 App 后才出现）。1.0.79 说明里关于杜比全景声空间音频（GitHub #55）的那条推测也随之作废。\n- 系统内核播放时，视频需要转码的情况下偶发的闪退。这是偶发问题，本机没能再次复现，是按崩溃日志做的修复。\n- 听视频页点「下一首」时，偶尔整个页面会收起来。\n\n附件为未签名 IPA，需要自行签名安装。LiLite-source.json 可在 AltStore Classic 和 SideStore 中订阅更新。",
       "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.80/LiLite-1.0.80-unsigned.ipa",
       "size": 40195621,
       "versions": [
@@ -314,7 +303,6 @@
       "category": "other",
       "version": "1.0.6",
       "versionDate": "2026-12-22T03:49:57Z",
-      "versionDescription": "增强微博和小红书稳定性",
       "downloadURL": "https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.6/LiquidGlassHelper-1.0.6.ipa",
       "size": 1959221,
       "versions": [
@@ -341,7 +329,6 @@
       "category": "other",
       "version": "0.1.0",
       "versionDate": "2026-12-06T01:48:29Z",
-      "versionDescription": "Changes\n\n- Show live device-wide used RAM and CPU usage in the process list.\n- Add an app icon and refine the process monitor interface.\n\nThe IPA targets iOS 26.0 or later and requires signing before installation.",
       "downloadURL": "https://github.com/abooodix0/SysMetricMeasurement/releases/download/v0.1.0/MetricMeasurement-v0.1.0.ipa",
       "size": 1333733,
       "versions": [
@@ -368,7 +355,6 @@
       "category": "other",
       "version": "1.13.0",
       "versionDate": "2026-12-17T15:44:58Z",
-      "versionDescription": "New\n\n- Switch off the parts of the interface you don't use. Settings → Appearance → Interface has a switch each for the category chips on Home, the row of channels over Subscriptions, the new video dots, and the channel avatars next to videos. All of them cost extra requests, so on an older device turning them off makes the app noticeably lighter. Everything is on by default.\n- More room on the watch screen. The bar with the title is gone, since the title is right under the video anyway. The arrow that collapses the player sits on the video with the other controls now, and swiping down works as before.\n- Hide rows you don't want on Home (#122). Hold a category at the top of Home and choose \"Hide this shelf\"; this works for the standard ones such as Sports and News too. To bring one back, open Settings → Appearance → Hidden shelves.\n- Downloads play one after another (#120). Open one from the Downloads list and the rest queue up behind it in the same order, with or without a connection.\n- Choose the subtitle size (#131). The default is in Settings → Playback, and the CC menu in the player changes it for the current video only.\n- Auto-translated subtitles (#133). The CC menu has an \"Auto-translate\" row with the languages YouTube offers. YouTube does the translating and sometimes refuses; the app tells you when that happens.\n- Arabic, with the whole interface running right to left (#132). If you speak it and something reads wrong, please open an issue.\n\nFixes\n\n- The picture no longer freezes while the sound plays on (#111). The player could be handed the same piece of video twice, and now it takes only the piece it asked for.\n- Fewer videos cut out after about a minute. YouTube limits some of the anonymous ids it gives the app, which showed up most often right after installing. The app now asks for a new id before it falls back to another video source.\n- Opening a video no longer freezes the screen for the first seconds (#127). Playback goes first, and likes and comments load after it.\n- The speed you picked stays after a pause or an interruption (#126). It used to drop back to normal.\n- Lists stay where you left them after fullscreen or rotation (#129).\n- A channel leaves Subscriptions as soon as you unsubscribe (#130).\n- The description opens as text again, not as the word \"...more\" (#134).\n- Channel avatars, \"Not interested\" and \"Don't recommend channel\" are back on Home (#135).\n- The clock and battery are readable on the launch screen on iOS 12 (#142).\n- Subtitles from the previous video no longer show over the next one.\n- A video opened from a link without signing in shows its title, views and date.\n- Comments open wherever you tap the preview. Taps on the comment text itself used to do nothing.\n\nAlso\n\n- The server that the TV video source relies on kept restarting from December 14 to 17, which made some videos slow to start or fail. That is fixed for every version, so there is nothing to update for it.",
       "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.13.0/Opaline_1.13.0.ipa",
       "size": 6760457,
       "versions": [
@@ -395,7 +381,6 @@
       "category": "other",
       "version": "1.8.32",
       "versionDate": "2026-12-19T12:08:32Z",
-      "versionDescription": "如果进去是浏览器, 在当前页面找密码输入到地址栏回车\n\n更新内容: 图片超分, 设置里找, 修复了patreon发电, 阅读器中的菜单变得丰富\n\n发电功能已经恢复,  订单有一小时到几天延迟\n用爱发电 限时活动, 填写推荐人, 双方多拿时长.\n\n若在软件里点了“网络加速”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\n\nThe author will not publish this software’s source code or build artifacts through any channel other than GitHub. This project is provided solely for programming communication and learning purposes. Please comply with all applicable laws and regulations in your jurisdiction. The author assumes no responsibility for any actions or consequences arising from your downloading, using, or distributing the source code or build artifacts of this project; any resulting legal disputes or liabilities shall be borne solely by you.\n\n作者不会在 GitHub 以外的任何渠道发布本软件的源代码或构建产物。本项目仅用于编程交流与学习之目的。请您遵守所在地适用的法律法规。对于您下载、使用、传播本项目源代码或构建产物所引发的任何行为与后果，作者不承担任何责任；由此产生的任何法律纠纷或责任均由您自行承担。\n\n作者は、GitHub 以外のいかなる手段でも本ソフトウェアのソースコードまたはビルド成果物を公開しません。本プロジェクトは、プログラミングに関する交流および学習目的のみに提供されます。居住地域で適用される法令を遵守してください。本プロジェクトのソースコードまたはビルド成果物のダウンロード、使用、配布等に起因する一切の行為および結果について、作者は責任を負いません。これにより生じたいかなる法的紛争または責任も、利用者ご自身が負担するものとします。\n\n작성자는 GitHub 이외의 어떠한 경로로도 본 소프트웨어의 소스 코드 및 빌드 산출물을 배포하지 않습니다. 본 프로젝트는 프로그래밍 교류 및 학습 목적에 한하여 제공됩니다. 거주 지역의 관련 법률 및 규정을 준수하시기 바랍니다. 본 프로젝트의 소스 코드 또는 빌드 산출물을 다운로드, 사용, 배포하는 행위로 인해 발생하는 모든 행위 및 결과에 대해 작성자는 어떠한 책임도 지지 않으며, 이로 인해 발생하는 모든 법적 분쟁 및 책임은 전적으로 사용자 본인에게 있습니다.\n\nEl autor no publicará el código fuente ni los artefactos de compilación de este software por ningún canal distinto de GitHub. Este proyecto se proporciona únicamente con fines de comunicación y aprendizaje de programación. Cumpla las leyes y normativas aplicables en su jurisdicción. El autor no asume responsabilidad alguna por las acciones o consecuencias derivadas de la descarga, uso o distribución del código fuente o de los artefactos de compilación de este proyecto; cualquier disputa o responsabilidad legal resultante será asumida exclusivamente por usted.\n\nL’auteur ne publiera pas le code source ni les artefacts de compilation de ce logiciel par un autre canal que GitHub. Ce projet est fourni uniquement à des fins d’échange et d’apprentissage en programmation. Veuillez respecter les lois et réglementations applicables dans votre juridiction. L’auteur décline toute responsabilité quant aux actes ou conséquences résultant du téléchargement, de l’utilisation ou de la diffusion du code source ou des artefacts de compilation de ce projet ; tout litige ou toute responsabilité juridique en découlant sera entièrement à votre charge.\n\npk://start\n\nPlease enter the above content into the application. / 请输入以上内容进入应用程序 / アプリケーションに入るには、上記の内容を入力してください。 / 애플리케이션에 들어가려면 위 내용을 입력하세요. / Para entrar en la aplicación, introduzca el contenido anterior. / Pour accéder à l’application, veuillez saisir le contenu ci-dessus.\n\n点击版本号7次注册\n\nSupport & contribute / 支持和发电 / 支援と応援 / 지원 및 후원 / Apoyar y contribuir / Soutenir et contribuer\n\n- Method 2：PATREON\n  - SETP 1:  Join / 入会 / 入会する / 가입 / Unirse / Adhérer\n  - STEP 2: Link / 绑定 / 連携 / 연결 / Vincular / Lier\n  - TIPS: (There may be up to a 1-hour delay. If it shows that you haven't contributed, refresh after a while. After that, it will renew automatically.) If the app cannot be opened automatically, please find the entry at the very bottom of the lightning icon section inside the app. If you have any issues, please open an issue in time. / （可能有最多1小时延迟，如果显示没有发电过一会儿要刷一下，之后就是自动续期了）。若无法自动打开APP，请到软件内闪电图标最下方寻找入口。有问题及时提出issue。 / （最大で1時間程度の遅延が発生する場合があります。発電していないと表示される場合は、しばらくしてから更新してください。その後は自動更新になります。）自動的にアプリを開けない場合は、アプリ内の稲妻アイコンの一番下にある入口をご確認ください。問題があれば、早めに Issue を作成してください。 / (최대 1시간 정도 지연될 수 있습니다. 발전한 적이 없다고 표시되면 잠시 후 새로고침해 보세요. 이후에는 자동 갱신됩니다.) 앱이 자동으로 열리지 않으면, 앱 내 번개 아이콘 섹션의 맨 아래에서 입구를 찾아주세요. 문제가 있으면 즉시 이슈를 등록해 주세요. / (Puede haber un retraso de hasta 1 hora. Si aparece que no has contribuido, actualiza después de un rato. Después, se renovará automáticamente.) Si la app no se abre automáticamente, busca la entrada al final de la sección del icono de rayo dentro de la app. Si tienes algún problema, abre un issue a tiempo. / (Il peut y avoir jusqu’à 1 heure de délai. Si l’application indique que vous n’avez pas contribué, actualisez après un moment. Ensuite, le renouvellement sera automatique.) Si l’application ne peut pas s’ouvrir automatiquement, veuillez chercher l’entrée tout en bas de la section de l’icône éclair dans l’application. En cas de problème, veuillez ouvrir une issue rapidement.\n- METHOD 3：Play chat games / 通过聊天游戏 / チャットゲームで遊ぶ / 채팅 게임으로 즐기기 / Jugar a juegos de chat / Jouer à des jeux de chat",
       "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.32/pikapika-v1.8.32-ios_nosign-flutter_3.38.4.ipa",
       "size": 22241531,
       "versions": [
@@ -422,7 +407,6 @@
       "category": "other",
       "version": "2.2.1",
       "versionDate": "2026-11-14T08:11:53Z",
-      "versionDescription": "支持管理粉丝勋章\n支持进入直播间自动佩戴对应粉丝牌，默认关\n动态支持查看全文 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3420#issuecomment-6716986635\n支持更新已缓存视频的合集信息\n支持缓存/更新视频字幕、分段信息、音量均衡信息\n支持桌面端推荐 #3463 by @liaolon\n直播画中画、媒体通知添加刷新、弹幕显示按钮\n直播支持上报心跳、观看直播增加亲密度 #2073\n楼中楼评论支持线程式显示、保存评论链 #3351 by @My-Responsitories\n\n修复 bug\n修复音视频音频焦点问题 #2702\n修复部分视频评论显示不全 #3504\n修复私信失效卡片显示 #3481 by @HChaZZY\n修复动态详情页刷新指示器 #3477 by @PYH0809\n修复 iOS 登录验证码验证 #3484 by @ngbyspy\n修复 iOS 直播全屏底部边距 #3499 by @freejool\n修复 #3553 by @Tobiichi-Origuchi\n修复乐播旧控制地址导致的投屏失败 #3507 by @TG-Twilight\n修复 niri 退出画中画导致鼠标操作异常 #3471 by @Tobiichi-Origuchi\n修复播放器音量超过 100% 后的削波失真 #3448 by @No-World co-by @My-Responsitories",
       "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
       "size": 25053075,
       "versions": [
@@ -449,7 +433,6 @@
       "category": "other",
       "version": "2.1.0",
       "versionDate": "2026-12-17T08:21:38Z",
-      "versionDescription": "相对上游 frs0n/placard v2.0.3 的改动：\n\n- 新增 hotd0g 漏洞后端，与 worse_query 二选一，首页齿轮进入设置切换\n- 支持导入 blobswap 的 hotd0g 令牌（粘贴或剪贴板），已覆盖路径可跳过 hotd0g 链路\n- 软件支持版本：iOS/iPadOS 18.0 – 27.3（hotd0g 15.0 – 27.3，worse_query 26.0 – 27.2）\n\nChanges relative to upstream frs0n/placard v2.0.3:\n\n- Added the hotd0g backend alongside worse_query, switchable in Settings from the home gear\n- Import blobswap hotd0g tokens (paste or clipboard) to skip the hotd0g chain on covered paths\n- Supported versions: iOS/iPadOS 18.0 – 27.3 (hotd0g 15.0 – 27.3, worse_query 26.0 – 27.2)",
       "downloadURL": "https://github.com/LinkPass888/placard/releases/download/v2.1.0/placard-v2.1.0-unsigned.ipa",
       "size": 4168095,
       "versions": [
@@ -476,7 +459,6 @@
       "category": "other",
       "version": "3.1.19",
       "versionDate": "2026-10-10T04:32:55Z",
-      "versionDescription": "纯粹直播 v3.1.19\n版本  下载地址\nTV版  pure_live_TV\nWindows/macOS/Android/iOS版  pure_live\n🖥️ Windows 版\n- Portable ZIP：解压即用，无需安装\n- EXE 安装包：适合所有用户\n- MSIX 包：现代应用格式，支持干净卸载\n- 适配：Windows 10/11 x64\n🍎 macOS 版\n- macOS 桌面版\n- Universal：Apple Silicon + Intel\n- ZIP / DMG\n📱 Android 版\n- Android 8.0+（API 26，FFmpegKit 录制依赖要求）\n- ARM64-v8a\n- ARMv7\n- x86_64\n- 统一 SHA256 校验文件：ANDROID_SHA256SUM.txt\n🐧 Linux 版\n- Linux x64\n- DEB 安装包：适合 Debian/Ubuntu 及其衍生发行版\n- Portable ZIP / tar.gz：解压即用，无需安装\n🍎 iOS 版\n- unsigned iOS device application\n- TrollStore / ad-hoc IPA\n- ARM64\n🔧 Build Metadata\nBUILD_METADATA.json\n📝 本次更新\nversion: 3.1.19\n版本更新：\n- 修复部分bug",
       "downloadURL": "https://github.com/liuchuancong/pure_live/releases/download/v3.1.19/PureLive-3.1.19-4108-ios-arm64-trollstore.ipa",
       "size": 66858114,
       "versions": [
@@ -503,14 +485,13 @@
       "category": "other",
       "version": "1.0.7",
       "versionDate": "2026-12-25T07:49:18Z",
-      "versionDescription": "## Reloc v1.0.7\n\n### 更新\n- **内部地图方向箭头跟随**：Apple 地图与自绘瓦片地图（OSM / ArcGIS / 卫星）在轨迹模拟、虚拟摇杆及中段起跑预览时自动切换为可旋转方向箭头标点，实时随轨迹前进航向旋转（Apple 地图双指旋转视角时同步保持方向锁定）。\n- **手绘轨迹支持续画与分段撤销：单指画完一节后支持保留绘图态，双指平移或缩放地图后可从蓝色终点磁吸续接下一节（靠近最初绿色起点松手自动闭合绕圈），退出绘图后也提供独立「续画」入口，撤销升级为最多 20 层分段撤销栈。\n- **轨迹模拟自由调节配速**：步行与跑步模式下支持按配速（步进 5s/km）直接滑动及 - / + 微调；点击配速或速度胶囊可在模拟前与模拟中途实时打开自由配速面板，支持精确到 1 秒的「分 / 秒」调节、常用配速一键切换及 km/h 直接输入。\n- **页面内一键切换预设路线**：轨迹卡片新增横向已保存预设快捷栏，一键切换已保存路线及对应配速、循环与停靠目标配置，标题栏右侧新增独立书签按钮快速保存当前路线。\n- **拟真卫星遥测与 EGM96 大地水准面**：在 $GPGGA / $GPRMC 报文中引入随时间自然缓慢波动的卫星数、HDOP、微漂移速度/航向与内置 EGM96 全球大地水准面起伏值，并新增 Stash 防回弹代理规则支持。\n- **新增阿拉伯语支持与动态 RTL 排版**：新增完整阿拉伯语（ar）界面与系统权限本地化（现共支持 6 种语言），修复阿拉伯语与其他语言动态切换后界面及画中画引导页未及时反转排版方向的问题；同步提供中 / 英 / 日 / 阿四语 README 与完整常见问题说明。",
       "downloadURL": "https://github.com/softmgr/Sideload/releases/download/Reloc_v1.0.7/Reloc-1.0.7.ipa",
       "size": 4749498,
       "versions": [
         {
           "version": "1.0.7",
           "date": "2026-12-25T07:49:18Z",
-          "localizedDescription": "## Reloc v1.0.7\n\n### 更新\n- **内部地图方向箭头跟随**：Apple 地图与自绘瓦片地图（OSM / ArcGIS / 卫星）在轨迹模拟、虚拟摇杆及中段起跑预览时自动切换为可旋转方向箭头标点，实时随轨迹前进航向旋转（Apple 地图双指旋转视角时同步保持方向锁定）。\n- **手绘轨迹支持续画与分段撤销：单指画完一节后支持保留绘图态，双指平移或缩放地图后可从蓝色终点磁吸续接下一节（靠近最初绿色起点松手自动闭合绕圈），退出绘图后也提供独立「续画」入口，撤销升级为最多 20 层分段撤销栈。\n- **轨迹模拟自由调节配速**：步行与跑步模式下支持按配速（步进 5s/km）直接滑动及 - / + 微调；点击配速或速度胶囊可在模拟前与模拟中途实时打开自由配速面板，支持精确到 1 秒的「分 / 秒」调节、常用配速一键切换及 km/h 直接输入。\n- **页面内一键切换预设路线**：轨迹卡片新增横向已保存预设快捷栏，一键切换已保存路线及对应配速、循环与停靠目标配置，标题栏右侧新增独立书签按钮快速保存当前路线。\n- **拟真卫星遥测与 EGM96 大地水准面**：在 $GPGGA / $GPRMC 报文中引入随时间自然缓慢波动的卫星数、HDOP、微漂移速度/航向与内置 EGM96 全球大地水准面起伏值，并新增 Stash 防回弹代理规则支持。\n- **新增阿拉伯语支持与动态 RTL 排版**：新增完整阿拉伯语（ar）界面与系统权限本地化（现共支持 6 种语言），修复阿拉伯语与其他语言动态切换后界面及画中画引导页未及时反转排版方向的问题；同步提供中 / 英 / 日 / 阿四语 README 与完整常见问题说明。",
+          "localizedDescription": "Reloc v1.0.7\n\n更新\n- 内部地图方向箭头跟随：Apple 地图与自绘瓦片地图（OSM / ArcGIS / 卫星）在轨迹模拟、虚拟摇杆及中段起跑预览时自动切换为可旋转方向箭头标点，实时随轨迹前进航向旋转（Apple 地图双指旋转视角时同步保持方向锁定）。\n- 手绘轨迹支持续画与分段撤销：单指画完一节后支持保留绘图态，双指平移或缩放地图后可从蓝色终点磁吸续接下一节（靠近最初绿色起点松手自动闭合绕圈），退出绘图后也提供独立「续画」入口，撤销升级为最多 20 层分段撤销栈。\n- 轨迹模拟自由调节配速：步行与跑步模式下支持按配速（步进 5s/km）直接滑动及 - / + 微调；点击配速或速度胶囊可在模拟前与模拟中途实时打开自由配速面板，支持精确到 1 秒的「分 / 秒」调节、常用配速一键切换及 km/h 直接输入。\n- 页面内一键切换预设路线：轨迹卡片新增横向已保存预设快捷栏，一键切换已保存路线及对应配速、循环与停靠目标配置，标题栏右侧新增独立书签按钮快速保存当前路线。\n- 拟真卫星遥测与 EGM96 大地水准面：在 $GPGGA / $GPRMC 报文中引入随时间自然缓慢波动的卫星数、HDOP、微漂移速度/航向与内置 EGM96 全球大地水准面起伏值，并新增 Stash 防回弹代理规则支持。\n- 新增阿拉伯语支持与动态 RTL 排版：新增完整阿拉伯语（ar）界面与系统权限本地化（现共支持 6 种语言），修复阿拉伯语与其他语言动态切换后界面及画中画引导页未及时反转排版方向的问题；同步提供中 / 英 / 日 / 阿四语 README 与完整常见问题说明。",
           "downloadURL": "https://github.com/softmgr/Sideload/releases/download/Reloc_v1.0.7/Reloc-1.0.7.ipa",
           "size": 4749498,
           "buildVersion": "8",
@@ -530,7 +511,6 @@
       "category": "other",
       "version": "13.5",
       "versionDate": "2026-12-19T14:01:39Z",
-      "versionDescription": "更新内容\n\n新功能与模型更新\n\n- ReSieve 升级至 1.6.0：\n  - 更新为 2026-12-19.1 模型权重（判定阈值 0.96，最大转换误差 0.001088，Core ML SHA-256 07a2f5a873ccce02cf904def25d1e62c7bd40c4fce38ee95cf32bdb32896a1c7），显著收敛入群验证、欢迎消息、新闻来源标注、开源分享与去广告讨论等高频误杀。\n- Cloudflare AltStore / SideStore 软件源与自动更新备用源（#61）：\n  - 上线官方 AltStore / SideStore v2 软件源：https://reza.vki.im/source.json（一键导入页 https://reza.vki.im），在 设置 → Reza Pro → 管理与工具 → Reza 更新 页面提供「添加到 AltStore / SideStore 源」与「复制源地址」入口。\n  - 当 GitHub API 触发 403/429 限流或网络不可达时，应用内更新器自动回退至 Cloudflare 备用源（https://reza.vki.im/update/latest.json）及镜像下载，全程保持完整字节大小与 SHA-256 校验。\n- 不活跃群组与频道一键清理（#61）：\n  - 新增 设置 → Reza Pro → 管理与工具 → 不活跃群组与频道清理（支持全局设置搜索与深链 tg://rg/settings?page=inactiveChats）。\n  - 支持按 30/90/180/365 天、群组/频道与归档筛选，内置服务端核验（分批只读核对真实最新消息时间、未读数与成员状态）、点击直达会话检查、安全全选与批量退出；退出本人创建的群组或频道时绝不会全员解散。\n- 受保护会话强制转发（#60）：\n  - 开启「允许保存受保护内容」后，禁止转发频道/群聊的长按菜单与多选底栏提供「强制转发」与「保存到收藏夹」。\n  - 在本地拉取并克隆媒体到新本地资源，保留相册分组、格式实体、剧透与文字说明并以全新消息重发（严格排除阅后即焚私密媒体）。\n- ReSieve 批量标为正常与脱敏训练数据集导出（#58、#61）：\n  - 过滤记录页多选工具栏新增「批量标为正常」（可选仅此消息 / 当前会话 / 全局相似），单行左滑新增快速「标为正常」。\n  - 新增「导出脱敏训练数据集」，在本地自动将网址、邮箱、@提及 与长数字脱敏并重映射字符区间偏移，分享前弹出脱敏内容预览供人工确认。\n\n问题修复\n\n- 默认发消息格式（#60）：修复发送图片、视频、文件、音频附件时说明文字未套用「默认发送格式」的问题（避开代码块、引用、自定义表情与 /命令，不影响编辑旧消息）。\n- 侧载版提现按钮（#60）：将非内购的 TON 提现与 Stars 统计/提现入口与 StoreKit IAP 限制解耦，侧载环境保留提现功能。\n- ChatList v2 左滑串组（#60）：开启分页视图裁剪边界，并在切换分组或横滑手势开始时自动收起已展开的侧滑操作栏。\n- 群聊天滚到底部气泡重叠（#62）：在 CoreVirtualListView 重叠滚动与即时跳转时及时清理残留 carouselExitOverlay、补齐 CA 提前结束回调并收紧预加载边距。\n- 群聊未读回应 ❤️ 按钮无反应（#60）：修复 min 增量更新丢失 isUnseen、论坛未存消息 threadId 归一化、连点取消查询与过期角标自清理。\n- 本地评级角标错位（#60）：修复资料页本地评级角标首次显示或重现时错位到左上角的问题，同步 SettingsScreen 状态快照并修复设置页输入框焦点。\n- 截图水印去 Regram 品牌（#60）：移除全部 9 套含 Regram 字样的旧水印，仅保留探头橘猫（Reza）与知秋（Zhiqiu）。\n- 本地会员服务端校验冲突（#60）：将账号上限、自定义表情发送/面板、语音转文字试用、多回应、大字幕上限、富文本发送、消息特效与整聊翻译切回真实会员判断，保留纯本地装扮。\n- 下载 / 上传偶尔卡死（#60）：修复 Rust worker 会话遇 PROTOCOL_ERROR_ANSWER_LOST 槽位挂死、分片上传 5 秒超时活锁、并发分片过高、关闭加速误关 FetchV2、V1 下载/刷新引用挂起与 MtProtoKit CDN 死锁。\n- 数据存储体积膨胀（#55）：修复 Postbox 磁盘占用计算误用 st_blocks * st_blksize（APFS 4096 字节）导致 _partial 未完整下载文件体积膨胀 8 倍的问题，改为标准 st_blocks * 512。\n- ReSieve 纠错与样本管理（#58、#59、#60）：新增 URL / @提及 / 数字归一化模板与字符 3-gram 相似度保护，支持显式范围下带文案媒体传播；修复全局纠错顺序非确定性、警示词误屏蔽语义模型预测、confirmPending 遗留 .trim 不确定标签、语义缓存命中漏录及列表预览缓存 epoch 失效。\n\n从旧版升级\n\n- b34672 / b34671 / b34670 / b34669 / b34668 / b34667 / b34666 可通过「设置 → Reza Pro → 管理与工具 → Reza 更新」直接检查并升级，或添加 AltStore / SideStore 源 https://reza.vki.im/source.json 自动追踪更新；也可下载下方 Reza-13.5-b34673.ipa，沿用原安装方式覆盖安装。\n- b34665 及更早版本请下载下方 Reza-13.5-b34673.ipa，沿用原安装身份（证书签名或 TrollStore）直接覆盖安装。\n\n构建与验证\n\n- Xcode 27.3（27C47）+ Bazel 9.2.0 已完成 //Telegram:Reza 的 arm64 Release 构建（含 13 份匹配 dSYM）；RGAdFilterTests（93/93）、run-bridge-checks.py、run-chat-list-checks.py、run-restart-checks.py、SettingsCatalogTests、UpdateReleaseTests、UpdateCacheTests、run-background-download-checks.py、run-settings-runtime-checks.py、check-reza-branding.py、build-system/ci/test_*.py（25/25）及 package.py 全量校验通过，并已完成真机实测验收。\n- 主应用和 6 个扩展已重新解包校验：codesign --verify --deep --strict 通过，Signature=adhoc，0 个描述文件；Bundle ID、App Group、URL Schemes 和全部 entitlements 与 b34672 逐项一致。\n- 源码提交：40da2a3238（PR #63，Closes #55, #60, #61, #62）。\n\n文件  大小（字节）  SHA-256\nReza-13.5-b34673.ipa  133439467  980bc0aa41fba5a5f1c3d1ed1038ac5cbc89d9e2faaca8ccef4ecefa835222f9",
       "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34673/Reza-13.5-b34673.ipa",
       "size": 133439467,
       "versions": [
@@ -557,7 +537,6 @@
       "category": "other",
       "version": "2.7.1",
       "versionDate": "2026-12-22T15:27:07Z",
-      "versionDescription": "Added Mobile Gestalt support for iOS 27.3-27.4 beta 1",
       "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
       "size": 8638961,
       "versions": [
@@ -584,7 +563,6 @@
       "category": "other",
       "version": "0.9.92",
       "versionDate": "2026-12-24T13:22:11Z",
-      "versionDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\nhotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See Signing: hotd0g.\n\nWorse Query Files 0.9.92\n\nPictures and videos open in full screen, and you can zoom into pictures. Files and whole folders can go to the Files app without a ZIP. When you move a file with a very long name, Cancel stays within reach. The Apps list no longer flickers during a scan.\n\nNew\n\n- Zoom for pictures (#140): pinch or double-tap to zoom in, and drag to move around.\n- Save to Files… (#143): hands files and folders to the Files app as they are, without a ZIP. Choose a folder on the device, in iCloud Drive or on a connected drive.\n  - It's in the touch and hold menu, also in search results. To save several items at once, tap Select and then the Share button.\n  - The originals stay where they are, and files keep their date.\n  - Items that can't be read and links are left out. WQ Files tells you how many before you choose the folder.\n  - The items are copied into WQ Files first, so a large folder needs that much free space for a while.\n\nImproved\n\n- Pictures in full screen (#140): pictures open without bars. Tap once to show the filename, Share and Open As, and tap again to hide them. Close with ✕, by pulling the picture down or by swiping from the left edge.\n- Videos in full screen (#140): videos open directly in full screen, and ✕ or a swipe down leads straight back to the folder. Pinching switches between fitting and filling the screen; the iOS video player can't zoom further. Audio files open as before.\n- WQ Files in the Files app (#143): it always appears there under On My iPhone. Before, it was missing until the first backup, because the Files app hides apps with an empty folder.\n- Share Names and Share Paths in a selection are now in the menu of the Share button, next to Save to Files….\n\nFixed\n\n- Flickering Apps list: the rows stay still while a scan runs, and only the progress line changes. Before, the text could get lighter and darker each time new icons arrived, mostly with App Store Icons on. Icons in the Cache Cleaner and in folders now appear without the flicker too.\n- Cancel when moving (#141): a very long filename no longer pushes Cancel and Move Here off the screen.\n- Missing bottom bar (#128): if the bar disappears on a start screen, it should come back after about a second. The cause isn't known yet. If you see it happen, please send the Log; the line starts with bottom bar:.\n\nTranslations\n\n- Everything new is translated in every language.\n\nCredit\n\nBionicblood asked for picture zoom and full screen (#140), and reported the covered Cancel button (#141) and the missing bottom bar (#128). i0ntempest asked for better integration with the Files app (#143).\n\nSandbox escapes: worse_query by forcequit (@forcequitOS) and hotd0g by lost (@lost_fnm), both GPL-3.0-or-later.",
       "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.92/WQFiles.ipa",
       "size": 4390961,
       "versions": [
@@ -611,7 +589,6 @@
       "category": "other",
       "version": "12.53",
       "versionDate": "2026-12-17T18:53:24Z",
-      "versionDescription": "Version 7.5.0\n\nNew Features\n- Updated X to 12.53\n- Updated the “Copy Profile Details” menu to use the newer menu design\n- Added an option to download only audio from a video\n- Added an option to change the format of the date and time a user joined by @Lucas25Pedrosa in https://github.com/NeoFreeBird/app/pull/409\n- Added an option to open the app to the “Following” tab by default\n\nFixes\n- Fixed basically all the login and tweeting issues. Do a fresh install if you have been experiencing issues (fixed by #383 and #387)\n- Fixed an Apple Account sign-in prompt showing up during some launches by @imkrin in https://github.com/NeoFreeBird/app/pull/384\n- Fixed share sheets showing up in the wrong places on iPads\n- Fixed the Tenor module not replacing GIPHY results\n- Fixed tracking params not being stripped from share sheet shares to other apps\n- Fixed the Twitter logo changing size when the startup zoom animation plays\n- Fixed Liquid Glass tab labels not hiding when the bar minimizes by @ph1leas-f0gg in https://github.com/NeoFreeBird/app/pull/403\n- docs: add BeamIPA (macOS & Windows) to sideloaded table by @nonenoobgamer-lab in https://github.com/NeoFreeBird/app/pull/386\n\nLocalizations\n- Update French translations [2026-12-12] by @jleroy in https://github.com/NeoFreeBird/app/pull/381\n- i18n(ar): translate custom refresh sound strings by @ipapplus in https://github.com/NeoFreeBird/app/pull/382\n- Update login title and add retry message in Japanese by @so-5699 in https://github.com/NeoFreeBird/app/pull/391\n- l10n(de): add missing German translations by @ph1leas-f0gg in https://github.com/NeoFreeBird/app/pull/407\n- Update Brazilian and European Portuguese localizations by @Lucas25Pedrosa in https://github.com/NeoFreeBird/app/pull/410\n- L10n/ja cda435b v2 by @so-5699 in https://github.com/NeoFreeBird/app/pull/413\n- zh-Hant by @mumuisdog in https://github.com/NeoFreeBird/app/pull/415\n\nNew Contributors\n- @imkrin made their first contribution in https://github.com/NeoFreeBird/app/pull/384\n- @nonenoobgamer-lab made their first contribution in https://github.com/NeoFreeBird/app/pull/386\n- @ph1leas-f0gg made their first contribution in https://github.com/NeoFreeBird/app/pull/387\n\nFull Changelog: https://github.com/NeoFreeBird/app/compare/v7.4.2...v7.5.0",
       "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.5.0/NeoFreeBird-sideloaded-X_7.5.0_12.53.ipa",
       "size": 280271774,
       "versions": [
@@ -638,7 +615,6 @@
       "category": "other",
       "version": "21.51.1",
       "versionDate": "2026-12-22T18:51:28Z",
-      "versionDescription": "What's new:\n• PiP captions now use your caption style from iOS Settings > Accessibility > Subtitles & Captioning (color, font, size, background, drop shadow)\n\nFixed:\n• Crash opening menus with Glass Menus\n• Tab bar staying on screen in fullscreen and on the watch page\n• Tab bar sinking lower or jumping up the screen\n• Highlighted tab jumping to another tab on launch\n• Glass tab bar too wide on iPad\n• Added tabs showing white icons in light mode with Hide Tab Labels\n• Tab bar settings missing from settings search\n• Loop not turning off from YouTube's own Loop switch, and the ⋯ menu showing Loop as On after turning it off\n• Glass Menus: white box flashing before the menu, the Quality and More menus opening slowly, value text colors in light mode, Captions not grayed out when a video has none, and the Lock screen row's font\n• Glass Menus in Hebrew and Arabic: values cut off, text on the wrong side, chevrons pointing the wrong way, the fullscreen menu on iPhone laid out left to right, and icons on the wrong side when YouTube shows the app left to right\n• Channel page ⋯ menu hiding the search and ⋯ buttons when it closes\n• iPhone Duo: the overflow tabs menu, YouTube's side column, and the system Duo tab bar\n\nYouTube 21.51.1 requires iOS 17, so there are two IPAs:\n• YTKACE_1.3.1_YouTube_21.51.1.ipa for iOS 17 and newer\n• YTKACE_1.3.1_YouTube_iOS16_21.33.6.ipa for iOS 16",
       "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.1/YTKACE_1.3.1_YouTube_21.51.1.ipa",
       "size": 146940564,
       "versions": [
@@ -665,7 +641,6 @@
       "category": "other",
       "version": "21.33.6",
       "versionDate": "2026-12-22T18:51:28Z",
-      "versionDescription": "What's new:\n• PiP captions now use your caption style from iOS Settings > Accessibility > Subtitles & Captioning (color, font, size, background, drop shadow)\n\nFixed:\n• Crash opening menus with Glass Menus\n• Tab bar staying on screen in fullscreen and on the watch page\n• Tab bar sinking lower or jumping up the screen\n• Highlighted tab jumping to another tab on launch\n• Glass tab bar too wide on iPad\n• Added tabs showing white icons in light mode with Hide Tab Labels\n• Tab bar settings missing from settings search\n• Loop not turning off from YouTube's own Loop switch, and the ⋯ menu showing Loop as On after turning it off\n• Glass Menus: white box flashing before the menu, the Quality and More menus opening slowly, value text colors in light mode, Captions not grayed out when a video has none, and the Lock screen row's font\n• Glass Menus in Hebrew and Arabic: values cut off, text on the wrong side, chevrons pointing the wrong way, the fullscreen menu on iPhone laid out left to right, and icons on the wrong side when YouTube shows the app left to right\n• Channel page ⋯ menu hiding the search and ⋯ buttons when it closes\n• iPhone Duo: the overflow tabs menu, YouTube's side column, and the system Duo tab bar\n\nYouTube 21.51.1 requires iOS 17, so there are two IPAs:\n• YTKACE_1.3.1_YouTube_21.51.1.ipa for iOS 17 and newer\n• YTKACE_1.3.1_YouTube_iOS16_21.33.6.ipa for iOS 16",
       "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.1/YTKACE_1.3.1_YouTube_iOS16_21.33.6.ipa",
       "size": 135081611,
       "versions": [
