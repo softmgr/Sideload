@@ -1,0 +1,336 @@
+{
+  "name": "Softmgr's LC Source",
+  "identifier": "io.github.softmgr.sideload.lc-apps",
+  "subtitle": "适用于 LiveContainer 内部安装的开源/精选 iOS 应用",
+  "description": "自动同步各 GitHub 项目最新 Release IPA、仓库 About 简介与版本更新说明，专为 LiveContainer 内部容器运行整理。",
+  "website": "https://softmgr.github.io/Sideload/",
+  "tintColor": "#007AFF",
+  "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/softmgr-mfiles-public.png",
+  "apps": [
+    {
+      "name": "传送门",
+      "bundleIdentifier": "com.mfiles.transfer",
+      "developerName": "softmgr",
+      "localizedDescription": "最低系统要求：iOS 14.0+\n\n传送门 是一款轻量级跨平台文件与剪贴板互通工具，支持 Windows、iOS 与 Android 设备在局域网及跨路由环境下安全、高速地互传文件与同步剪贴板。内置端到端加密与二维码扫码快连，无需云端中转即可实现多端无缝协作。",
+      "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/softmgr-mfiles-public.png",
+      "tintColor": "#007AFF",
+      "category": "other",
+      "version": "1.1.3",
+      "versionDate": "2026-12-13T12:27:27Z",
+      "versionDescription": "新增 断点续传：当文件名和文件内容完全相同时续传文件。\n修复 iOS/安卓 在连续删除文件时相关的 BUG。\n优化 iOS/安卓 后台保活逻辑。\n修复已知的 BUG。",
+      "downloadURL": "https://github.com/softmgr/MFiles-Public/releases/download/1.1.3/MFiles-Unsigned-public.ipa",
+      "size": 5418193,
+      "versions": [
+        {
+          "version": "1.1.3",
+          "date": "2026-12-13T12:27:27Z",
+          "localizedDescription": "新增 断点续传：当文件名和文件内容完全相同时续传文件。\n修复 iOS/安卓 在连续删除文件时相关的 BUG。\n优化 iOS/安卓 后台保活逻辑。\n修复已知的 BUG。",
+          "downloadURL": "https://github.com/softmgr/MFiles-Public/releases/download/1.1.3/MFiles-Unsigned-public.ipa",
+          "size": 5418193,
+          "buildVersion": "14",
+          "minOSVersion": "14.0",
+          "sha256": "69f64a9859c8258e22ea5cc5955892ccca5e59f44590c14bc49e477e5083a506"
+        }
+      ],
+      "subtitle": "传送门 是一款轻量级跨平台文件与剪贴板互通工具，支持 Windows、iOS 与 Android..."
+    },
+    {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "localizedDescription": "最低系统要求：iOS 17.0+\n\n未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
+      "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/pxx917144686-app.png",
+      "tintColor": "#007AFF",
+      "category": "other",
+      "version": "3.3.1",
+      "versionDate": "2026-12-24T08:52:22Z",
+      "versionDescription": "1.修改：修改一些内容",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
+      "size": 70117452,
+      "versions": [
+        {
+          "version": "3.3.1",
+          "date": "2026-12-24T08:52:22Z",
+          "localizedDescription": "1.修改：修改一些内容",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
+          "size": 70117452,
+          "buildVersion": "1",
+          "minOSVersion": "17.0",
+          "sha256": "947369803f6e054091e3dcfc159c72c2d038757406b3197599190bb71aac2d54"
+        }
+      ],
+      "subtitle": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\""
+    },
+    {
+      "name": "哔哩哔哩",
+      "bundleIdentifier": "tv.danmaku.bilianime",
+      "developerName": "TouchFriend",
+      "localizedDescription": "最低系统要求：iOS 13.0+\n\n一个通过 iOS 逆向分析实现的 无广告版哔哩哔哩 客户端，感谢使用，欢迎Star。",
+      "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/touchfriend-bilibilimapp.png",
+      "tintColor": "#007AFF",
+      "category": "other",
+      "version": "3.2.0",
+      "versionDate": "2026-11-19T07:47:01Z",
+      "versionDescription": "功能\n- 重构插件设置页面，从b站设置页面右上角的「插件」按钮进入\n- 增加搜索选项\n- 增加直播间观看人数选项\n- 增加直播收入面板选项\n- 增加[首页-标签]选项\n- 移除[我的-联系客服]\n- 移除[搜索-热搜]\n- 移除[直播-运营添加的广告，比如仰望汽车直播]\n- 移除[首页-推荐-图文]\n- 移除[首页-推荐-漫画卡片]",
+      "downloadURL": "https://github.com/TouchFriend/BiliBiliMApp/releases/download/3.2.0/BiliBiliMApp_8.89.0.v3.2.0.ipa",
+      "size": 283797631,
+      "versions": [
+        {
+          "version": "3.2.0",
+          "date": "2026-11-19T07:47:01Z",
+          "localizedDescription": "功能\n- 重构插件设置页面，从b站设置页面右上角的「插件」按钮进入\n- 增加搜索选项\n- 增加直播间观看人数选项\n- 增加直播收入面板选项\n- 增加[首页-标签]选项\n- 移除[我的-联系客服]\n- 移除[搜索-热搜]\n- 移除[直播-运营添加的广告，比如仰望汽车直播]\n- 移除[首页-推荐-图文]\n- 移除[首页-推荐-漫画卡片]",
+          "downloadURL": "https://github.com/TouchFriend/BiliBiliMApp/releases/download/3.2.0/BiliBiliMApp_8.89.0.v3.2.0.ipa",
+          "size": 283797631,
+          "buildVersion": "88900100",
+          "minOSVersion": "13.0",
+          "sha256": "9e69852d4850b355e63eedd6bc30a43ed57c990f5ec3ecfab22f12a6889e52c3"
+        }
+      ],
+      "subtitle": "一个通过 iOS 逆向分析实现的 无广告版哔哩哔哩 客户端，感谢使用，欢迎Star。"
+    },
+    {
+      "name": "CatLoc",
+      "bundleIdentifier": "dev.catloc.ios",
+      "developerName": "iiranlin",
+      "localizedDescription": "最低系统要求：iOS 18.0+\n\niphone 虚拟定位+外设硬件定位+内置隧道版本，testflight 商店直接安装试用",
+      "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/iiranlin-catloc.png",
+      "tintColor": "#007AFF",
+      "category": "other",
+      "version": "1.0",
+      "versionDate": "2026-12-02T03:48:31Z",
+      "versionDescription": "CatLoc 1.0（Build 7），最低支持 iOS 18.0。\n\n- 支持外设直连和虚拟定位。\n- 新增首页「关于」入口，可再次打开使用说明并访问 GitHub 项目。\n- 主应用和隧道扩展的版本号及构建号已统一。\n\n附件为未签名 IPA，包含外设直连所需的 MFi 资源。安装前需要签名。\n\n2026-12-25 更新\n- 此版本不上传 testflight，请需要 WLOC MITM 的自签。\n- 新增 MITM 定位。在首页或设置中切换到「MITM」，选点后点击「开始 MITM 定位」。会话期间可更新目标坐标，选择路线时会以路线起点作为定点目标。\n- MITM 模式需要 iPhone 真机及支持 Packet Tunnel Provider 的签名，会占用系统 VPN。可在设置的「MITM 本机代理」中查看兼容性和隧道状态。\n\n下载新版未签名 IPA（CatLoc-Unsigned-20261225.ipa）",
+      "downloadURL": "https://github.com/iiranlin/CatLoc/releases/download/v1.0.0-build.7/CatLoc-1.0-7-unsigned.ipa",
+      "size": 3606183,
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-02T03:48:31Z",
+          "localizedDescription": "CatLoc 1.0（Build 7），最低支持 iOS 18.0。\n\n- 支持外设直连和虚拟定位。\n- 新增首页「关于」入口，可再次打开使用说明并访问 GitHub 项目。\n- 主应用和隧道扩展的版本号及构建号已统一。\n\n附件为未签名 IPA，包含外设直连所需的 MFi 资源。安装前需要签名。\n\n2026-12-25 更新\n- 此版本不上传 testflight，请需要 WLOC MITM 的自签。\n- 新增 MITM 定位。在首页或设置中切换到「MITM」，选点后点击「开始 MITM 定位」。会话期间可更新目标坐标，选择路线时会以路线起点作为定点目标。\n- MITM 模式需要 iPhone 真机及支持 Packet Tunnel Provider 的签名，会占用系统 VPN。可在设置的「MITM 本机代理」中查看兼容性和隧道状态。\n\n下载新版未签名 IPA（CatLoc-Unsigned-20261225.ipa）",
+          "downloadURL": "https://github.com/iiranlin/CatLoc/releases/download/v1.0.0-build.7/CatLoc-1.0-7-unsigned.ipa",
+          "size": 3606183,
+          "buildVersion": "7",
+          "minOSVersion": "18.0",
+          "sha256": "87791cc54e02f605d1fc0eb6328b958da37c84701d2d34ef34b3ba2d017344f6"
+        }
+      ],
+      "subtitle": "iphone 虚拟定位+外设硬件定位+内置隧道版本，testflight 商店直接安装试用"
+    },
+    {
+      "name": "iReloc",
+      "bundleIdentifier": "com.ireloc.ios",
+      "developerName": "copymuse",
+      "localizedDescription": "最低系统要求：iOS 16.0+\n\niOS accessory-level location simulator(Virtual Accessory GPS)",
+      "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/copymuse-ireloc.png",
+      "tintColor": "#007AFF",
+      "category": "other",
+      "version": "1.1.0",
+      "versionDate": "2026-12-10T12:20:10Z",
+      "versionDescription": "- Anti-Reselling & Disclaimer: Added clear anti-reselling notices and legal disclaimers.\n- Fixed Plaintext MFi-v3 Credential Exposure in IPA: Removed plaintext MFi/ files from the .ipa bundle and switched to encrypted embedded credential protection.\n- Comprehensive AI-Assisted UI & UX Polish: Refined the UI and interaction experience across all screens with AI assistance for a cleaner interface and smoother, friendlier interactions.\n- Anti-Snapback & Background Keep-Alive Enhancements: Eliminated void-fix gaps during live updates and soft reconnects, added high-authority distant NMEA output, smooth micro-drift, CLBackgroundActivitySession authorization guards, and expanded gs-loc anti-snapback rules.\n- Copy & Localization Refinements: Polished user-facing copy across all 6 languages into clear, plain guidance and added Settings navigation hints to the PiP refresh overlay.",
+      "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
+      "size": 6845016,
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-10T12:20:10Z",
+          "localizedDescription": "- Anti-Reselling & Disclaimer: Added clear anti-reselling notices and legal disclaimers.\n- Fixed Plaintext MFi-v3 Credential Exposure in IPA: Removed plaintext MFi/ files from the .ipa bundle and switched to encrypted embedded credential protection.\n- Comprehensive AI-Assisted UI & UX Polish: Refined the UI and interaction experience across all screens with AI assistance for a cleaner interface and smoother, friendlier interactions.\n- Anti-Snapback & Background Keep-Alive Enhancements: Eliminated void-fix gaps during live updates and soft reconnects, added high-authority distant NMEA output, smooth micro-drift, CLBackgroundActivitySession authorization guards, and expanded gs-loc anti-snapback rules.\n- Copy & Localization Refinements: Polished user-facing copy across all 6 languages into clear, plain guidance and added Settings navigation hints to the PiP refresh overlay.",
+          "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
+          "size": 6845016,
+          "buildVersion": "10",
+          "minOSVersion": "16.0",
+          "sha256": "4e2f6de6094b714fdfedfa8fe96e727113119e69827262a8657aa75ea6bff8b3"
+        }
+      ],
+      "subtitle": "iOS accessory-level location simulator(Virtual Accessory GPS)"
+    },
+    {
+      "name": "歌一刀",
+      "bundleIdentifier": "com.macxk.KMusic",
+      "developerName": "Mac-XK",
+      "localizedDescription": "最低系统要求：iOS 14.0+\n\n一款基于 SwiftUI 开发的多源音乐聚合播放器，支持 iOS/macOS 平台。",
+      "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/mac-xk-kmusic.png",
+      "tintColor": "#007AFF",
+      "category": "other",
+      "version": "2.3.0",
+      "versionDate": "2026-03-12T08:39:59Z",
+      "versionDescription": "- 优化增加各种问题",
+      "downloadURL": "https://github.com/Mac-XK/KMusic/releases/download/%E6%AD%8C%E4%B8%80%E5%88%802.3.0/_2.3.0_22.2.ipa",
+      "size": 3836900,
+      "versions": [
+        {
+          "version": "2.3.0",
+          "date": "2026-03-12T08:39:59Z",
+          "localizedDescription": "- 优化增加各种问题",
+          "downloadURL": "https://github.com/Mac-XK/KMusic/releases/download/%E6%AD%8C%E4%B8%80%E5%88%802.3.0/_2.3.0_22.2.ipa",
+          "size": 3836900,
+          "buildVersion": "22.2",
+          "minOSVersion": "14.0",
+          "sha256": "f53c2363cad89ffe1b5cf64836daa6b39741bcf55ab7aadb0ed3f393ef83ad04"
+        }
+      ],
+      "subtitle": "一款基于 SwiftUI 开发的多源音乐聚合播放器，支持 iOS/macOS 平台。"
+    },
+    {
+      "name": "Opaline",
+      "bundleIdentifier": "com.verback.YTLite",
+      "developerName": "verback2308",
+      "localizedDescription": "最低系统要求：iOS 12.0+\n\nA lightweight, privacy-focused YouTube client for iOS built entirely with UIKit. No ads, no tracking, no dependencies.",
+      "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/verback2308-opaline.png",
+      "tintColor": "#007AFF",
+      "category": "other",
+      "version": "1.13.0",
+      "versionDate": "2026-12-17T15:44:58Z",
+      "versionDescription": "New\n\n- Switch off the parts of the interface you don't use. Settings → Appearance → Interface has a switch each for the category chips on Home, the row of channels over Subscriptions, the new video dots, and the channel avatars next to videos. All of them cost extra requests, so on an older device turning them off makes the app noticeably lighter. Everything is on by default.\n- More room on the watch screen. The bar with the title is gone, since the title is right under the video anyway. The arrow that collapses the player sits on the video with the other controls now, and swiping down works as before.\n- Hide rows you don't want on Home (#122). Hold a category at the top of Home and choose \"Hide this shelf\"; this works for the standard ones such as Sports and News too. To bring one back, open Settings → Appearance → Hidden shelves.\n- Downloads play one after another (#120). Open one from the Downloads list and the rest queue up behind it in the same order, with or without a connection.\n- Choose the subtitle size (#131). The default is in Settings → Playback, and the CC menu in the player changes it for the current video only.\n- Auto-translated subtitles (#133). The CC menu has an \"Auto-translate\" row with the languages YouTube offers. YouTube does the translating and sometimes refuses; the app tells you when that happens.\n- Arabic, with the whole interface running right to left (#132). If you speak it and something reads wrong, please open an issue.\n\nFixes\n\n- The picture no longer freezes while the sound plays on (#111). The player could be handed the same piece of video twice, and now it takes only the piece it asked for.\n- Fewer videos cut out after about a minute. YouTube limits some of the anonymous ids it gives the app, which showed up most often right after installing. The app now asks for a new id before it falls back to another video source.\n- Opening a video no longer freezes the screen for the first seconds (#127). Playback goes first, and likes and comments load after it.\n- The speed you picked stays after a pause or an interruption (#126). It used to drop back to normal.\n- Lists stay where you left them after fullscreen or rotation (#129).\n- A channel leaves Subscriptions as soon as you unsubscribe (#130).\n- The description opens as text again, not as the word \"...more\" (#134).\n- Channel avatars, \"Not interested\" and \"Don't recommend channel\" are back on Home (#135).\n- The clock and battery are readable on the launch screen on iOS 12 (#142).\n- Subtitles from the previous video no longer show over the next one.\n- A video opened from a link without signing in shows its title, views and date.\n- Comments open wherever you tap the preview. Taps on the comment text itself used to do nothing.\n\nAlso\n\n- The server that the TV video source relies on kept restarting from December 14 to 17, which made some videos slow to start or fail. That is fixed for every version, so there is nothing to update for it.",
+      "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.13.0/Opaline_1.13.0.ipa",
+      "size": 6760457,
+      "versions": [
+        {
+          "version": "1.13.0",
+          "date": "2026-12-17T15:44:58Z",
+          "localizedDescription": "New\n\n- Switch off the parts of the interface you don't use. Settings → Appearance → Interface has a switch each for the category chips on Home, the row of channels over Subscriptions, the new video dots, and the channel avatars next to videos. All of them cost extra requests, so on an older device turning them off makes the app noticeably lighter. Everything is on by default.\n- More room on the watch screen. The bar with the title is gone, since the title is right under the video anyway. The arrow that collapses the player sits on the video with the other controls now, and swiping down works as before.\n- Hide rows you don't want on Home (#122). Hold a category at the top of Home and choose \"Hide this shelf\"; this works for the standard ones such as Sports and News too. To bring one back, open Settings → Appearance → Hidden shelves.\n- Downloads play one after another (#120). Open one from the Downloads list and the rest queue up behind it in the same order, with or without a connection.\n- Choose the subtitle size (#131). The default is in Settings → Playback, and the CC menu in the player changes it for the current video only.\n- Auto-translated subtitles (#133). The CC menu has an \"Auto-translate\" row with the languages YouTube offers. YouTube does the translating and sometimes refuses; the app tells you when that happens.\n- Arabic, with the whole interface running right to left (#132). If you speak it and something reads wrong, please open an issue.\n\nFixes\n\n- The picture no longer freezes while the sound plays on (#111). The player could be handed the same piece of video twice, and now it takes only the piece it asked for.\n- Fewer videos cut out after about a minute. YouTube limits some of the anonymous ids it gives the app, which showed up most often right after installing. The app now asks for a new id before it falls back to another video source.\n- Opening a video no longer freezes the screen for the first seconds (#127). Playback goes first, and likes and comments load after it.\n- The speed you picked stays after a pause or an interruption (#126). It used to drop back to normal.\n- Lists stay where you left them after fullscreen or rotation (#129).\n- A channel leaves Subscriptions as soon as you unsubscribe (#130).\n- The description opens as text again, not as the word \"...more\" (#134).\n- Channel avatars, \"Not interested\" and \"Don't recommend channel\" are back on Home (#135).\n- The clock and battery are readable on the launch screen on iOS 12 (#142).\n- Subtitles from the previous video no longer show over the next one.\n- A video opened from a link without signing in shows its title, views and date.\n- Comments open wherever you tap the preview. Taps on the comment text itself used to do nothing.\n\nAlso\n\n- The server that the TV video source relies on kept restarting from December 14 to 17, which made some videos slow to start or fail. That is fixed for every version, so there is nothing to update for it.",
+          "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.13.0/Opaline_1.13.0.ipa",
+          "size": 6760457,
+          "buildVersion": "639",
+          "minOSVersion": "12.0",
+          "sha256": "ebad9ba6260dd435131e98e17e986ade937e5f9e4b75c769e8e843d013529e23"
+        }
+      ],
+      "subtitle": "A lightweight, privacy-focused YouTube client for iOS built entirely with..."
+    },
+    {
+      "name": "pikapika",
+      "bundleIdentifier": "opensource.pikapika",
+      "developerName": "ComicSparks",
+      "localizedDescription": "最低系统要求：iOS 13.0+\n\nbika 哔咔 全平台客户端。A comic browser，support Android / iOS / MacOS / Windows / Linux.",
+      "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/comicsparks-pikapika.png",
+      "tintColor": "#007AFF",
+      "category": "other",
+      "version": "1.8.32",
+      "versionDate": "2026-12-19T12:08:32Z",
+      "versionDescription": "如果进去是浏览器, 在当前页面找密码输入到地址栏回车\n\n更新内容: 图片超分, 设置里找, 修复了patreon发电, 阅读器中的菜单变得丰富\n\n发电功能已经恢复,  订单有一小时到几天延迟\n用爱发电 限时活动, 填写推荐人, 双方多拿时长.\n\n若在软件里点了“网络加速”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\n\nThe author will not publish this software’s source code or build artifacts through any channel other than GitHub. This project is provided solely for programming communication and learning purposes. Please comply with all applicable laws and regulations in your jurisdiction. The author assumes no responsibility for any actions or consequences arising from your downloading, using, or distributing the source code or build artifacts of this project; any resulting legal disputes or liabilities shall be borne solely by you.\n\n作者不会在 GitHub 以外的任何渠道发布本软件的源代码或构建产物。本项目仅用于编程交流与学习之目的。请您遵守所在地适用的法律法规。对于您下载、使用、传播本项目源代码或构建产物所引发的任何行为与后果，作者不承担任何责任；由此产生的任何法律纠纷或责任均由您自行承担。\n\n作者は、GitHub 以外のいかなる手段でも本ソフトウェアのソースコードまたはビルド成果物を公開しません。本プロジェクトは、プログラミングに関する交流および学習目的のみに提供されます。居住地域で適用される法令を遵守してください。本プロジェクトのソースコードまたはビルド成果物のダウンロード、使用、配布等に起因する一切の行為および結果について、作者は責任を負いません。これにより生じたいかなる法的紛争または責任も、利用者ご自身が負担するものとします。\n\n작성자는 GitHub 이외의 어떠한 경로로도 본 소프트웨어의 소스 코드 및 빌드 산출물을 배포하지 않습니다. 본 프로젝트는 프로그래밍 교류 및 학습 목적에 한하여 제공됩니다. 거주 지역의 관련 법률 및 규정을 준수하시기 바랍니다. 본 프로젝트의 소스 코드 또는 빌드 산출물을 다운로드, 사용, 배포하는 행위로 인해 발생하는 모든 행위 및 결과에 대해 작성자는 어떠한 책임도 지지 않으며, 이로 인해 발생하는 모든 법적 분쟁 및 책임은 전적으로 사용자 본인에게 있습니다.\n\nEl autor no publicará el código fuente ni los artefactos de compilación de este software por ningún canal distinto de GitHub. Este proyecto se proporciona únicamente con fines de comunicación y aprendizaje de programación. Cumpla las leyes y normativas aplicables en su jurisdicción. El autor no asume responsabilidad alguna por las acciones o consecuencias derivadas de la descarga, uso o distribución del código fuente o de los artefactos de compilación de este proyecto; cualquier disputa o responsabilidad legal resultante será asumida exclusivamente por usted.\n\nL’auteur ne publiera pas le code source ni les artefacts de compilation de ce logiciel par un autre canal que GitHub. Ce projet est fourni uniquement à des fins d’échange et d’apprentissage en programmation. Veuillez respecter les lois et réglementations applicables dans votre juridiction. L’auteur décline toute responsabilité quant aux actes ou conséquences résultant du téléchargement, de l’utilisation ou de la diffusion du code source ou des artefacts de compilation de ce projet ; tout litige ou toute responsabilité juridique en découlant sera entièrement à votre charge.\n\npk://start\n\nPlease enter the above content into the application. / 请输入以上内容进入应用程序 / アプリケーションに入るには、上記の内容を入力してください。 / 애플리케이션에 들어가려면 위 내용을 입력하세요. / Para entrar en la aplicación, introduzca el contenido anterior. / Pour accéder à l’application, veuillez saisir le contenu ci-dessus.\n\n点击版本号7次注册\n\nSupport & contribute / 支持和发电 / 支援と応援 / 지원 및 후원 / Apoyar y contribuir / Soutenir et contribuer\n\n- Method 2：PATREON\n  - SETP 1:  Join / 入会 / 入会する / 가입 / Unirse / Adhérer\n  - STEP 2: Link / 绑定 / 連携 / 연결 / Vincular / Lier\n  - TIPS: (There may be up to a 1-hour delay. If it shows that you haven't contributed, refresh after a while. After that, it will renew automatically.) If the app cannot be opened automatically, please find the entry at the very bottom of the lightning icon section inside the app. If you have any issues, please open an issue in time. / （可能有最多1小时延迟，如果显示没有发电过一会儿要刷一下，之后就是自动续期了）。若无法自动打开APP，请到软件内闪电图标最下方寻找入口。有问题及时提出issue。 / （最大で1時間程度の遅延が発生する場合があります。発電していないと表示される場合は、しばらくしてから更新してください。その後は自動更新になります。）自動的にアプリを開けない場合は、アプリ内の稲妻アイコンの一番下にある入口をご確認ください。問題があれば、早めに Issue を作成してください。 / (최대 1시간 정도 지연될 수 있습니다. 발전한 적이 없다고 표시되면 잠시 후 새로고침해 보세요. 이후에는 자동 갱신됩니다.) 앱이 자동으로 열리지 않으면, 앱 내 번개 아이콘 섹션의 맨 아래에서 입구를 찾아주세요. 문제가 있으면 즉시 이슈를 등록해 주세요. / (Puede haber un retraso de hasta 1 hora. Si aparece que no has contribuido, actualiza después de un rato. Después, se renovará automáticamente.) Si la app no se abre automáticamente, busca la entrada al final de la sección del icono de rayo dentro de la app. Si tienes algún problema, abre un issue a tiempo. / (Il peut y avoir jusqu’à 1 heure de délai. Si l’application indique que vous n’avez pas contribué, actualisez après un moment. Ensuite, le renouvellement sera automatique.) Si l’application ne peut pas s’ouvrir automatiquement, veuillez chercher l’entrée tout en bas de la section de l’icône éclair dans l’application. En cas de problème, veuillez ouvrir une issue rapidement.\n- METHOD 3：Play chat games / 通过聊天游戏 / チャットゲームで遊ぶ / 채팅 게임으로 즐기기 / Jugar a juegos de chat / Jouer à des jeux de chat",
+      "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.32/pikapika-v1.8.32-ios_nosign-flutter_3.38.4.ipa",
+      "size": 22241531,
+      "versions": [
+        {
+          "version": "1.8.32",
+          "date": "2026-12-19T12:08:32Z",
+          "localizedDescription": "如果进去是浏览器, 在当前页面找密码输入到地址栏回车\n\n更新内容: 图片超分, 设置里找, 修复了patreon发电, 阅读器中的菜单变得丰富\n\n发电功能已经恢复,  订单有一小时到几天延迟\n用爱发电 限时活动, 填写推荐人, 双方多拿时长.\n\n若在软件里点了“网络加速”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\n\nThe author will not publish this software’s source code or build artifacts through any channel other than GitHub. This project is provided solely for programming communication and learning purposes. Please comply with all applicable laws and regulations in your jurisdiction. The author assumes no responsibility for any actions or consequences arising from your downloading, using, or distributing the source code or build artifacts of this project; any resulting legal disputes or liabilities shall be borne solely by you.\n\n作者不会在 GitHub 以外的任何渠道发布本软件的源代码或构建产物。本项目仅用于编程交流与学习之目的。请您遵守所在地适用的法律法规。对于您下载、使用、传播本项目源代码或构建产物所引发的任何行为与后果，作者不承担任何责任；由此产生的任何法律纠纷或责任均由您自行承担。\n\n作者は、GitHub 以外のいかなる手段でも本ソフトウェアのソースコードまたはビルド成果物を公開しません。本プロジェクトは、プログラミングに関する交流および学習目的のみに提供されます。居住地域で適用される法令を遵守してください。本プロジェクトのソースコードまたはビルド成果物のダウンロード、使用、配布等に起因する一切の行為および結果について、作者は責任を負いません。これにより生じたいかなる法的紛争または責任も、利用者ご自身が負担するものとします。\n\n작성자는 GitHub 이외의 어떠한 경로로도 본 소프트웨어의 소스 코드 및 빌드 산출물을 배포하지 않습니다. 본 프로젝트는 프로그래밍 교류 및 학습 목적에 한하여 제공됩니다. 거주 지역의 관련 법률 및 규정을 준수하시기 바랍니다. 본 프로젝트의 소스 코드 또는 빌드 산출물을 다운로드, 사용, 배포하는 행위로 인해 발생하는 모든 행위 및 결과에 대해 작성자는 어떠한 책임도 지지 않으며, 이로 인해 발생하는 모든 법적 분쟁 및 책임은 전적으로 사용자 본인에게 있습니다.\n\nEl autor no publicará el código fuente ni los artefactos de compilación de este software por ningún canal distinto de GitHub. Este proyecto se proporciona únicamente con fines de comunicación y aprendizaje de programación. Cumpla las leyes y normativas aplicables en su jurisdicción. El autor no asume responsabilidad alguna por las acciones o consecuencias derivadas de la descarga, uso o distribución del código fuente o de los artefactos de compilación de este proyecto; cualquier disputa o responsabilidad legal resultante será asumida exclusivamente por usted.\n\nL’auteur ne publiera pas le code source ni les artefacts de compilation de ce logiciel par un autre canal que GitHub. Ce projet est fourni uniquement à des fins d’échange et d’apprentissage en programmation. Veuillez respecter les lois et réglementations applicables dans votre juridiction. L’auteur décline toute responsabilité quant aux actes ou conséquences résultant du téléchargement, de l’utilisation ou de la diffusion du code source ou des artefacts de compilation de ce projet ; tout litige ou toute responsabilité juridique en découlant sera entièrement à votre charge.\n\npk://start\n\nPlease enter the above content into the application. / 请输入以上内容进入应用程序 / アプリケーションに入るには、上記の内容を入力してください。 / 애플리케이션에 들어가려면 위 내용을 입력하세요. / Para entrar en la aplicación, introduzca el contenido anterior. / Pour accéder à l’application, veuillez saisir le contenu ci-dessus.\n\n点击版本号7次注册\n\nSupport & contribute / 支持和发电 / 支援と応援 / 지원 및 후원 / Apoyar y contribuir / Soutenir et contribuer\n\n- Method 2：PATREON\n  - SETP 1:  Join / 入会 / 入会する / 가입 / Unirse / Adhérer\n  - STEP 2: Link / 绑定 / 連携 / 연결 / Vincular / Lier\n  - TIPS: (There may be up to a 1-hour delay. If it shows that you haven't contributed, refresh after a while. After that, it will renew automatically.) If the app cannot be opened automatically, please find the entry at the very bottom of the lightning icon section inside the app. If you have any issues, please open an issue in time. / （可能有最多1小时延迟，如果显示没有发电过一会儿要刷一下，之后就是自动续期了）。若无法自动打开APP，请到软件内闪电图标最下方寻找入口。有问题及时提出issue。 / （最大で1時間程度の遅延が発生する場合があります。発電していないと表示される場合は、しばらくしてから更新してください。その後は自動更新になります。）自動的にアプリを開けない場合は、アプリ内の稲妻アイコンの一番下にある入口をご確認ください。問題があれば、早めに Issue を作成してください。 / (최대 1시간 정도 지연될 수 있습니다. 발전한 적이 없다고 표시되면 잠시 후 새로고침해 보세요. 이후에는 자동 갱신됩니다.) 앱이 자동으로 열리지 않으면, 앱 내 번개 아이콘 섹션의 맨 아래에서 입구를 찾아주세요. 문제가 있으면 즉시 이슈를 등록해 주세요. / (Puede haber un retraso de hasta 1 hora. Si aparece que no has contribuido, actualiza después de un rato. Después, se renovará automáticamente.) Si la app no se abre automáticamente, busca la entrada al final de la sección del icono de rayo dentro de la app. Si tienes algún problema, abre un issue a tiempo. / (Il peut y avoir jusqu’à 1 heure de délai. Si l’application indique que vous n’avez pas contribué, actualisez après un moment. Ensuite, le renouvellement sera automatique.) Si l’application ne peut pas s’ouvrir automatiquement, veuillez chercher l’entrée tout en bas de la section de l’icône éclair dans l’application. En cas de problème, veuillez ouvrir une issue rapidement.\n- METHOD 3：Play chat games / 通过聊天游戏 / チャットゲームで遊ぶ / 채팅 게임으로 즐기기 / Jugar a juegos de chat / Jouer à des jeux de chat",
+          "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.32/pikapika-v1.8.32-ios_nosign-flutter_3.38.4.ipa",
+          "size": 22241531,
+          "buildVersion": "55",
+          "minOSVersion": "13.0",
+          "sha256": "860d813958cd24f2b9f74b27ac79a78d041ecf10878d0a15057e907bbf757ea5"
+        }
+      ],
+      "subtitle": "bika 哔咔 全平台客户端。A comic browser，support Android / iOS / MacOS / Windows / Linux."
+    },
+    {
+      "name": "PiliPlus",
+      "bundleIdentifier": "com.example.piliplus",
+      "developerName": "bggRGjQaUbCoE",
+      "localizedDescription": "最低系统要求：iOS 15.0+\n\n使用Flutter开发的BiliBili第三方客户端",
+      "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/bggrgjqaubcoe-piliplus.png",
+      "tintColor": "#007AFF",
+      "category": "other",
+      "version": "2.2.1",
+      "versionDate": "2026-11-14T08:11:53Z",
+      "versionDescription": "支持管理粉丝勋章\n支持进入直播间自动佩戴对应粉丝牌，默认关\n动态支持查看全文 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3420#issuecomment-6716986635\n支持更新已缓存视频的合集信息\n支持缓存/更新视频字幕、分段信息、音量均衡信息\n支持桌面端推荐 #3463 by @liaolon\n直播画中画、媒体通知添加刷新、弹幕显示按钮\n直播支持上报心跳、观看直播增加亲密度 #2073\n楼中楼评论支持线程式显示、保存评论链 #3351 by @My-Responsitories\n\n修复 bug\n修复音视频音频焦点问题 #2702\n修复部分视频评论显示不全 #3504\n修复私信失效卡片显示 #3481 by @HChaZZY\n修复动态详情页刷新指示器 #3477 by @PYH0809\n修复 iOS 登录验证码验证 #3484 by @ngbyspy\n修复 iOS 直播全屏底部边距 #3499 by @freejool\n修复 #3553 by @Tobiichi-Origuchi\n修复乐播旧控制地址导致的投屏失败 #3507 by @TG-Twilight\n修复 niri 退出画中画导致鼠标操作异常 #3471 by @Tobiichi-Origuchi\n修复播放器音量超过 100% 后的削波失真 #3448 by @No-World co-by @My-Responsitories",
+      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
+      "size": 25053075,
+      "versions": [
+        {
+          "version": "2.2.1",
+          "date": "2026-11-14T08:11:53Z",
+          "localizedDescription": "支持管理粉丝勋章\n支持进入直播间自动佩戴对应粉丝牌，默认关\n动态支持查看全文 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3420#issuecomment-6716986635\n支持更新已缓存视频的合集信息\n支持缓存/更新视频字幕、分段信息、音量均衡信息\n支持桌面端推荐 #3463 by @liaolon\n直播画中画、媒体通知添加刷新、弹幕显示按钮\n直播支持上报心跳、观看直播增加亲密度 #2073\n楼中楼评论支持线程式显示、保存评论链 #3351 by @My-Responsitories\n\n修复 bug\n修复音视频音频焦点问题 #2702\n修复部分视频评论显示不全 #3504\n修复私信失效卡片显示 #3481 by @HChaZZY\n修复动态详情页刷新指示器 #3477 by @PYH0809\n修复 iOS 登录验证码验证 #3484 by @ngbyspy\n修复 iOS 直播全屏底部边距 #3499 by @freejool\n修复 #3553 by @Tobiichi-Origuchi\n修复乐播旧控制地址导致的投屏失败 #3507 by @TG-Twilight\n修复 niri 退出画中画导致鼠标操作异常 #3471 by @Tobiichi-Origuchi\n修复播放器音量超过 100% 后的削波失真 #3448 by @No-World co-by @My-Responsitories",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
+          "size": 25053075,
+          "buildVersion": "5655",
+          "minOSVersion": "15.0",
+          "sha256": "79f2bea84ec9a89dc08cfbb67bc9a1c973a14eb6f58a4e8b90cb70f1f317ff79"
+        }
+      ],
+      "subtitle": "使用Flutter开发的BiliBili第三方客户端"
+    },
+    {
+      "name": "Pure Live",
+      "bundleIdentifier": "com.mystyle.purelive.liu",
+      "developerName": "liuchuancong",
+      "localizedDescription": "最低系统要求：iOS 15.6+\n\n纯粹直播:哔哩哔哩/虎牙/斗鱼/快手/抖音/网易cc/YY直播/Twitch直播/SOOP直播/M38自定义源应有尽有。",
+      "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/liuchuancong-pure_live.png",
+      "tintColor": "#007AFF",
+      "category": "other",
+      "version": "3.1.19",
+      "versionDate": "2026-10-10T04:32:55Z",
+      "versionDescription": "纯粹直播 v3.1.19\n版本  下载地址\nTV版  pure_live_TV\nWindows/macOS/Android/iOS版  pure_live\n🖥️ Windows 版\n- Portable ZIP：解压即用，无需安装\n- EXE 安装包：适合所有用户\n- MSIX 包：现代应用格式，支持干净卸载\n- 适配：Windows 10/11 x64\n🍎 macOS 版\n- macOS 桌面版\n- Universal：Apple Silicon + Intel\n- ZIP / DMG\n📱 Android 版\n- Android 8.0+（API 26，FFmpegKit 录制依赖要求）\n- ARM64-v8a\n- ARMv7\n- x86_64\n- 统一 SHA256 校验文件：ANDROID_SHA256SUM.txt\n🐧 Linux 版\n- Linux x64\n- DEB 安装包：适合 Debian/Ubuntu 及其衍生发行版\n- Portable ZIP / tar.gz：解压即用，无需安装\n🍎 iOS 版\n- unsigned iOS device application\n- TrollStore / ad-hoc IPA\n- ARM64\n🔧 Build Metadata\nBUILD_METADATA.json\n📝 本次更新\nversion: 3.1.19\n版本更新：\n- 修复部分bug",
+      "downloadURL": "https://github.com/liuchuancong/pure_live/releases/download/v3.1.19/PureLive-3.1.19-4108-ios-arm64-trollstore.ipa",
+      "size": 66858114,
+      "versions": [
+        {
+          "version": "3.1.19",
+          "date": "2026-10-10T04:32:55Z",
+          "localizedDescription": "纯粹直播 v3.1.19\n版本  下载地址\nTV版  pure_live_TV\nWindows/macOS/Android/iOS版  pure_live\n🖥️ Windows 版\n- Portable ZIP：解压即用，无需安装\n- EXE 安装包：适合所有用户\n- MSIX 包：现代应用格式，支持干净卸载\n- 适配：Windows 10/11 x64\n🍎 macOS 版\n- macOS 桌面版\n- Universal：Apple Silicon + Intel\n- ZIP / DMG\n📱 Android 版\n- Android 8.0+（API 26，FFmpegKit 录制依赖要求）\n- ARM64-v8a\n- ARMv7\n- x86_64\n- 统一 SHA256 校验文件：ANDROID_SHA256SUM.txt\n🐧 Linux 版\n- Linux x64\n- DEB 安装包：适合 Debian/Ubuntu 及其衍生发行版\n- Portable ZIP / tar.gz：解压即用，无需安装\n🍎 iOS 版\n- unsigned iOS device application\n- TrollStore / ad-hoc IPA\n- ARM64\n🔧 Build Metadata\nBUILD_METADATA.json\n📝 本次更新\nversion: 3.1.19\n版本更新：\n- 修复部分bug",
+          "downloadURL": "https://github.com/liuchuancong/pure_live/releases/download/v3.1.19/PureLive-3.1.19-4108-ios-arm64-trollstore.ipa",
+          "size": 66858114,
+          "buildVersion": "4108",
+          "minOSVersion": "15.6",
+          "sha256": "81f32db0a967bb7687ca33c75272f04e9c56357104907050134b4043500a1691"
+        }
+      ],
+      "subtitle": "纯粹直播:哔哩哔哩/虎牙/斗鱼/快手/抖音/网易cc/YY直播/Twitch直播/SOOP直播/M38自定义源应有尽有。"
+    },
+    {
+      "name": "Samae",
+      "bundleIdentifier": "com.hitori.samae",
+      "developerName": "Mikasa-san",
+      "localizedDescription": "最低系统要求：iOS 26.0+\n\na no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
+      "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/mikasa-san-samae.png",
+      "tintColor": "#007AFF",
+      "category": "other",
+      "version": "2.7.1",
+      "versionDate": "2026-12-22T15:27:07Z",
+      "versionDescription": "Added Mobile Gestalt support for iOS 27.3-27.4 beta 1",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
+      "size": 8638961,
+      "versions": [
+        {
+          "version": "2.7.1",
+          "date": "2026-12-22T15:27:07Z",
+          "localizedDescription": "Added Mobile Gestalt support for iOS 27.3-27.4 beta 1",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
+          "size": 8638961,
+          "buildVersion": "1",
+          "minOSVersion": "26.0",
+          "sha256": "f3e3098cd18e2fc76214b44b404f73164474fda0fd3a7e850b6cec2acf9aa375"
+        }
+      ],
+      "subtitle": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon..."
+    },
+    {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "developerName": "kolbicz",
+      "localizedDescription": "最低系统要求：iOS 15.0+\n\nFile browser, app data manager and cache cleaner for iOS 15 to 27 (worse_query and hotd0g sandbox escapes, no jailbreak)",
+      "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/kolbicz-wqfiles.png",
+      "tintColor": "#007AFF",
+      "category": "other",
+      "version": "0.9.92",
+      "versionDate": "2026-12-24T13:22:11Z",
+      "versionDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\nhotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See Signing: hotd0g.\n\nWorse Query Files 0.9.92\n\nPictures and videos open in full screen, and you can zoom into pictures. Files and whole folders can go to the Files app without a ZIP. When you move a file with a very long name, Cancel stays within reach. The Apps list no longer flickers during a scan.\n\nNew\n\n- Zoom for pictures (#140): pinch or double-tap to zoom in, and drag to move around.\n- Save to Files… (#143): hands files and folders to the Files app as they are, without a ZIP. Choose a folder on the device, in iCloud Drive or on a connected drive.\n  - It's in the touch and hold menu, also in search results. To save several items at once, tap Select and then the Share button.\n  - The originals stay where they are, and files keep their date.\n  - Items that can't be read and links are left out. WQ Files tells you how many before you choose the folder.\n  - The items are copied into WQ Files first, so a large folder needs that much free space for a while.\n\nImproved\n\n- Pictures in full screen (#140): pictures open without bars. Tap once to show the filename, Share and Open As, and tap again to hide them. Close with ✕, by pulling the picture down or by swiping from the left edge.\n- Videos in full screen (#140): videos open directly in full screen, and ✕ or a swipe down leads straight back to the folder. Pinching switches between fitting and filling the screen; the iOS video player can't zoom further. Audio files open as before.\n- WQ Files in the Files app (#143): it always appears there under On My iPhone. Before, it was missing until the first backup, because the Files app hides apps with an empty folder.\n- Share Names and Share Paths in a selection are now in the menu of the Share button, next to Save to Files….\n\nFixed\n\n- Flickering Apps list: the rows stay still while a scan runs, and only the progress line changes. Before, the text could get lighter and darker each time new icons arrived, mostly with App Store Icons on. Icons in the Cache Cleaner and in folders now appear without the flicker too.\n- Cancel when moving (#141): a very long filename no longer pushes Cancel and Move Here off the screen.\n- Missing bottom bar (#128): if the bar disappears on a start screen, it should come back after about a second. The cause isn't known yet. If you see it happen, please send the Log; the line starts with bottom bar:.\n\nTranslations\n\n- Everything new is translated in every language.\n\nCredit\n\nBionicblood asked for picture zoom and full screen (#140), and reported the covered Cancel button (#141) and the missing bottom bar (#128). i0ntempest asked for better integration with the Files app (#143).\n\nSandbox escapes: worse_query by forcequit (@forcequitOS) and hotd0g by lost (@lost_fnm), both GPL-3.0-or-later.",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.92/WQFiles.ipa",
+      "size": 4390961,
+      "versions": [
+        {
+          "version": "0.9.92",
+          "date": "2026-12-24T13:22:11Z",
+          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\nhotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See Signing: hotd0g.\n\nWorse Query Files 0.9.92\n\nPictures and videos open in full screen, and you can zoom into pictures. Files and whole folders can go to the Files app without a ZIP. When you move a file with a very long name, Cancel stays within reach. The Apps list no longer flickers during a scan.\n\nNew\n\n- Zoom for pictures (#140): pinch or double-tap to zoom in, and drag to move around.\n- Save to Files… (#143): hands files and folders to the Files app as they are, without a ZIP. Choose a folder on the device, in iCloud Drive or on a connected drive.\n  - It's in the touch and hold menu, also in search results. To save several items at once, tap Select and then the Share button.\n  - The originals stay where they are, and files keep their date.\n  - Items that can't be read and links are left out. WQ Files tells you how many before you choose the folder.\n  - The items are copied into WQ Files first, so a large folder needs that much free space for a while.\n\nImproved\n\n- Pictures in full screen (#140): pictures open without bars. Tap once to show the filename, Share and Open As, and tap again to hide them. Close with ✕, by pulling the picture down or by swiping from the left edge.\n- Videos in full screen (#140): videos open directly in full screen, and ✕ or a swipe down leads straight back to the folder. Pinching switches between fitting and filling the screen; the iOS video player can't zoom further. Audio files open as before.\n- WQ Files in the Files app (#143): it always appears there under On My iPhone. Before, it was missing until the first backup, because the Files app hides apps with an empty folder.\n- Share Names and Share Paths in a selection are now in the menu of the Share button, next to Save to Files….\n\nFixed\n\n- Flickering Apps list: the rows stay still while a scan runs, and only the progress line changes. Before, the text could get lighter and darker each time new icons arrived, mostly with App Store Icons on. Icons in the Cache Cleaner and in folders now appear without the flicker too.\n- Cancel when moving (#141): a very long filename no longer pushes Cancel and Move Here off the screen.\n- Missing bottom bar (#128): if the bar disappears on a start screen, it should come back after about a second. The cause isn't known yet. If you see it happen, please send the Log; the line starts with bottom bar:.\n\nTranslations\n\n- Everything new is translated in every language.\n\nCredit\n\nBionicblood asked for picture zoom and full screen (#140), and reported the covered Cancel button (#141) and the missing bottom bar (#128). i0ntempest asked for better integration with the Files app (#143).\n\nSandbox escapes: worse_query by forcequit (@forcequitOS) and hotd0g by lost (@lost_fnm), both GPL-3.0-or-later.",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.92/WQFiles.ipa",
+          "size": 4390961,
+          "buildVersion": "161",
+          "minOSVersion": "15.0",
+          "sha256": "f56f04d6a9b323842715ba13f2ce81736861d8ec843c017c04d4117d8aed59ca"
+        }
+      ],
+      "subtitle": "File browser, app data manager and cache cleaner for iOS 15 to 27..."
+    }
+  ],
+  "news": []
+}
