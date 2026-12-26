@@ -67,20 +67,20 @@
       "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/pxx917144686-app.png",
       "tintColor": "#007AFF",
       "category": "other",
-      "version": "3.3.3",
-      "versionDate": "2026-12-26T07:32:44Z",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.3/APP_3.3.3.ipa",
-      "size": 70289665,
+      "version": "3.3.4",
+      "versionDate": "2026-12-26T09:57:05Z",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.4/APP_3.3.4.ipa",
+      "size": 70370411,
       "versions": [
         {
-          "version": "3.3.3",
-          "date": "2026-12-26T07:32:44Z",
-          "localizedDescription": "1.改进：下架应用 图标显示",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.3/APP_3.3.3.ipa",
-          "size": 70289665,
+          "version": "3.3.4",
+          "date": "2026-12-26T09:57:05Z",
+          "localizedDescription": "1.改进：TF页的ipa下载器，从 Swift 改成 Rust",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.4/APP_3.3.4.ipa",
+          "size": 70370411,
           "buildVersion": "1",
           "minOSVersion": "17.0",
-          "sha256": "b79bb72dc5c48304926d409e1faf2e671ce3d34731fe3daa34a6b92654199481"
+          "sha256": "968ca5f93147fcc0047269d183a14772ee160ed0404401cf0b198c3fd2f901f8"
         }
       ],
       "subtitle": "多区账号切换、应用降级、IPA提取与签名助手"
@@ -94,19 +94,19 @@
       "tintColor": "#007AFF",
       "category": "other",
       "version": "13.5",
-      "versionDate": "2026-12-20T18:14:06Z",
-      "downloadURL": "https://github.com/mapix3/AyuGram-iOS/releases/download/build-229501/AyuGram-custom-229501.ipa",
-      "size": 105304647,
+      "versionDate": "2026-12-26T13:19:21Z",
+      "downloadURL": "https://github.com/mapix3/AyuGram-iOS/releases/download/build-230301/AyuGram-custom-230301.ipa",
+      "size": 119875139,
       "versions": [
         {
           "version": "13.5",
-          "date": "2026-12-20T18:14:06Z",
+          "date": "2026-12-26T13:19:21Z",
           "localizedDescription": "Unsigned IPAs; re-sign them with your installer. Published to users with the Publish update workflow.",
-          "downloadURL": "https://github.com/mapix3/AyuGram-iOS/releases/download/build-229501/AyuGram-custom-229501.ipa",
-          "size": 105304647,
-          "buildVersion": "229501",
+          "downloadURL": "https://github.com/mapix3/AyuGram-iOS/releases/download/build-230301/AyuGram-custom-230301.ipa",
+          "size": 119875139,
+          "buildVersion": "230301",
           "minOSVersion": "15.0",
-          "sha256": "47d95db83da5a461ea8954758b5c066e0b541e79ff0756ad90c369a4fb119abe"
+          "sha256": "7d905b06a36ce77033370b758cb3029efe53067ff784e5e6adafae85ff386f47"
         }
       ],
       "subtitle": "Unofficial open-source AyuGram iOS client: ghost mode, saved message..."
@@ -561,20 +561,20 @@
       "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/bggrgjqaubcoe-piliplus.png",
       "tintColor": "#007AFF",
       "category": "other",
-      "version": "2.2.1",
-      "versionDate": "2026-11-14T08:11:53Z",
-      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
-      "size": 25053075,
+      "version": "2.2.2",
+      "versionDate": "2026-12-26T10:43:06Z",
+      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2%2B5717.ipa",
+      "size": 25152372,
       "versions": [
         {
-          "version": "2.2.1",
-          "date": "2026-11-14T08:11:53Z",
-          "localizedDescription": "支持管理粉丝勋章\n支持进入直播间自动佩戴对应粉丝牌，默认关\n动态支持查看全文 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3420#issuecomment-6716986635\n支持更新已缓存视频的合集信息\n支持缓存/更新视频字幕、分段信息、音量均衡信息\n支持桌面端推荐 #3463 by @liaolon\n直播画中画、媒体通知添加刷新、弹幕显示按钮\n直播支持上报心跳、观看直播增加亲密度 #2073\n楼中楼评论支持线程式显示、保存评论链 #3351 by @My-Responsitories\n\n修复 bug\n修复音视频音频焦点问题 #2702\n修复部分视频评论显示不全 #3504\n修复私信失效卡片显示 #3481 by @HChaZZY\n修复动态详情页刷新指示器 #3477 by @PYH0809\n修复 iOS 登录验证码验证 #3484 by @ngbyspy\n修复 iOS 直播全屏底部边距 #3499 by @freejool\n修复 #3553 by @Tobiichi-Origuchi\n修复乐播旧控制地址导致的投屏失败 #3507 by @TG-Twilight\n修复 niri 退出画中画导致鼠标操作异常 #3471 by @Tobiichi-Origuchi\n修复播放器音量超过 100% 后的削波失真 #3448 by @No-World co-by @My-Responsitories",
-          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
-          "size": 25053075,
-          "buildVersion": "5655",
+          "version": "2.2.2",
+          "date": "2026-12-26T10:43:06Z",
+          "localizedDescription": "支持离线听音频\n支持只缓存视频音频\n支持自动刷新账号 Token\n合集列表支持缓存所有分 P\n媒体通知添加切换上/下一个按钮\n支持极验v4登录验证 #3766 by @a2722\n支持复制直播弹幕/SC 文本 #3729 by @SummerRay160\n其他\n\n修复 bug\n修复 #3611 #3675\n修复视频 CDN 链接\n修复 #3608 by @milk2715093695\n修复 HTTP/2 #3712 by @wulian-blink\nLinux 去掉最小窗口限制 #3579 by @AoiAihana\n修复 macOS 窗口问题 #3672 by @milk2715093695",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2%2B5717.ipa",
+          "size": 25152372,
+          "buildVersion": "5717",
           "minOSVersion": "15.0",
-          "sha256": "79f2bea84ec9a89dc08cfbb67bc9a1c973a14eb6f58a4e8b90cb70f1f317ff79"
+          "sha256": "58188fbde881db4372ebf63c15df1fba289e6b5310967c07322ba581dd01afd5"
         }
       ],
       "subtitle": "使用Flutter开发的BiliBili第三方客户端"
