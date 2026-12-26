@@ -34,6 +34,32 @@
       "subtitle": "轻量级跨平台文件与剪贴板互通工具，支持 Windows、iOS 与 Android..."
     },
     {
+      "name": "Andarium",
+      "bundleIdentifier": "com.imxieyi.andarium",
+      "developerName": "imxieyi",
+      "localizedDescription": "系统版本要求：iOS 26.0+\nRun Android with real Linux kernel natively on iOS.",
+      "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/imxieyi-kernarium.png",
+      "tintColor": "#007AFF",
+      "category": "other",
+      "version": "1.4",
+      "versionDate": "2026-12-25T17:17:42Z",
+      "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.4/Andarium-1.4-27.ipa",
+      "size": 1288224509,
+      "versions": [
+        {
+          "version": "1.4",
+          "date": "2026-12-25T17:17:42Z",
+          "localizedDescription": "What's new\n- Face ID and Touch ID: unlock Android and sign in to apps. Turn it on under Security on Home. After the next start, set a PIN and add a fingerprint in Android's settings.\n- Clipboard: Android and this device can share copied text in both directions. Turn it on under Capabilities on Home, where you can also see how to allow pasting without iOS asking each time.\n- Device discovery: Android apps can find printers, speakers and other devices on your local network. Turn it on under Capabilities on Home.\n- Performance: apps open up to 5% faster than in 1.3. With JIT, they open up to 23% faster than in 1.3 with JIT.\n- Screen readers: with VoiceOver on, the side keys move to the bottom of the screen (except on a folding iPhone), and you can turn on Android's screen reader from VoiceOver's Actions.\n- New languages: Arabic, French, German, Korean, Polish, Portuguese (Brazil), Russian, Turkish, Ukrainian and Vietnamese.\n- Fixes and improvements:\n  - Android's security patch level is now December 1, 2026\n  - New Android profiles use this device's language and text-to-speech voices by default\n  - On iPhone, notices, Stats and the icons on the side keys rotate with Android\n  - Settings is available from the side keys in Recovery\n  - ADB over network can start with Android\n  - Fixed crashes in some 32-bit apps that show web pages\n  - Fixed Android sometimes having no sound\n  - Fewer freezes while another app prepares its graphics\n\nThanks to @H644b for the first work on the Recovery controls, to @johanntan for the first work on reaching the side keys with VoiceOver, to @reece4277 for making ADB over network start with Android and for fixing a freeze with StikDebug, and to @Tux1996 for work on Android's network.\n\nSideloading\nSee Andarium's official site for the AltStore or SideStore source, install steps and requirements. If you install by hand, the IPA is attached below.\n\nPrebuilt artifacts\n- android-6.18-arm64-4k-20261223-kcrc3-android-arm64.tar.gz: the accepted Android kernel bundle. Extract it into .build/kernel/artifacts/....",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.4/Andarium-1.4-27.ipa",
+          "size": 1288224509,
+          "buildVersion": "27",
+          "minOSVersion": "26.0",
+          "sha256": "ae05d8d8f17a6c5afa3148ec611a6e625a6dd6acea8bfbb55a814d9e16a8dbd5"
+        }
+      ],
+      "subtitle": "Run Android with real Linux kernel natively on iOS."
+    },
+    {
       "name": "APP降级",
       "bundleIdentifier": "com.pxx917144686.App",
       "developerName": "pxx917144686",
@@ -41,23 +67,49 @@
       "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/pxx917144686-app.png",
       "tintColor": "#007AFF",
       "category": "other",
-      "version": "3.3.1",
-      "versionDate": "2026-12-24T08:52:22Z",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
-      "size": 70117452,
+      "version": "3.3.2",
+      "versionDate": "2026-12-25T17:39:02Z",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.2/APP_3.3.2.ipa",
+      "size": 70257601,
       "versions": [
         {
-          "version": "3.3.1",
-          "date": "2026-12-24T08:52:22Z",
+          "version": "3.3.2",
+          "date": "2026-12-25T17:39:02Z",
           "localizedDescription": "1.修改：修改一些内容",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
-          "size": 70117452,
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.2/APP_3.3.2.ipa",
+          "size": 70257601,
           "buildVersion": "1",
           "minOSVersion": "17.0",
-          "sha256": "947369803f6e054091e3dcfc159c72c2d038757406b3197599190bb71aac2d54"
+          "sha256": "b6b836bddc39eaa5e49d7bbf17809cc2d360bd35eb41e31341634b144a8f3bc9"
         }
       ],
       "subtitle": "多区账号切换、应用降级、IPA提取与签名助手"
+    },
+    {
+      "name": "AyuGram",
+      "bundleIdentifier": "org.ayugram.ios",
+      "developerName": "mapix3",
+      "localizedDescription": "系统版本要求：iOS 15.0+\nUnofficial open-source AyuGram iOS client: ghost mode, saved message history, appearance tweaks.          НЕ официальный open-source AyuGram для iOS — клиент Telegram на базе Swiftgram: режим призрака, история сообщений. Support: https/t.me/distressedx2x",
+      "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/mapix3-ayugram-ios.png",
+      "tintColor": "#007AFF",
+      "category": "other",
+      "version": "13.5",
+      "versionDate": "2026-12-20T18:14:06Z",
+      "downloadURL": "https://github.com/mapix3/AyuGram-iOS/releases/download/build-229501/AyuGram-custom-229501.ipa",
+      "size": 105304647,
+      "versions": [
+        {
+          "version": "13.5",
+          "date": "2026-12-20T18:14:06Z",
+          "localizedDescription": "Unsigned IPAs; re-sign them with your installer. Published to users with the Publish update workflow.",
+          "downloadURL": "https://github.com/mapix3/AyuGram-iOS/releases/download/build-229501/AyuGram-custom-229501.ipa",
+          "size": 105304647,
+          "buildVersion": "229501",
+          "minOSVersion": "15.0",
+          "sha256": "47d95db83da5a461ea8954758b5c066e0b541e79ff0756ad90c369a4fb119abe"
+        }
+      ],
+      "subtitle": "Unofficial open-source AyuGram iOS client: ghost mode, saved message..."
     },
     {
       "name": "哔哩哔哩",
@@ -84,6 +136,32 @@
         }
       ],
       "subtitle": "一个通过 iOS 逆向分析实现的 无广告版哔哩哔哩 客户端，感谢使用，欢迎Star。"
+    },
+    {
+      "name": "BiliSail",
+      "bundleIdentifier": "dev.bilisail.bilisail",
+      "developerName": "CKopoer",
+      "localizedDescription": "系统版本要求：iOS 15.0+\nA cross-platform Bilibili third-party client focused on viewing experience | 跨平台B站第三方客户端 - 专注观看体验",
+      "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/ckopoer-bilisail.png",
+      "tintColor": "#007AFF",
+      "category": "other",
+      "version": "1.3.4",
+      "versionDate": "2026-12-25T13:40:45Z",
+      "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.4%2B2/BiliSail-1.3.4%2B2-ios-arm64-unsigned.ipa",
+      "size": 49083695,
+      "versions": [
+        {
+          "version": "1.3.4",
+          "date": "2026-12-25T13:40:45Z",
+          "localizedDescription": "⚠️ 重要提醒\n\n默认界面字体已从 HarmonyOS Sans 改为抖音美好体。 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观与显示 → 界面字体」选回 HarmonyOS Sans，后续启动和升级都会保留这项选择。\n\n从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。 登录后，请前往「设置 → 推荐与过滤 → 推荐来源」选择 App 推荐。\n\nBiliSail 1.3.4+2 · 移动端小窗、快速收藏与动态抽奖 ⛵\n\n本次汇总自 1.3.4+1 以来的更新。Android 和 iOS 支持在哔帆内边看边逛，可在应用内小窗与系统画中画之间选择。视频收藏、播放器截图、动态抽奖和图片浏览也有改进。\n\n🎬 播放、小窗与截图\n\n- 应用内小窗 点播放器的小窗按钮可返回浏览页继续播放。小窗支持拖动吸边、双指缩放、播放／暂停和点播进度调整，点还原可回到原播放页，点关闭会暂停当前内容。\n- 小窗方式可选 在「设置 → 播放与进度 → 小窗播放方式」中选择「应用内小窗」或「应用外小窗」。Android 默认使用系统画中画，iOS 默认使用应用内小窗。应用内模式可开启「返回时自动小窗」，在播放中返回浏览页时自动收起，默认关闭。\n- iOS 系统画中画 兼容设备和片源可用系统画中画跨应用观看。当前片源无法使用系统画中画时（例如独立 HDR／杜比视界输出），可选择本次改用应用内小窗，跨应用显示及系统控件仍待真机验证。\n- 播放器截图 新增 Android 解码直出和 Media3 SDR 截图，Android 14 及以上的 Media3 还支持明确标记为 PQ 或 HLG 的视频。支持的 media_kit HDR／杜比视界画面也可截图，保存为 SDR JPEG。\n\n✨ 视频互动与动态\n\n- 快速收藏 普通视频和精选可点按「收藏」直接加入默认收藏夹，成功后可点提示中的「修改」调整所属收藏夹。长按「收藏」或点按「已收藏」可直接打开选择框。可在「设置 → 播放界面与手势 → 快速收藏」切换，Android 手机、平板和 iOS 默认开启。反馈 #265\n- 点赞、投币与一键三连 更新互动请求的登录授权选择。有当前账号的有效 App 授权时优先使用 App 通道，仅有 Web 凭据时继续使用 Web。收藏也使用同样的选择规则，部分操作被拒绝时会显示对应的错误提示和业务码。\n- 动态抽奖 点击动态正文的抽奖链接或预约、充电卡片中的奖品，可在应用内查看哔哩哔哩官方页面上的参与条件、奖品及开奖结果。原动态允许转发时，可从普通抽奖窗口打开「转发原动态」编辑框。\n\n🖼️ 图片与列表布局\n\n- 双击缩放图片 在图片查看器双击可围绕点击位置放大，再双击可平滑恢复适应窗口的比例。触屏和鼠标均支持。\n- 窄屏视频双列 修正首页、搜索等页面的列数计算。在实际宽度能容纳两张卡片时保留双列，改善窄屏或调大标题字号后过早变成单列的问题。\n\n🛠️ 构建\n\n- Windows 打包 同步 MSYS2 与下载封装组件的构建工具链。\n\n完整更新范围：v1.3.4+1 → v1.3.4+2\n\n国内下载：夸克网盘\n\n📦 构建与安装说明\n\n- 源码提交：17dbd266a4afe558c0435932dd063a0c249dd883\n- Flutter stable；各平台 SDK、签名信息及 mux 源码归档见 Actions 构建记录 中所列的来源构建产物。\n- BiliSail-1.3.4+2-release-bundle.zip 汇总本次所选平台的安装包、签名公钥证书、构建信息、mux 源码归档、SHA-256 校验文件与第三方说明，可一次下载。\n- Windows 同时提供 MSIX、MSI 和 EXE 安装包；EXE 内嵌同一 MSI，任选一种安装。MSI 向导可选择安装目录，EXE 通过 Options → Browse 选择，升级默认沿用原目录。三者复用同一签名证书，测试签名需先信任包旁的 .cer。\n- Android 复用仓库配置的固定 release keystore；macOS 仅 ad-hoc 签名，未 notarize。\n- macOS 分别提供 Apple Silicon arm64 与 Intel x64 DMG，按芯片选择；打开后将 BiliSail.app 拖到 Applications 安装。\n- iOS 提供 arm64 未签名 IPA，安装前须使用自己的 Apple 证书及 provisioning profile 签名。\n- Linux x64 提供 AppImage、DEB 和 Flatpak。AppImage 和 DEB 以 Ubuntu 24.04 为基线，可在下载目录运行 sudo apt install ./BiliSail-1.3.4+2-linux-x64.deb 安装 DEB。Flatpak 使用 Freedesktop 25.08 runtime。优先使用原生 Wayland，兼容 X11 桌面。登录需可用的系统 Secret Service。...",
+          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.4%2B2/BiliSail-1.3.4%2B2-ios-arm64-unsigned.ipa",
+          "size": 49083695,
+          "buildVersion": "2",
+          "minOSVersion": "15.0",
+          "sha256": "903d72debac39bdf55be555178ad7d5710781b60a218e6c3120780f6173c4dd6"
+        }
+      ],
+      "subtitle": "A cross-platform Bilibili third-party client focused on viewing experience |..."
     },
     {
       "name": "CatLoc",
@@ -136,6 +214,32 @@
         }
       ],
       "subtitle": "DouDuo：适配 iPhone Duo / iPad 的第三方抖音客户端——原生播放、秒开 + 50..."
+    },
+    {
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "developerName": "huami1314",
+      "localizedDescription": "系统版本要求：iOS 16.0+\niOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
+      "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/huami1314-facet.png",
+      "tintColor": "#007AFF",
+      "category": "other",
+      "version": "0.2.6",
+      "versionDate": "2026-12-20T17:15:54Z",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
+      "size": 2621336,
+      "versions": [
+        {
+          "version": "0.2.6",
+          "date": "2026-12-20T17:15:54Z",
+          "localizedDescription": "English | 简体中文\n\nSwitch Operation & Verification Guide (PDF)\n\n- English: Facet_Switches_Verification_Guide_EN.pdf\n- 简体中文: Facet_Switches_Verification_Guide_ZH.pdf\n\nAdded\n\n- AirDrop Permanent “Everyone” Mode (Tools → AirDrop): removes the 10-minute automatic revert back to “Contacts Only” across all regions (including Mainland China models). Applies immediately without rebooting or respringing, with optional direct “Everyone” switch and one-tap restore.\n- Apple Watch Cross-Version Pairing (Tools → Watch Pairing): unlocks NanoRegistry compatibility bounds and retired chip-ID restrictions so lower-iOS iPhones can pair newer watchOS watches without updating iOS, and newer iOS can pair older Apple Watch models (existing paired Watch data is preserved).\n- Liquid Glass Customization (Tools → Liquid Glass): live preview card; applies on Refresh SpringBoard:\n  - Hide iOS 27 black drop shadows under clear Liquid Glass: removes the dark shadows beneath transparent Liquid Glass controls and bars for a cleaner appearance (verify with Home Screen icons set to Clear mode).\n  - Per-surface rim highlight removal: strip bright specular borders independently on the Dock, folders, widgets, or across all surfaces while keeping glass refraction.\n  - Surface & app controls: revert Dock to classic blur, enable flat Home Screen icons, enable Liquid Glass on older-SDK native UIKit/SwiftUI apps, override developer Info.plist Liquid Glass opt-outs, and adjust highlight/border opacity.\n- CarPlay Wallpaper Replacement (Tools → CarPlay Wallpaper): preview Dark and Light CarPlay wallpapers, replace single or batch slots at native dimensions with automatic backups and restore; reconnect CarPlay to apply.\n- New System Tweaks (apply on Refresh SpringBoard): numeric Wi-Fi / signal RSSI (dBm) in status bar, single-tap status bar to open Control Center (tap left time or right signal/battery area outside the Dynamic Island pill), suppress “No SIM Card Installed” alerts, allow window resizing for all apps, skip unlock icon fly-in animation, disable App Switcher snapshots, disable wallpaper parallax, allow notification banners during screen sharing, haptic tap on Raise to Wake, and show internal diagnostic widgets....",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
+          "size": 2621336,
+          "buildVersion": "1",
+          "minOSVersion": "16.0",
+          "sha256": "fb7641b3f4991f6e57b71028038d2dbed7369de3f883cabe1bdca7362c3e0978"
+        }
+      ],
+      "subtitle": "iOS Wallet card face, status bar & system customization utility (iOS..."
     },
     {
       "name": "GestaltX",
@@ -320,7 +424,7 @@
       "subtitle": "液态玻璃助手：直板 iPhone 数据层开启微信、QQ、X、微博、淘宝、小红书、哔哩哔哩、大众点评、TikTok..."
     },
     {
-      "name": "MeasurementPoC",
+      "name": "MetricTop",
       "bundleIdentifier": "com.research.metricmeasurement-poc",
       "developerName": "abooodix0",
       "localizedDescription": "系统版本要求：iOS 26.0+\nCocoaTop-inspired iOS process monitor with live CPU and RAM readings and trace-based process details.",
@@ -328,22 +432,47 @@
       "tintColor": "#007AFF",
       "category": "other",
       "version": "0.1.0",
-      "versionDate": "2026-12-06T01:48:29Z",
-      "downloadURL": "https://github.com/abooodix0/SysMetricMeasurement/releases/download/v0.1.0/MetricMeasurement-v0.1.0.ipa",
-      "size": 1333733,
+      "versionDate": "2026-12-26T05:39:25Z",
+      "downloadURL": "https://github.com/softmgr/Sideload/releases/download/MetricTop_v0.1.0/MetricTop_0.1.0-iOS26.ipa",
+      "size": 1348470,
       "versions": [
         {
           "version": "0.1.0",
-          "date": "2026-12-06T01:48:29Z",
-          "localizedDescription": "Changes\n\n- Show live device-wide used RAM and CPU usage in the process list.\n- Add an app icon and refine the process monitor interface.\n\nThe IPA targets iOS 26.0 or later and requires signing before installation.",
-          "downloadURL": "https://github.com/abooodix0/SysMetricMeasurement/releases/download/v0.1.0/MetricMeasurement-v0.1.0.ipa",
-          "size": 1333733,
+          "date": "2026-12-26T05:39:25Z",
+          "localizedDescription": "· Show live device-wide used RAM and CPU usage in the process list.\n· Add an app icon and refine the process monitor interface.\nThe IPA targets iOS 26.0 or later and requires signing before installation.",
+          "downloadURL": "https://github.com/softmgr/Sideload/releases/download/MetricTop_v0.1.0/MetricTop_0.1.0-iOS26.ipa",
+          "size": 1348470,
           "buildVersion": "1",
           "minOSVersion": "26.0",
-          "sha256": "2545c5da7401dd94252eaee31361809215c7a356a98387efb275413c5e05dd11"
+          "sha256": "055b5f82d2862e978c445e9e8cdbcc9650163879d2c217b097737812c059dd99"
         }
       ],
       "subtitle": "CocoaTop-inspired iOS process monitor with live CPU and RAM readings and..."
+    },
+    {
+      "name": "Nagram",
+      "bundleIdentifier": "xyz.nextalone.nagram",
+      "developerName": "NextAlone",
+      "localizedDescription": "系统版本要求：iOS 15.0+",
+      "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/nextalone-nagram-ios.png",
+      "tintColor": "#007AFF",
+      "category": "other",
+      "version": "13.5.1",
+      "versionDate": "2026-12-26T04:49:41Z",
+      "downloadURL": "https://github.com/NextAlone/Nagram-iOS/releases/download/v13.5.1-283676/Nagram-13.5.1-283676.ipa",
+      "size": 138294479,
+      "versions": [
+        {
+          "version": "13.5.1",
+          "date": "2026-12-26T04:49:41Z",
+          "localizedDescription": "新增\n\n- 设置-Nagram-聊天 新增「隐藏频道发送 Star 表情回应」与「发送 Star 表情回应前确认」开关（需要 Telegram Premium）。\n\n修复\n\n- 「对话列表」 | 滑动露出操作栏后切换文件夹时，行内容溢出到相邻文件夹、界面错位及切回后操作栏未自动收起的问题；\n- 「对话列表」 | 打开话题群组返回后，相邻文件夹右侧边缘残留高亮色块的问题；\n- 「对话列表」 | 下拉刷新回弹时顶部分组文件夹选中胶囊圆角丢失变方的问题；\n- 「全部会话」 | 隐藏「全部会话」文件夹后，长按底栏聊天按钮选择「所有聊天」无法进入的问题；\n- 「发言身份」 | 切换发言身份的选择浮窗重复弹出且旧弹窗不消失的问题；\n- 「自动翻译」 | 开启自动翻译的频道每次进入都会重新翻译最后一条消息的问题；\n- 「底栏」 | iPad 端底栏标签显示设置未生效的问题。\n\n安装\n\n- TestFlight：直接安装，自动更新，推荐使用。\n- IPA：频道里的 IPA 没有签名，不能直接安装。需要用自己的证书签名后侧载（如 AltStore、SideStore、Sideloadly、TrollStore）。自行签名的安装包收不到推送通知，扩展（分享、小组件等）是否可用取决于签名方式。",
+          "downloadURL": "https://github.com/NextAlone/Nagram-iOS/releases/download/v13.5.1-283676/Nagram-13.5.1-283676.ipa",
+          "size": 138294479,
+          "buildVersion": "283676",
+          "minOSVersion": "15.0",
+          "sha256": "367d82f9bfec6ce7745eac08efb35bb830650d2933c4c745c3c57699a6bbb78d"
+        }
+      ]
     },
     {
       "name": "Opaline",
@@ -502,6 +631,32 @@
       "subtitle": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)"
     },
     {
+      "name": "Reynard",
+      "bundleIdentifier": "com.minh-ton.Reynard",
+      "developerName": "minh-ton",
+      "localizedDescription": "系统版本要求：iOS 13.0+\nA Gecko-based web browser for iOS 13+.",
+      "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/minh-ton-reynard-browser.png",
+      "tintColor": "#007AFF",
+      "category": "other",
+      "version": "0.26.1",
+      "versionDate": "2026-12-23T20:09:29Z",
+      "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.1/Reynard.ipa",
+      "size": 111415080,
+      "versions": [
+        {
+          "version": "0.26.1",
+          "date": "2026-12-23T20:09:29Z",
+          "localizedDescription": "Changes\n\nFull Changelog: https://github.com/minh-ton/reynard-browser/compare/0.26.0...0.26.1\n\nThis is a minor release that fixes issues found in 0.26.0. For the complete list of changes, see the 0.26.0 release notes.\n\nBug Fixes\n- Fixed an issue where tabs would freeze or show blank content after closing another tab from the tab overview.\n- Fixed an issue where some fixed or sticky elements would lag behind the toolbar animation.",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.1/Reynard.ipa",
+          "size": 111415080,
+          "buildVersion": "53bdb20",
+          "minOSVersion": "13.0",
+          "sha256": "27f9ad7d04a496abaa64b7bffb042a72c886980a4bec5895ee118783a6b254cf"
+        }
+      ],
+      "subtitle": "A Gecko-based web browser for iOS 13+."
+    },
+    {
       "name": "Reza",
       "bundleIdentifier": "app.swiftgram.ios",
       "developerName": "RegramDev",
@@ -554,6 +709,32 @@
       "subtitle": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon..."
     },
     {
+      "name": "随身听书",
+      "bundleIdentifier": "com.wang.ssts",
+      "developerName": "whykang",
+      "localizedDescription": "系统版本要求：iOS 15.0+\n电子书插件包: \nhttps://gitee.com/whykan/ssxz/raw/master/ebook.zip\n听书插件包: \nhttps://gitee.com/whykan/ssxz/raw/master/Sources-v5.7.zip\n随身听书 安卓和iOS版 —— 一个聚合听书工具，支持自定义源",
+      "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/whykang-ssts--android.png",
+      "tintColor": "#007AFF",
+      "category": "other",
+      "version": "6.1",
+      "versionDate": "2026-12-20T03:59:50Z",
+      "downloadURL": "https://github.com/whykang/ssts--Android/releases/download/v6.1/ssts-ios-6.1-unsigned.ipa",
+      "size": 17141317,
+      "versions": [
+        {
+          "version": "6.1",
+          "date": "2026-12-20T03:59:50Z",
+          "localizedDescription": "为了更好的持续维护本软件，本版本开始加入了 pro 用户专属功能。\n\n🎧 播放体验\n\n- 全新设计播放界面，优化操作布局与视觉效果。\n- 新增播放器主题，支持经典、沉浸、黑胶、极简、文稿五种风格，经典模式免费，其他主题为 Pro 专属。\n- 新增高级音效，提供多种听感选择。【Pro】\n- 新增智能识别并跳过片头片尾，保留手动设置。【Pro】\n- 优化跳过静音算法，减少轻声、呼吸声及句尾被误删的问题。\n- 新增通知栏按钮布局，支持默认、听书、切集三种模式。\n- 优化循环播放按钮及章节切换体验。\n\n📝 智能文稿\n\n- 新增音频文稿识别功能，支持普通话、粤语、英语、日语及自动识别。\n- 支持文稿实时滚动、同步高亮、点击文字跳转播放。\n- 支持文稿搜索及全书搜索。\n- 支持优先读取已有字幕和内嵌歌词，不消耗识别次数。\n- 支持打开文稿时自动识别，可手动关闭。\n- 支持 HLS 分段点播音频识别，优先识别当前播放位置附近的内容。\n- 识别模型按需下载。\n- 普通用户可免费体验 3 次文稿识别。\n- 无限次文稿识别。【Pro】\n\n☁️ 网盘与阅读\n\n- 新增迅雷云盘支持。\n- 优化网盘登录页面及显示适配。\n- 优化网盘在线播放稳定性。\n- 增强 EPUB 电子书解析能力，提升本地及网盘电子书兼容性。\n\n🎨 界面优化\n\n- 优化书架首页、迷你播放器及底部导航栏。\n- 优化章节目录、定时关闭、倍速和音量弹窗。\n- 精简设置页面，减少冗余说明。\n- 优化小屏幕及大字号显示效果。\n\n🛠️ 性能优化与问题修复\n\n- 优化应用启动速度，减少启动白屏时间。\n- 优化页面加载及列表滚动流畅度。\n- 修复按集定时关闭可能导致的闪退问题。\n- 修复部分音源反复加载、暂停及循环重试问题。\n- 修复朗读过程中异常暂停及崩溃问题。\n- 优化后台播放稳定性。\n- 修复其他已知问题，提升整体使用体验。",
+          "downloadURL": "https://github.com/whykang/ssts--Android/releases/download/v6.1/ssts-ios-6.1-unsigned.ipa",
+          "size": 17141317,
+          "buildVersion": "11",
+          "minOSVersion": "15.0",
+          "sha256": "e3e7e85d66e0bf75e982cd4bfa588eef4de75e1a0e7f3bcd0aae02b93f73dac6"
+        }
+      ],
+      "subtitle": "随身听书 安卓和iOS版 —— 一个聚合听书工具，支持自定义源"
+    },
+    {
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
@@ -561,20 +742,20 @@
       "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/kolbicz-wqfiles.png",
       "tintColor": "#007AFF",
       "category": "other",
-      "version": "0.9.92",
-      "versionDate": "2026-12-24T13:22:11Z",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.92/WQFiles.ipa",
-      "size": 4390961,
+      "version": "0.9.93",
+      "versionDate": "2026-12-25T22:20:46Z",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.93/WQFiles.ipa",
+      "size": 4409193,
       "versions": [
         {
-          "version": "0.9.92",
-          "date": "2026-12-24T13:22:11Z",
-          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\nhotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See Signing: hotd0g.\n\nWorse Query Files 0.9.92\n\nPictures and videos open in full screen, and you can zoom into pictures. Files and whole folders can go to the Files app without a ZIP. When you move a file with a very long name, Cancel stays within reach. The Apps list no longer flickers during a scan.\n\nNew\n\n- Zoom for pictures (#140): pinch or double-tap to zoom in, and drag to move around.\n- Save to Files… (#143): hands files and folders to the Files app as they are, without a ZIP. Choose a folder on the device, in iCloud Drive or on a connected drive.\n  - It's in the touch and hold menu, also in search results. To save several items at once, tap Select and then the Share button.\n  - The originals stay where they are, and files keep their date.\n  - Items that can't be read and links are left out. WQ Files tells you how many before you choose the folder.\n  - The items are copied into WQ Files first, so a large folder needs that much free space for a while.\n\nImproved\n\n- Pictures in full screen (#140): pictures open without bars. Tap once to show the filename, Share and Open As, and tap again to hide them. Close with ✕, by pulling the picture down or by swiping from the left edge.\n- Videos in full screen (#140): videos open directly in full screen, and ✕ or a swipe down leads straight back to the folder. Pinching switches between fitting and filling the screen; the iOS video player can't zoom further. Audio files open as before.\n- WQ Files in the Files app (#143): it always appears there under On My iPhone. Before, it was missing until the first backup, because the Files app hides apps with an empty folder....",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.92/WQFiles.ipa",
-          "size": 4390961,
-          "buildVersion": "161",
+          "version": "0.9.93",
+          "date": "2026-12-25T22:20:46Z",
+          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\nhotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and later it needs a FileProvider carrier, which WQ Files now sets up by itself. See Signing: hotd0g.\n\nWorse Query Files 0.9.93\n\nhotd0g no longer depends on finding a suitable folder on your device, so you shouldn't have to choose one in Local Setup any more. On iOS 26, WQ Files recognizes almost all app extensions. Full-screen pictures no longer have a ✕ over them. The text editor has line numbers, and you can create new files.\n\nNew\n\n- Line numbers (#148): the text editor shows the number of each line on the left, also for plists opened as text. A long line that wraps has one number. The numbers aren't part of the text, so they are never copied or saved.\n- New File (#148): a folder's ••• menu now has New File next to New Folder. It creates an empty file with the name you type; tap the file to write in it. An existing file is never replaced.\n\nImproved\n\n- hotd0g without choosing a folder: on iOS 18 and later, hotd0g needs a so-called carrier. On iOS 15, 16 and 17 it works without one, and on iOS 26 and iOS 27 up to 27.3 beta 1 worse_query usually does the work, so hotd0g is rarely needed there. WQ Files already looked for one in its own Documents folder and in iCloud Drive. If neither works, it now makes a placeholder itself.\n  - Tested on iOS 15.8.8, 16.4, 17.3.1, 18.5, 26.7.1, 27.2.1 and 27.3.1.\n  - The placeholder is used only if it really opens the app folders. Otherwise you can still choose a folder in Settings → Troubleshooting → hotd0g Local Setup.\n  - If hotd0g already worked for you, nothing changes.\n- Nothing covers a picture (#144): the ✕ on full-screen pictures is gone. Close a picture by swiping from the left edge, or tap once and use the back arrow. If it isn't zoomed, you can also pull it down. With VoiceOver on, the ✕ stays....",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.93/WQFiles.ipa",
+          "size": 4409193,
+          "buildVersion": "162",
           "minOSVersion": "15.0",
-          "sha256": "f56f04d6a9b323842715ba13f2ce81736861d8ec843c017c04d4117d8aed59ca"
+          "sha256": "7df95e65ebc7ce622a78abff561f760453ddf7dfc3d18d497c3dba3a1f329e32"
         }
       ],
       "subtitle": "File browser, app data manager and cache cleaner for iOS 15 to 27..."
