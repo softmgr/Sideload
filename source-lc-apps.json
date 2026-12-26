@@ -762,6 +762,32 @@
       "subtitle": "随身听书 安卓和iOS版 —— 一个聚合听书工具，支持自定义源"
     },
     {
+      "name": "TiebaPure",
+      "bundleIdentifier": "dev.infinityf4p.tiebapure",
+      "developerName": "infinityf4p",
+      "localizedDescription": "系统版本要求：iOS 16.4+\n原生 SwiftUI 构建的非官方贴吧 iOS 客户端，支持浏览、搜索、收藏、媒体查看与本地阅读记录。",
+      "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/infinityf4p-tiebapure-ios.png",
+      "tintColor": "#007AFF",
+      "category": "other",
+      "version": "1.4.15",
+      "versionDate": "2026-10-10T06:07:37Z",
+      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
+      "size": 9347637,
+      "versions": [
+        {
+          "version": "1.4.15",
+          "date": "2026-10-10T06:07:37Z",
+          "localizedDescription": "What's included\n\n- Stabilizes Home tab reselection and refresh behavior after scrolling.\n- Returning from a thread or search now closes that screen first; the next Home tap refreshes the feed.\n- A Home tap during an in-flight refresh returns to the top without creating a duplicate request.\n- Bumps the app and Open In extension to version 1.4.15 (build 59).\n\nDownload\n\nTiebaPure-v1.4.15-unsigned.ipa is an intentionally unsigned arm64 IPA for local installation/signing.\n\n- Minimum iOS: 16.4\n- Commit: 5a87225190d6a79b1e3ad3b7d846edd407d416c7\n- SHA-256: 28fbe31e673b1f2769043456324521afd87d04ade8d92d33832e967c19c31123\n\nCI ci-ok passed on PR #86, including unit tests, iOS compatibility checks, UI smoke tests, iPad layout tests, and the Release build.",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
+          "size": 9347637,
+          "buildVersion": "59",
+          "minOSVersion": "16.4",
+          "sha256": "28fbe31e673b1f2769043456324521afd87d04ade8d92d33832e967c19c31123"
+        }
+      ],
+      "subtitle": "原生 SwiftUI 构建的非官方贴吧 iOS 客户端，支持浏览、搜索、收藏、媒体查看与本地阅读记录。"
+    },
+    {
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
