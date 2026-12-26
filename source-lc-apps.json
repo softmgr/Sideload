@@ -67,20 +67,20 @@
       "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/pxx917144686-app.png",
       "tintColor": "#007AFF",
       "category": "other",
-      "version": "3.3.2",
-      "versionDate": "2026-12-25T17:39:02Z",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.2/APP_3.3.2.ipa",
-      "size": 70257601,
+      "version": "3.3.3",
+      "versionDate": "2026-12-26T07:32:44Z",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.3/APP_3.3.3.ipa",
+      "size": 70289665,
       "versions": [
         {
-          "version": "3.3.2",
-          "date": "2026-12-25T17:39:02Z",
-          "localizedDescription": "1.修改：修改一些内容",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.2/APP_3.3.2.ipa",
-          "size": 70257601,
+          "version": "3.3.3",
+          "date": "2026-12-26T07:32:44Z",
+          "localizedDescription": "1.改进：下架应用 图标显示",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.3/APP_3.3.3.ipa",
+          "size": 70289665,
           "buildVersion": "1",
           "minOSVersion": "17.0",
-          "sha256": "b6b836bddc39eaa5e49d7bbf17809cc2d360bd35eb41e31341634b144a8f3bc9"
+          "sha256": "b79bb72dc5c48304926d409e1faf2e671ce3d34731fe3daa34a6b92654199481"
         }
       ],
       "subtitle": "多区账号切换、应用降级、IPA提取与签名助手"
@@ -188,6 +188,32 @@
         }
       ],
       "subtitle": "iphone 虚拟定位+外设硬件定位+内置隧道版本，testflight 商店直接安装试用"
+    },
+    {
+      "name": "指南针",
+      "bundleIdentifier": "com.apple.CompassSwiftUI",
+      "developerName": "ram4ik",
+      "localizedDescription": "系统版本要求：iOS 15.0+\n指南针有海拔版本。支持 SideStore / AltStore / BariStore / LiveContainer / TrollStore。",
+      "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/ram4ik-compassswiftui.png",
+      "tintColor": "#007AFF",
+      "category": "other",
+      "version": "1.0",
+      "versionDate": "2026-12-26T07:27:37Z",
+      "downloadURL": "https://github.com/softmgr/Sideload/releases/download/CompassSwiftUI_v1.0.0/CompassSwiftUI.ipa",
+      "size": 382889,
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-26T07:27:37Z",
+          "localizedDescription": "指南针有海拔版本。支持 SideStore / AltStore / BariStore / LiveContainer / TrollStore。",
+          "downloadURL": "https://github.com/softmgr/Sideload/releases/download/CompassSwiftUI_v1.0.0/CompassSwiftUI.ipa",
+          "size": 382889,
+          "buildVersion": "1",
+          "minOSVersion": "15.0",
+          "sha256": "c0e3e20f57ec0ca1382e42744363d41924380f8bfc8a86cbab6be7dfaa6ddd3a"
+        }
+      ],
+      "subtitle": "指南针有海拔版本。支持 SideStore / AltStore / BariStore / LiveContainer / TrollStore。"
     },
     {
       "name": "抖多",
