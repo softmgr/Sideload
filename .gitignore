@@ -1,3 +1,4 @@
 *.ipa
 *.py
 __pycache__/
+scripts.json
