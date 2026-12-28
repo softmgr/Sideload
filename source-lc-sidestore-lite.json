@@ -16,7 +16,7 @@
       "bundleIdentifier": "com.kdt.livecontainer",
       "developerName": "LinkPass888",
       "subtitle": "LinkPass888 版 · 与 Ultimate 二选一 · 预计 4 个 App ID",
-      "localizedDescription": "【安装提示】本应用与 LiveContainer Ultimate 共享 com.kdt.livecontainer，请二选一安装。\n\n上游项目：https://github.com/LinkPass888/LiveContainer\n精简状态：已移除 LiveWidgetExtension.appex\n保留插件：LaunchAppExtension.appex, LiveProcess.appex, ShareExtension.appex\n预计占用 App ID：4 个（含主程序与扩展）\nBundle ID：com.kdt.livecontainer\nSHA-256：d6c739491c0f8de85927534bdf4fbb1c7a2e8a7aca9879b85fec43cc6a4592e7",
+      "localizedDescription": "【安装提示】本应用与 LiveContainer Ultimate 共享 com.kdt.livecontainer，请二选一安装。\n\n上游项目：https://github.com/LinkPass888/LiveContainer\n精简状态：已移除 LiveWidgetExtension.appex\n保留插件：LaunchAppExtension.appex, LiveProcess.appex, ShareExtension.appex\n预计占用 App ID：4 个（含主程序与扩展）\nBundle ID：com.kdt.livecontainer\nSHA-256：d0498e3101f1ddc6dbbda9662d5b01005b2dc3be313fcf046a7ba80c2fb70c7d",
       "iconURL": "https://softmgr.github.io/Sideload/icons/livecontainer-sidestore.png",
       "tintColor": "#2563EB",
       "category": "utilities",
@@ -24,10 +24,10 @@
         {
           "version": "3.8.18",
           "buildVersion": "3.8.18",
-          "date": "2026-12-28T10:42:24+08:00",
+          "date": "2026-12-28T16:31:03+08:00",
           "localizedDescription": "已移除 LiveWidgetExtension.appex；保留插件：LaunchAppExtension.appex, LiveProcess.appex, ShareExtension.appex；预计占用 4 个 App ID。上游：https://github.com/LinkPass888/LiveContainer",
           "downloadURL": "https://github.com/softmgr/Sideload/releases/download/livecontainer-lite-20261228/LiveContainer%2BSideStore.ipa",
-          "size": 18771315,
+          "size": 18772223,
           "minOSVersion": "15.0"
         }
       ],
@@ -131,7 +131,7 @@
       "title": "精简版安装说明（livecontainer-lite-20261228）",
       "identifier": "news-io.github.softmgr.sideload.lc-sidestore-lite-livecontainer-lite-20261228",
       "caption": "本源为 LinkPass888 版组合（与 Ultimate 二选一）；zContainer 可单独安装或共存。",
-      "date": "2026-12-28T10:44:20+08:00",
+      "date": "2026-12-28T16:31:25+08:00",
       "tintColor": "#2563EB",
       "notify": false
     }
