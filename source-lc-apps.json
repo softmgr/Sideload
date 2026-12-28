@@ -15,20 +15,20 @@
       "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/softmgr-mfiles-public.png",
       "tintColor": "#007AFF",
       "category": "other",
-      "version": "1.1.3",
-      "versionDate": "2026-12-13T12:27:27Z",
-      "downloadURL": "https://github.com/softmgr/MFiles-Public/releases/download/1.1.3/MFiles-Unsigned-public.ipa",
-      "size": 5418193,
+      "version": "1.1.4",
+      "versionDate": "2026-12-28T16:17:28Z",
+      "downloadURL": "https://github.com/softmgr/MFiles-Public/releases/download/1.1.4/MFiles-Unsigned-public.ipa",
+      "size": 3780988,
       "versions": [
         {
-          "version": "1.1.3",
-          "date": "2026-12-13T12:27:27Z",
-          "localizedDescription": "新增 断点续传：当文件名和文件内容完全相同时续传文件。\n修复 iOS/安卓 在连续删除文件时相关的 BUG。\n优化 iOS/安卓 后台保活逻辑。\n修复已知的 BUG。",
-          "downloadURL": "https://github.com/softmgr/MFiles-Public/releases/download/1.1.3/MFiles-Unsigned-public.ipa",
-          "size": 5418193,
-          "buildVersion": "14",
+          "version": "1.1.4",
+          "date": "2026-12-28T16:17:28Z",
+          "localizedDescription": "新增 iOS/安卓 长按空白位置：新建文件，新建文件夹，下载文件功能。\n新增 iOS/安卓/Windows：Wi-Fi 传输（HTTP 传输）功能。\n修复 iOS 从共享扩展保存后，文件管理中没有自动刷新文件列表。\n界面 UI 微调。\n修复已知的 BUG。",
+          "downloadURL": "https://github.com/softmgr/MFiles-Public/releases/download/1.1.4/MFiles-Unsigned-public.ipa",
+          "size": 3780988,
+          "buildVersion": "15",
           "minOSVersion": "14.0",
-          "sha256": "69f64a9859c8258e22ea5cc5955892ccca5e59f44590c14bc49e477e5083a506"
+          "sha256": "2e141989067f9b00ad10757a2e0a23e17072a9862997d73e7b026c37fdce38a9"
         }
       ],
       "subtitle": "轻量级跨平台文件与剪贴板互通工具，支持 Windows、iOS 与 Android..."
@@ -67,20 +67,20 @@
       "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/pxx917144686-app.png",
       "tintColor": "#007AFF",
       "category": "other",
-      "version": "3.3.5",
-      "versionDate": "2026-12-28T04:15:36Z",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.3.5.ipa",
-      "size": 69128217,
+      "version": "3.3.6",
+      "versionDate": "2026-12-28T14:57:59Z",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.6/APP_3.3.6.ipa",
+      "size": 69202119,
       "versions": [
         {
-          "version": "3.3.5",
-          "date": "2026-12-28T04:15:36Z",
-          "localizedDescription": "1.搜索页：下架记录-返回错误（没有清空 legacyResults下架应用结果）\n2.TF页：下载ipa，提升加载速度",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.3.5.ipa",
-          "size": 69128217,
+          "version": "3.3.6",
+          "date": "2026-12-28T14:57:59Z",
+          "localizedDescription": "1.修改：修改一些内容",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.6/APP_3.3.6.ipa",
+          "size": 69202119,
           "buildVersion": "1",
           "minOSVersion": "17.0",
-          "sha256": "fd7aa1e4244a0917be7c2ef42507037312c2812cde88783dc8847cbefa6b2844"
+          "sha256": "997d120795cfc85cb9e4424647af225c057788b23370312e80bd14f183f8f299"
         }
       ],
       "subtitle": "多区账号切换、应用降级、IPA提取与签名助手"
