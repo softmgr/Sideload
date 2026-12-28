@@ -141,7 +141,7 @@
       "name": "BiliSail",
       "bundleIdentifier": "dev.bilisail.bilisail",
       "developerName": "CKopoer",
-      "localizedDescription": "系统版本要求：iOS 15.0+\nA cross-platform Bilibili third-party client focused on viewing experience | 跨平台B站第三方客户端 - 专注观看体验",
+      "localizedDescription": "系统版本要求：iOS 15.0+\n哔帆 · 开源跨平台B站第三方客户端，支持 Windows、macOS、Linux、Android、Android TV 和 iOS，提供多标签浏览、独立播放窗口、弹幕、离线下载与投屏 | Open-source cross-platform Bilibili client built with Flutter",
       "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/ckopoer-bilisail.png",
       "tintColor": "#007AFF",
       "category": "other",
@@ -161,7 +161,7 @@
           "sha256": "116982f20d0380cd5da6488845046e64a47a4c7b75e7090cc9ef87519e46bf54"
         }
       ],
-      "subtitle": "A cross-platform Bilibili third-party client focused on viewing experience |..."
+      "subtitle": "哔帆 · 开源跨平台B站第三方客户端，支持 Windows、macOS、Linux、Android、Android TV 和..."
     },
     {
       "name": "CatLoc",
@@ -543,7 +543,7 @@
         {
           "version": "1.8.32",
           "date": "2026-12-19T12:08:32Z",
-          "localizedDescription": "如果进去是浏览器, 在当前页面找密码输入到地址栏回车\n\n更新内容: 图片超分, 设置里找, 修复了patreon发电, 阅读器中的菜单变得丰富\n\n发电功能已经恢复,  订单有一小时到几天延迟\n用爱发电 限时活动, 填写推荐人, 双方多拿时长.\n\n若在软件里点了“网络加速”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\n\nThe author will not publish this software’s source code or build artifacts through any channel other than GitHub. This project is provided solely for programming communication and learning purposes. Please comply with all applicable laws and regulations in your jurisdiction. The author assumes no responsibility for any actions or consequences arising from your downloading, using, or distributing the source code or build artifacts of this project; any resulting legal disputes or liabilities shall be borne solely by you.\n\n作者不会在 GitHub 以外的任何渠道发布本软件的源代码或构建产物。本项目仅用于编程交流与学习之目的。请您遵守所在地适用的法律法规。对于您下载、使用、传播本项目源代码或构建产物所引发的任何行为与后果，作者不承担任何责任；由此产生的任何法律纠纷或责任均由您自行承担。\n\n作者は、GitHub 以外のいかなる手段でも本ソフトウェアのソースコードまたはビルド成果物を公開しません。本プロジェクトは、プログラミングに関する交流および学習目的のみに提供されます。居住地域で適用される法令を遵守してください。本プロジェクトのソースコードまたはビルド成果物のダウンロード、使用、配布等に起因する一切の行為および結果について、作者は責任を負いません。これにより生じたいかなる法的紛争または責任も、利用者ご自身が負担するものとします。\n\n작성자는 GitHub 이외의 어떠한 경로로도 본 소프트웨어의 소스 코드 및 빌드 산출물을 배포하지 않습니다. 본 프로젝트는 프로그래밍 교류 및 학습 목적에 한하여 제공됩니다. 거주 지역의 관련 법률 및 규정을 준수하시기 바랍니다. 본 프로젝트의 소스 코드 또는 빌드 산출물을 다운로드, 사용, 배포하는 행위로 인해 발생하는 모든 행위 및 결과에 대해 작성자는 어떠한 책임도 지지 않으며, 이로 인해 발생하는 모든 법적 분쟁 및 책임은 전적으로 사용자 본인에게 있습니다.\n\nEl autor no publicará el código fuente ni los artefactos de compilación de este software por ningún canal distinto de GitHub. Este proyecto se proporciona únicamente con fines de comunicación y aprendizaje de programación. Cumpla las leyes y normativas aplicables en su jurisdicción. El autor no asume responsabilidad alguna por las acciones o consecuencias derivadas de la descarga, uso o distribución del código fuente o de los artefactos de compilación de este proyecto; cualquier disputa o responsabilidad legal resultante será asumida exclusivamente por usted.\n\nL’auteur ne publiera pas le code source ni les artefacts de compilation de ce logiciel par un autre canal que GitHub. Ce projet est fourni uniquement à des fins d’échange et d’apprentissage en programmation. Veuillez respecter les lois et réglementations applicables dans votre juridiction. L’auteur décline toute responsabilité quant aux actes ou conséquences résultant du téléchargement, de l’utilisation ou de la diffusion du code source ou des artefacts de compilation de ce projet ; tout litige ou toute responsabilité juridique en découlant sera entièrement à votre charge...",
+          "localizedDescription": "不会打开软件就仔细看这里的中文 / 有疑问先搜issues\n\n若在软件里点了“网络加速”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\n\nThe author will not publish this software’s source code or build artifacts through any channel other than GitHub. This project is provided solely for programming communication and learning purposes. Please comply with all applicable laws and regulations in your jurisdiction. The author assumes no responsibility for any actions or consequences arising from your downloading, using, or distributing the source code or build artifacts of this project; any resulting legal disputes or liabilities shall be borne solely by you.\n\n作者不会在 GitHub 以外的任何渠道发布本软件的源代码或构建产物。本项目仅用于编程交流与学习之目的。请您遵守所在地适用的法律法规。对于您下载、使用、传播本项目源代码或构建产物所引发的任何行为与后果，作者不承担任何责任；由此产生的任何法律纠纷或责任均由您自行承担。\n\n作者は、GitHub 以外のいかなる手段でも本ソフトウェアのソースコードまたはビルド成果物を公開しません。本プロジェクトは、プログラミングに関する交流および学習目的のみに提供されます。居住地域で適用される法令を遵守してください。本プロジェクトのソースコードまたはビルド成果物のダウンロード、使用、配布等に起因する一切の行為および結果について、作者は責任を負いません。これにより生じたいかなる法的紛争または責任も、利用者ご自身が負担するものとします。\n\n작성자는 GitHub 이외의 어떠한 경로로도 본 소프트웨어의 소스 코드 및 빌드 산출물을 배포하지 않습니다. 본 프로젝트는 프로그래밍 교류 및 학습 목적에 한하여 제공됩니다. 거주 지역의 관련 법률 및 규정을 준수하시기 바랍니다. 본 프로젝트의 소스 코드 또는 빌드 산출물을 다운로드, 사용, 배포하는 행위로 인해 발생하는 모든 행위 및 결과에 대해 작성자는 어떠한 책임도 지지 않으며, 이로 인해 발생하는 모든 법적 분쟁 및 책임은 전적으로 사용자 본인에게 있습니다.\n\nEl autor no publicará el código fuente ni los artefactos de compilación de este software por ningún canal distinto de GitHub. Este proyecto se proporciona únicamente con fines de comunicación y aprendizaje de programación. Cumpla las leyes y normativas aplicables en su jurisdicción. El autor no asume responsabilidad alguna por las acciones o consecuencias derivadas de la descarga, uso o distribución del código fuente o de los artefactos de compilación de este proyecto; cualquier disputa o responsabilidad legal resultante será asumida exclusivamente por usted.\n\nL’auteur ne publiera pas le code source ni les artefacts de compilation de ce logiciel par un autre canal que GitHub. Ce projet est fourni uniquement à des fins d’échange et d’apprentissage en programmation. Veuillez respecter les lois et réglementations applicables dans votre juridiction. L’auteur décline toute responsabilité quant aux actes ou conséquences résultant du téléchargement, de l’utilisation ou de la diffusion du code source ou des artefacts de compilation de ce projet ; tout litige ou toute responsabilité juridique en découlant sera entièrement à votre charge...",
           "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.32/pikapika-v1.8.32-ios_nosign-flutter_3.38.4.ipa",
           "size": 22241531,
           "buildVersion": "55",
@@ -562,19 +562,19 @@
       "tintColor": "#007AFF",
       "category": "other",
       "version": "2.2.2",
-      "versionDate": "2026-12-26T10:43:06Z",
-      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2%2B5717.ipa",
-      "size": 25152372,
+      "versionDate": "2026-12-27T13:25:45Z",
+      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_ios_2.2.2%2B5726.ipa",
+      "size": 25155285,
       "versions": [
         {
           "version": "2.2.2",
-          "date": "2026-12-26T10:43:06Z",
-          "localizedDescription": "支持离线听音频\n支持只缓存视频音频\n支持自动刷新账号 Token\n合集列表支持缓存所有分 P\n媒体通知添加切换上/下一个按钮\n支持极验v4登录验证 #3766 by @a2722\n支持复制直播弹幕/SC 文本 #3729 by @SummerRay160\n其他\n\n修复 bug\n修复 #3611 #3675\n修复视频 CDN 链接\n修复 #3608 by @milk2715093695\n修复 HTTP/2 #3712 by @wulian-blink\nLinux 去掉最小窗口限制 #3579 by @AoiAihana\n修复 macOS 窗口问题 #3672 by @milk2715093695",
-          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2%2B5717.ipa",
-          "size": 25152372,
-          "buildVersion": "5717",
+          "date": "2026-12-27T13:25:45Z",
+          "localizedDescription": "修复 #3796 #3824\n修复 #3801 by @prolet1966\n修复 #3792 by @ShionjiArt\n修复 #3773 by @xiaquwan1001\n\n直播支持长按点赞点亮灯牌 #3776 co-by @Rim-World",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_ios_2.2.2%2B5726.ipa",
+          "size": 25155285,
+          "buildVersion": "5726",
           "minOSVersion": "15.0",
-          "sha256": "58188fbde881db4372ebf63c15df1fba289e6b5310967c07322ba581dd01afd5"
+          "sha256": "ddd9a8ff3f9584d277bf67bb2831de1a528f12017c0e4d72a203fee41f2f886c"
         }
       ],
       "subtitle": "使用Flutter开发的BiliBili第三方客户端"
@@ -692,19 +692,19 @@
       "tintColor": "#007AFF",
       "category": "other",
       "version": "13.5",
-      "versionDate": "2026-12-19T14:01:39Z",
-      "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34673/Reza-13.5-b34673.ipa",
-      "size": 133439467,
+      "versionDate": "2026-12-27T16:08:44Z",
+      "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34674/Reza-13.5-b34674.ipa",
+      "size": 133481554,
       "versions": [
         {
           "version": "13.5",
-          "date": "2026-12-19T14:01:39Z",
-          "localizedDescription": "更新内容\n\n新功能与模型更新\n\n- ReSieve 升级至 1.6.0：\n  - 更新为 2026-12-19.1 模型权重（判定阈值 0.96，最大转换误差 0.001088，Core ML SHA-256 07a2f5a873ccce02cf904def25d1e62c7bd40c4fce38ee95cf32bdb32896a1c7），显著收敛入群验证、欢迎消息、新闻来源标注、开源分享与去广告讨论等高频误杀。\n- Cloudflare AltStore / SideStore 软件源与自动更新备用源（#61）：\n  - 上线官方 AltStore / SideStore v2 软件源：https://reza.vki.im/source.json（一键导入页 https://reza.vki.im），在 设置 → Reza Pro → 管理与工具 → Reza 更新 页面提供「添加到 AltStore / SideStore 源」与「复制源地址」入口。\n  - 当 GitHub API 触发 403/429 限流或网络不可达时，应用内更新器自动回退至 Cloudflare 备用源（https://reza.vki.im/update/latest.json）及镜像下载，全程保持完整字节大小与 SHA-256 校验。\n- 不活跃群组与频道一键清理（#61）：\n  - 新增 设置 → Reza Pro → 管理与工具 → 不活跃群组与频道清理（支持全局设置搜索与深链 tg://rg/settings?page=inactiveChats）。\n  - 支持按 30/90/180/365 天、群组/频道与归档筛选，内置服务端核验（分批只读核对真实最新消息时间、未读数与成员状态）、点击直达会话检查、安全全选与批量退出；退出本人创建的群组或频道时绝不会全员解散。\n- 受保护会话强制转发（#60）：\n  - 开启「允许保存受保护内容」后，禁止转发频道/群聊的长按菜单与多选底栏提供「强制转发」与「保存到收藏夹」。\n  - 在本地拉取并克隆媒体到新本地资源，保留相册分组、格式实体、剧透与文字说明并以全新消息重发（严格排除阅后即焚私密媒体）。\n- ReSieve 批量标为正常与脱敏训练数据集导出（#58、#61）：\n  - 过滤记录页多选工具栏新增「批量标为正常」（可选仅此消息 / 当前会话 / 全局相似），单行左滑新增快速「标为正常」。\n  - 新增「导出脱敏训练数据集」，在本地自动将网址、邮箱、@提及 与长数字脱敏并重映射字符区间偏移，分享前弹出脱敏内容预览供人工确认。\n\n问题修复\n\n- 默认发消息格式（#60）：修复发送图片、视频、文件、音频附件时说明文字未套用「默认发送格式」的问题（避开代码块、引用、自定义表情与 /命令，不影响编辑旧消息）。\n- 侧载版提现按钮（#60）：将非内购的 TON 提现与 Stars 统计/提现入口与 StoreKit IAP 限制解耦，侧载环境保留提现功能。\n- ChatList v2 左滑串组（#60）：开启分页视图裁剪边界，并在切换分组或横滑手势开始时自动收起已展开的侧滑操作栏。\n- 群聊天滚到底部气泡重叠（#62）：在 CoreVirtualListView 重叠滚动与即时跳转时及时清理残留 carouselExitOverlay、补齐 CA 提前结束回调并收紧预加载边距。\n- 群聊未读回应 ❤️ 按钮无反应（#60）：修复 min 增量更新丢失 isUnseen、论坛未存消息 threadId 归一化、连点取消查询与过期角标自清理。\n- 本地评级角标错位（#60）：修复资料页本地评级角标首次显示或重现时错位到左上角的问题，同步 SettingsScreen 状态快照并修复设置页输入框焦点。\n- 截图水印去 Regram 品牌（#60）：移除全部 9 套含 Regram 字样的旧水印，仅保留探头橘猫（Reza）与知秋（Zhiqiu）。\n- 本地会员服务端校验冲突（#60）：将账号上限、自定义表情发送/面板、语音转文字试用、多回应、大字幕上限、富文本发送、消息特效与整聊翻译切回真实会员判断，保留纯本地装扮。\n- 下载 / 上传偶尔卡死（#60）：修复 Rust worker 会话遇 PROTOCOL_ERROR_ANSWER_LOST 槽位挂死、分片上传 5 秒超时活锁、并发分片过高、关闭加速误关 FetchV2、V1 下载/刷新引用挂起与 MtProtoKit CDN 死锁。\n- 数据存储体积膨胀（#55）：修复 Postbox 磁盘占用计算误用 st_blocks * st_blksize（APFS 4096 字节）导致 _partial 未完整下载文件体积膨胀 8 倍的问题，改为标准 st_blocks * 512。\n- ReSieve 纠错与样本管理（#58、#59、#60）：新增 URL / @提及 / 数字归一化模板与字符 3-gram 相似度保护，支持显式范围下带文案媒体传播；修复全局纠错顺序非确定性、警示词误屏蔽语义模型预测、confirmPending 遗留 .trim 不确定标签、语义缓存命中漏录及列表预览缓存 epoch 失效。...",
-          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34673/Reza-13.5-b34673.ipa",
-          "size": 133439467,
-          "buildVersion": "34673",
+          "date": "2026-12-27T16:08:44Z",
+          "localizedDescription": "更新内容\n\n问题修复与体验改进\n\n- 共享 App Group 与钥匙串安全清理（PR #56，感谢 @Ron-1337）：\n  - 停止 performAppGroupUpgrades 在启动时删除共享 App Group 容器根目录下的同证书其他应用（如 Surge 等）数据目录，并将 telegram-data 创建改为同步执行避免首次启动竞态。\n  - 基于代码签名 application-identifier、keychain-access-groups 与 application-groups 精确判断数据容器与钥匙串独占所有权；在共享容器或通配钥匙串组环境下，本地重置（rgEraseAllLocalData）仅定向清理 telegram-data、35 项 Reza 共享 UserDefaults 键与 Telegram / Reza 已知钥匙串条目（含 TON Wallet、TMASecureStorage、BuildConfig / LocalAuth 硬件 EC 密钥），Debug 存储统计同步限定至 telegram-data。\n- 本地会员「全部对话」分组顺序持久化（#65）：\n  - 为本地会员按账号持久化「全部对话」分组位置，修复重启应用或远端同步后「全部对话」跳回首位的问题；真实会员同步合并（含多端调整与远端删除）保持以服务端顺序为准，关闭本地会员后在聊天列表与「设置 → 聊天文件夹」中自动复位到首位并保持自定义分组拖动排序可用。\n- 受保护机器人消息多选底栏强制转发（#66）：\n  - 修复开启「允许保存受保护内容」后，多选带 protect_content 标记的机器人消息（或普通 / 受保护混选）时底栏转发、隐藏发送者与保存到收藏夹未走强制转发的问题；在 chatAvailableMessageActionsImpl 保留原始 MessageFlags.CopyProtected 判定并通过 Postbox 校验路由避免异步状态过期，同时保持分享按钮可用并继续排除私密聊天、阅后即焚与系统服务消息。\n- 聊天输入框输入 Emoji 出现多余边框（#68）：\n  - 移除 textInputContextPanel() 中上游 13.5 遗留的重复 hasBannedInlineContent 分支，修复在禁用内联 / 贴纸权限的群聊中输入单个 Emoji 时输入框上方冒出旧版白色方框与截断提示文字的问题；将禁止内联面板限定在已解析的 @bot 内联查询，并升级为贴合 bottomInset 的 Liquid Glass 浮层卡片（同步兼容普通群权限）。\n- 服务端下发举报菜单中文化（#69）：\n  - 为 ContentReportScreen 与 AdsReportScreen 的服务端动态英文举报标题、选项与子菜单接入中文本地化映射（覆盖简体中文、繁体中文及常用社区中文语言包别名，完整透传原始 option 数据载荷且不影响非中文语言）。\n- 资料页 v2 吸顶面板圆角灰边修复（#71）：\n  - 修复浅色模式下群组 / 用户资料页标签栏吸顶后，PeerInfoPaneWrapper 因缓存布局参数短路跳过更新导致列表圆角遮罩停留在分组灰色（blocksBackgroundColor）的问题；覆盖全部 4 个 PeerInfoIslandPane 面板并同步处理待挂载面板与侧滑壁纸切换，同时保留彩色背景取消吸顶时的原生过渡约束。\n\n从旧版升级\n\n- b34673 / b34672 / b34671 / b34670 / b34669 / b34668 / b34667 / b34666 可通过「设置 → Reza Pro → 管理与工具 → Reza 更新」直接检查并升级，或添加 AltStore / SideStore 源 https://reza.vki.im/source.json 自动追踪更新；也可下载下方 Reza-13.5-b34674.ipa，沿用原安装方式覆盖安装。\n- b34665 及更早版本请下载下方 Reza-13.5-b34674.ipa，沿用原安装身份（证书签名或 TrollStore）直接覆盖安装。\n\n构建与验证\n\n- Xcode 27.3（27C47）+ Bazel 9.2.0 已完成 //Telegram:Reza 的 arm64 Release 构建（含 13 份匹配 dSYM）；RGAdFilterTests（93/93）、check-reza-features.py（89/89）、run-storage-checks.py、run-force-forward-checks.py（42/42）、run-profile-island-mask-checks.py、run-localization-checks.py、run-folder-tags-checks.py（90/90）、check-reza-branding.py、check-reza-retention.py、check-reza-story-flags.py、build-system/ci/test_*.py（25/25）及 package.py 全量校验通过，并已完成真机实测验收。...",
+          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34674/Reza-13.5-b34674.ipa",
+          "size": 133481554,
+          "buildVersion": "34674",
           "minOSVersion": "15.0",
-          "sha256": "980bc0aa41fba5a5f1c3d1ed1038ac5cbc89d9e2faaca8ccef4ecefa835222f9"
+          "sha256": "91f0fd1dd2f5403708a786814dc89b9906099674abceef7597ffad6d6b3cd6e7"
         }
       ],
       "subtitle": "Telegram-iOS"
@@ -717,20 +717,20 @@
       "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/mikasa-san-samae.png",
       "tintColor": "#007AFF",
       "category": "other",
-      "version": "2.7.1",
-      "versionDate": "2026-12-22T15:27:07Z",
-      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
-      "size": 8638961,
+      "version": "3.0.2",
+      "versionDate": "2026-12-27T13:17:34Z",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.0.2/Samae_3.0.2.ipa",
+      "size": 17634007,
       "versions": [
         {
-          "version": "2.7.1",
-          "date": "2026-12-22T15:27:07Z",
-          "localizedDescription": "Added Mobile Gestalt support for iOS 27.3-27.4 beta 1",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
-          "size": 8638961,
-          "buildVersion": "1",
+          "version": "3.0.2",
+          "date": "2026-12-27T13:17:34Z",
+          "localizedDescription": "What’s changed in 3.0.2\n\n- Automatic Terminus fallback. On iOS 27.0–27.2.1 (builds 24A/24B), if Terminus fails to open, Samae now switches to hotd0g/blobswap file access and Splork’s legacy MobileGestalt cache token automatically in the same process. A fresh launch tries Terminus again. No relaunch or reinstall is required to use the fallback.\n- One effective route everywhere. File grants, direct I/O, UIKit/CSStore, MobileGestalt, TwitterGlass, Settings, and Test Access now all follow the active route instead of retrying Terminus on every operation.\n- Better diagnostics. A failed Terminus run is recorded in Session Log with the automatic switch to hotd0g/Splork. Settings → Access → Test Access retries Terminus, then probes the hotd0g carrier, XPC connection, Splork token, and representative system paths.\n- Carrier fallback. If automatic hotd0g carrier discovery also fails, Settings → Access falls back to the On My iPhone folder picker instead of showing Terminus-only guidance.\n- Faster local and CI builds. The new scripts/build-ipa.sh reuses DerivedData with incremental Swift compilation, disables the index store, skips dSYM generation by default, and ad-hoc signs the widget and app with their entitlements before packaging. GitHub Actions uses the same script and caches DerivedData between runs. The first cold build still compiles everything.\n\nAffected devices\n\nThis update is for iOS 27.0–27.2.1. The existing routes for iOS 26 and iOS 27.3–27.4 beta 1 are unchanged.\n\nInstall\n\nDownload Samae_3.0.2.ipa from the assets below (build 2). It is an ad-hoc signed IPA with the app and widget entitlements for iOS 26.0–27.4 beta 1; a sideloading tool still signs it with your own certificate/profile. Use SideStore, AltStore, LiveContainer, or your own signing service. No pairing file is needed.\n\nSee the README for access modes, signing requirements, and troubleshooting, and the full changelog for every release note.",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.0.2/Samae_3.0.2.ipa",
+          "size": 17634007,
+          "buildVersion": "2",
           "minOSVersion": "26.0",
-          "sha256": "f3e3098cd18e2fc76214b44b404f73164474fda0fd3a7e850b6cec2acf9aa375"
+          "sha256": "1b9e6afa5c416058c84c9e667a835ea2459fbebf0d85d463394d39de145bf7bc"
         }
       ],
       "subtitle": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon..."
@@ -795,20 +795,20 @@
       "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/kolbicz-wqfiles.png",
       "tintColor": "#007AFF",
       "category": "other",
-      "version": "0.9.93",
-      "versionDate": "2026-12-25T22:20:46Z",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.93/WQFiles.ipa",
-      "size": 4409193,
+      "version": "0.9.94",
+      "versionDate": "2026-12-27T15:44:10Z",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.94/WQFiles.ipa",
+      "size": 4429123,
       "versions": [
         {
-          "version": "0.9.93",
-          "date": "2026-12-25T22:20:46Z",
-          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\nhotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and later it needs a FileProvider carrier, which WQ Files now sets up by itself. See Signing: hotd0g.\n\nWorse Query Files 0.9.93\n\nhotd0g no longer depends on finding a suitable folder on your device, so you shouldn't have to choose one in Local Setup any more. On iOS 26, WQ Files recognizes almost all app extensions. Full-screen pictures no longer have a ✕ over them. The text editor has line numbers, and you can create new files.\n\nNew\n\n- Line numbers (#148): the text editor shows the number of each line on the left, also for plists opened as text. A long line that wraps has one number. The numbers aren't part of the text, so they are never copied or saved.\n- New File (#148): a folder's ••• menu now has New File next to New Folder. It creates an empty file with the name you type; tap the file to write in it. An existing file is never replaced.\n\nImproved\n\n- hotd0g without choosing a folder: on iOS 18 and later, hotd0g needs a so-called carrier. On iOS 15, 16 and 17 it works without one, and on iOS 26 and iOS 27 up to 27.3 beta 1 worse_query usually does the work, so hotd0g is rarely needed there. WQ Files already looked for one in its own Documents folder and in iCloud Drive. If neither works, it now makes a placeholder itself.\n  - Tested on iOS 15.8.8, 16.4, 17.3.1, 18.5, 26.7.1, 27.2.1 and 27.3.1.\n  - The placeholder is used only if it really opens the app folders. Otherwise you can still choose a folder in Settings → Troubleshooting → hotd0g Local Setup.\n  - If hotd0g already worked for you, nothing changes.\n- Nothing covers a picture (#144): the ✕ on full-screen pictures is gone. Close a picture by swiping from the left edge, or tap once and use the back arrow. If it isn't zoomed, you can also pull it down. With VoiceOver on, the ✕ stays...",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.93/WQFiles.ipa",
-          "size": 4409193,
-          "buildVersion": "162",
+          "version": "0.9.94",
+          "date": "2026-12-27T15:44:10Z",
+          "localizedDescription": "Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\nhotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and later it needs a FileProvider carrier, which WQ Files now sets up by itself. See Signing: hotd0g.\n\nWorse Query Files 0.9.94\n\nYour photo, music and ringtone folders are better protected. You can delete photos and videos through the Photos library, so no thumbnail stays behind. Videos open without controls over them, and hotd0g Local Setup is now a simple check.\n\nNew\n\n- Delete from Photos (#149): when you delete photos or videos in DCIM, you can now choose Delete from Photos. It deletes them through the Photos library, so no thumbnail stays behind.\n  - iOS asks for access to your photos the first time and confirms each delete.\n  - The item moves to Recently Deleted in the Photos app, and iOS removes its file about 30 days later.\n  - With iCloud Photos, it is deleted on all your devices.\n\nImproved\n\n- Photo and music folders (#147): WQ Files no longer deletes any folder inside DCIM, PhotoData or iTunes_Control in /private/var/mobile/Media, such as 100APPLE or Ringtones. Before, only these three folders themselves were protected. Purchases, Recordings and Books can't be deleted as a whole either. This also applies to shortcuts. You can still delete single files.\n- Opening Media (#147): with Automatic, WQ Files now tries hotd0g first for /private/var/mobile/Media. Unlike worse_query, it doesn't need a temporary link to the folder.\n- Cleaning in the Log (#147): the Log now names each app or folder the Cache Cleaner cleaned, and how much was freed. Clean All App Caches in Shortcuts logs each app it freed space from.\n- Videos open without controls (#144): tap once to show them. Swipe down to close the video...",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.94/WQFiles.ipa",
+          "size": 4429123,
+          "buildVersion": "163",
           "minOSVersion": "15.0",
-          "sha256": "7df95e65ebc7ce622a78abff561f760453ddf7dfc3d18d497c3dba3a1f329e32"
+          "sha256": "b3c331800829c81fc09d4e453878c91ff2ed198006dc55b06fa91b532cb87d37"
         }
       ],
       "subtitle": "File browser, app data manager and cache cleaner for iOS 15 to 27..."
@@ -848,19 +848,19 @@
       "tintColor": "#007AFF",
       "category": "other",
       "version": "21.51.1",
-      "versionDate": "2026-12-22T18:51:28Z",
-      "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.1/YTKACE_1.3.1_YouTube_21.51.1.ipa",
-      "size": 146940564,
+      "versionDate": "2026-12-27T21:40:24Z",
+      "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.2/YTKACE_1.3.2_YouTube_21.51.1.ipa",
+      "size": 147025223,
       "versions": [
         {
           "version": "21.51.1",
-          "date": "2026-12-22T18:51:28Z",
-          "localizedDescription": "What's new:\n• PiP captions now use your caption style from iOS Settings > Accessibility > Subtitles & Captioning (color, font, size, background, drop shadow)\n\nFixed:\n• Crash opening menus with Glass Menus\n• Tab bar staying on screen in fullscreen and on the watch page\n• Tab bar sinking lower or jumping up the screen\n• Highlighted tab jumping to another tab on launch\n• Glass tab bar too wide on iPad\n• Added tabs showing white icons in light mode with Hide Tab Labels\n• Tab bar settings missing from settings search\n• Loop not turning off from YouTube's own Loop switch, and the ⋯ menu showing Loop as On after turning it off\n• Glass Menus: white box flashing before the menu, the Quality and More menus opening slowly, value text colors in light mode, Captions not grayed out when a video has none, and the Lock screen row's font\n• Glass Menus in Hebrew and Arabic: values cut off, text on the wrong side, chevrons pointing the wrong way, the fullscreen menu on iPhone laid out left to right, and icons on the wrong side when YouTube shows the app left to right\n• Channel page ⋯ menu hiding the search and ⋯ buttons when it closes\n• iPhone Duo: the overflow tabs menu, YouTube's side column, and the system Duo tab bar\n\nYouTube 21.51.1 requires iOS 17, so there are two IPAs:\n• YTKACE_1.3.1_YouTube_21.51.1.ipa for iOS 17 and newer\n• YTKACE_1.3.1_YouTube_iOS16_21.33.6.ipa for iOS 16",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.1/YTKACE_1.3.1_YouTube_21.51.1.ipa",
-          "size": 146940564,
+          "date": "2026-12-27T21:40:24Z",
+          "localizedDescription": "What's new:\n• Queue while casting: Play next and Play last go to the TV's queue, and the app reconnects to the TV when you reopen it (Local Queue is now called Queue)\n• Audio Quality for downloads: Ask, Best, Medium or Low\n• Audio Track: original audio or a language you choose, and Skip Auto-Dubs\n• Top Bar Buttons glass: Off, Grouped or Individual\n• Swipe Speed Step: change the hold speed by 0.25x or 0.5x per step\n• Private Lookups for SponsorBlock\n• Remove Membership Card under videos\n• Hide Download in Fullscreen for Shorts\n• Choose what goes in the action bar's ⋯ menu and rename its buttons\n• Playlist downloads retry pages and videos that fail\n\nFixed:\n• Videos stopping with an error on TV Streams\n• Loop turning itself off when a new video opens\n• Lock screen player and Dynamic Island not opening the app when sideloaded\n• Shorts auto-scroll skipping Shorts\n• YouTube's top player buttons not working next to YTKACE's\n• Glass tab bar showing too big and too high\n• Tab bar staying dark after leaving a Short\n• DeArrow titles showing in the wrong place\n• Gray rows in Watch Later with OLED\n• Community posts with vertical videos removed by Remove Shorts\n• Default speed not always applied\n• Captions turning on when a video opens with Always Off\n• Doubled PiP captions and the Audio Track list on iPad\n• Captions, dubs and SponsorBlock in YTKACE's own PiP player\n• Save opening the wrong menu, and the action bar order on iPad\n• Account rows in Glass Menus, glass sheets in landscape, and settings buttons cut off at the top\n• Right-to-left fixes in the player, menus and button editor\n• iPhone Duo: Subscriptions dropping to one column after rotating\n• Missing translations in the backup menu, Ambient Mode and AirPlay captions\n\nYouTube 21.51.1 requires iOS 17, so there are two IPAs:\n• YTKACE_1.3.2_YouTube_21.51.1.ipa for iOS 17 and newer\n• YTKACE_1.3.2_YouTube_iOS16_21.33.6.ipa for iOS 16",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.2/YTKACE_1.3.2_YouTube_21.51.1.ipa",
+          "size": 147025223,
           "buildVersion": "21.51.1",
           "minOSVersion": "17.0",
-          "sha256": "a8a282cec9a94c4c74ee213891549af2dde6fc5a9217078923124715ac16cf06"
+          "sha256": "3a038a13928421021c571a1e4c1e43b12c289c6891425f1c627feea4d6cca67c"
         }
       ],
       "subtitle": "YTKACE is a free, open-source YouTube enhancer and downloader for iOS with..."
@@ -874,19 +874,19 @@
       "tintColor": "#007AFF",
       "category": "other",
       "version": "21.33.6",
-      "versionDate": "2026-12-22T18:51:28Z",
-      "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.1/YTKACE_1.3.1_YouTube_iOS16_21.33.6.ipa",
-      "size": 135081611,
+      "versionDate": "2026-12-27T21:40:24Z",
+      "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.2/YTKACE_1.3.2_YouTube_iOS16_21.33.6.ipa",
+      "size": 135166270,
       "versions": [
         {
           "version": "21.33.6",
-          "date": "2026-12-22T18:51:28Z",
-          "localizedDescription": "What's new:\n• PiP captions now use your caption style from iOS Settings > Accessibility > Subtitles & Captioning (color, font, size, background, drop shadow)\n\nFixed:\n• Crash opening menus with Glass Menus\n• Tab bar staying on screen in fullscreen and on the watch page\n• Tab bar sinking lower or jumping up the screen\n• Highlighted tab jumping to another tab on launch\n• Glass tab bar too wide on iPad\n• Added tabs showing white icons in light mode with Hide Tab Labels\n• Tab bar settings missing from settings search\n• Loop not turning off from YouTube's own Loop switch, and the ⋯ menu showing Loop as On after turning it off\n• Glass Menus: white box flashing before the menu, the Quality and More menus opening slowly, value text colors in light mode, Captions not grayed out when a video has none, and the Lock screen row's font\n• Glass Menus in Hebrew and Arabic: values cut off, text on the wrong side, chevrons pointing the wrong way, the fullscreen menu on iPhone laid out left to right, and icons on the wrong side when YouTube shows the app left to right\n• Channel page ⋯ menu hiding the search and ⋯ buttons when it closes\n• iPhone Duo: the overflow tabs menu, YouTube's side column, and the system Duo tab bar\n\nYouTube 21.51.1 requires iOS 17, so there are two IPAs:\n• YTKACE_1.3.1_YouTube_21.51.1.ipa for iOS 17 and newer\n• YTKACE_1.3.1_YouTube_iOS16_21.33.6.ipa for iOS 16",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.1/YTKACE_1.3.1_YouTube_iOS16_21.33.6.ipa",
-          "size": 135081611,
+          "date": "2026-12-27T21:40:24Z",
+          "localizedDescription": "What's new:\n• Queue while casting: Play next and Play last go to the TV's queue, and the app reconnects to the TV when you reopen it (Local Queue is now called Queue)\n• Audio Quality for downloads: Ask, Best, Medium or Low\n• Audio Track: original audio or a language you choose, and Skip Auto-Dubs\n• Top Bar Buttons glass: Off, Grouped or Individual\n• Swipe Speed Step: change the hold speed by 0.25x or 0.5x per step\n• Private Lookups for SponsorBlock\n• Remove Membership Card under videos\n• Hide Download in Fullscreen for Shorts\n• Choose what goes in the action bar's ⋯ menu and rename its buttons\n• Playlist downloads retry pages and videos that fail\n\nFixed:\n• Videos stopping with an error on TV Streams\n• Loop turning itself off when a new video opens\n• Lock screen player and Dynamic Island not opening the app when sideloaded\n• Shorts auto-scroll skipping Shorts\n• YouTube's top player buttons not working next to YTKACE's\n• Glass tab bar showing too big and too high\n• Tab bar staying dark after leaving a Short\n• DeArrow titles showing in the wrong place\n• Gray rows in Watch Later with OLED\n• Community posts with vertical videos removed by Remove Shorts\n• Default speed not always applied\n• Captions turning on when a video opens with Always Off\n• Doubled PiP captions and the Audio Track list on iPad\n• Captions, dubs and SponsorBlock in YTKACE's own PiP player\n• Save opening the wrong menu, and the action bar order on iPad\n• Account rows in Glass Menus, glass sheets in landscape, and settings buttons cut off at the top\n• Right-to-left fixes in the player, menus and button editor\n• iPhone Duo: Subscriptions dropping to one column after rotating\n• Missing translations in the backup menu, Ambient Mode and AirPlay captions\n\nYouTube 21.51.1 requires iOS 17, so there are two IPAs:\n• YTKACE_1.3.2_YouTube_21.51.1.ipa for iOS 17 and newer\n• YTKACE_1.3.2_YouTube_iOS16_21.33.6.ipa for iOS 16",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.2/YTKACE_1.3.2_YouTube_iOS16_21.33.6.ipa",
+          "size": 135166270,
           "buildVersion": "21.33.6",
           "minOSVersion": "16.0",
-          "sha256": "e0c2fb78119e30245aadb07bd378b376e3646440832b5e2b7c10ab6fca88bee9"
+          "sha256": "e3be16ead8b2b941db1ec93595ed5f7759951626aa786f6158bb989476b76290"
         }
       ],
       "subtitle": "YTKACE is a free, open-source YouTube enhancer and downloader for iOS with..."
