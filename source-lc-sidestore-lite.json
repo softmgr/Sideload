@@ -24,9 +24,9 @@
         {
           "version": "3.8.18",
           "buildVersion": "3.8.18",
-          "date": "2026-12-28T09:15:49+08:00",
+          "date": "2026-12-28T10:42:24+08:00",
           "localizedDescription": "已移除 LiveWidgetExtension.appex；保留插件：LaunchAppExtension.appex, LiveProcess.appex, ShareExtension.appex；预计占用 4 个 App ID。上游：https://github.com/LinkPass888/LiveContainer",
-          "downloadURL": "https://github.com/softmgr/Sideload/releases/download/livecontainer-lite-20261228/LiveContainer.SideStore.ipa",
+          "downloadURL": "https://github.com/softmgr/Sideload/releases/download/livecontainer-lite-20261228/LiveContainer%2BSideStore.ipa",
           "size": 18771315,
           "minOSVersion": "15.0"
         }
@@ -131,7 +131,7 @@
       "title": "精简版安装说明（livecontainer-lite-20261228）",
       "identifier": "news-io.github.softmgr.sideload.lc-sidestore-lite-livecontainer-lite-20261228",
       "caption": "本源为 LinkPass888 版组合（与 Ultimate 二选一）；zContainer 可单独安装或共存。",
-      "date": "2026-12-28T09:15:52+08:00",
+      "date": "2026-12-28T10:44:20+08:00",
       "tintColor": "#2563EB",
       "notify": false
     }
