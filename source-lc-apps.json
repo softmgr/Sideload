@@ -15,20 +15,20 @@
       "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/softmgr-mfiles-public.png",
       "tintColor": "#007AFF",
       "category": "other",
-      "version": "1.1.4",
-      "versionDate": "2026-12-28T16:17:28Z",
-      "downloadURL": "https://github.com/softmgr/MFiles-Public/releases/download/1.1.4/MFiles-Unsigned-public.ipa",
-      "size": 3780988,
+      "version": "1.1.5",
+      "versionDate": "2026-12-29T09:10:11Z",
+      "downloadURL": "https://github.com/softmgr/MFiles-Public/releases/download/1.1.5/MFiles-Unsigned-public.ipa",
+      "size": 3804898,
       "versions": [
         {
-          "version": "1.1.4",
-          "date": "2026-12-28T16:17:28Z",
-          "localizedDescription": "新增 iOS/安卓 长按空白位置：新建文件，新建文件夹，下载文件功能。\n新增 iOS/安卓/Windows：Wi-Fi 传输（HTTP 传输）功能。\n修复 iOS 从共享扩展保存后，文件管理中没有自动刷新文件列表。\n界面 UI 微调。\n修复已知的 BUG。",
-          "downloadURL": "https://github.com/softmgr/MFiles-Public/releases/download/1.1.4/MFiles-Unsigned-public.ipa",
-          "size": 3780988,
-          "buildVersion": "15",
+          "version": "1.1.5",
+          "date": "2026-12-29T09:10:11Z",
+          "localizedDescription": "优化 传送文件的速度。\n修复 iOS 在接收大文件过程中会熄屏的BUG。\n修复已知的 BUG。",
+          "downloadURL": "https://github.com/softmgr/MFiles-Public/releases/download/1.1.5/MFiles-Unsigned-public.ipa",
+          "size": 3804898,
+          "buildVersion": "16",
           "minOSVersion": "14.0",
-          "sha256": "2e141989067f9b00ad10757a2e0a23e17072a9862997d73e7b026c37fdce38a9"
+          "sha256": "40bc7f5ba1b73598678ff9a9a90ae5a8784bfd1e2c22398177fbc96c754ded38"
         }
       ],
       "subtitle": "轻量级跨平台文件与剪贴板互通工具，支持 Windows、iOS 与 Android..."
