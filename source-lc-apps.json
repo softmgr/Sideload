@@ -268,6 +268,32 @@
       "subtitle": "iOS Wallet card face, status bar & system customization utility (iOS..."
     },
     {
+      "name": "Filza",
+      "bundleIdentifier": "com.34306.filza5",
+      "developerName": "34306",
+      "localizedDescription": "系统版本要求：iOS 15.0+\nFilzaJailed27, support iOS 17.0-26.0.1 & 27.0-27.2.1. This repo open source the tweak inject into the Filza iPA (5.0.1)",
+      "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/34306-filzajailed27.png",
+      "tintColor": "#007AFF",
+      "category": "other",
+      "version": "5.0.1",
+      "versionDate": "2026-12-30T00:54:10Z",
+      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.9/FilzaJailed27.ipa",
+      "size": 21287835,
+      "versions": [
+        {
+          "version": "5.0.1",
+          "date": "2026-12-30T00:54:10Z",
+          "localizedDescription": "Fixes for devices that 3.8 broke (4b21a0e)\n\n3.8 moved to a new kernel engine, and on several chips it chose different models from the ones 3.7.3 used. This release puts the 3.7.3 choices back where reports showed 3.8 failing:\n\n- A13 on iOS 27.0 – 27.0.1 (iPhone 11 / 11 Pro / SE 2, iPad 9): ANE subtype 3 has no confirmed plan for redirect geometry. Fixed. These devices also try the faster socket-based read/write now, and continue the old way if that set-up does not succeed.\n- A16 on iOS 27.0 – 27.0.1 (iPhone 14 Pro / 14 Pro Max): observed write timed out while getting the sandbox tokens. Fixed.\n- A14 / M1 on iOS 27.1 and later: Program load failed — operation not permitted (error 57). Fixed; any other device that gets error 57 now retries through the other loading route by itself.\n- Kernelcache download: tried twice, and the log says why it failed.\n- App Manager: the data path of an app pointed to its bundle on some devices; it is now looked up among the data containers.\n\nNot tested on a device. I had none of the affected devices within reach for this build, so every fix above comes from the logs in your reports and from checks against the kernelcaches. If 3.9 fails, please open an issue with the Copy text, and use 3.7.3 meanwhile.\n\nIf you are on iPhone 11 with iOS 27.2.x, an M-series iPad, or an A17/A18 iPhone and 3.8 works for you, nothing changes for your device in this release.\n\nDo not close Filza while it is working on a protected folder (a second or two after a paste or delete there): an interrupted kernel session can hang the next one until a reboot, and on A13 – A18 it can restart the phone.",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.9/FilzaJailed27.ipa",
+          "size": 21287835,
+          "buildVersion": "8",
+          "minOSVersion": "15.0",
+          "sha256": "34269b5ce9d19f33904e435c4fd1e5390f29275e99b51b236b9f6fd69e843f85"
+        }
+      ],
+      "subtitle": "FilzaJailed27, support iOS 17.0-26.0.1 & 27.0-27.2.1. This repo open source..."
+    },
+    {
       "name": "GestaltX",
       "bundleIdentifier": "com.huami.gestultx",
       "developerName": "huami1314",
