@@ -1,0 +1,96 @@
+{
+  "name": "LiveContainer+SideStore 官方精简源 (nightly)",
+  "identifier": "io.github.softmgr.sideload.lc-official-lite",
+  "description": "同步自官方 LiveContainer/LiveContainer nightly（已移除 LiveWidgetExtension.appex）。\n【重要说明】LiveContainer+SideStore（LinkPass888 版）、LiveContainer Ultimate-ThemeMod 与官方 nightly 版的 Bundle ID 均为 com.kdt.livecontainer，三者只能选其一安装（后装会覆盖先装）。zContainer 使用独立 Bundle ID，可单独安装，也可在 10 个 App ID 额度内与上述任一共存。",
+  "website": "https://github.com/LiveContainer/LiveContainer",
+  "tintColor": "#0784FC",
+  "iconURL": "https://softmgr.github.io/Sideload/icons/livecontainer-official-nightly.png",
+  "headerURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/header.png",
+  "featuredApps": [
+    "com.kdt.livecontainer"
+  ],
+  "apps": [
+    {
+      "name": "LiveContainer+SideStore (Official Nightly Lite)",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "LiveContainer Team",
+      "localizedDescription": "【安装提示】官方 LiveContainer+SideStore nightly 精简版（已移除 LiveWidgetExtension.appex）。与 LinkPass888 版及 Ultimate 主题版共享 com.kdt.livecontainer，三者只能选其一安装。\n\nRun iOS apps without actually installing them!\nNightly：527ea7e — allow add-on to set badge for a tab\n上游项目：https://github.com/LiveContainer/LiveContainer\n精简状态：已移除 LiveWidgetExtension.appex\n保留插件：LaunchAppExtension.appex, LiveProcess.appex, ShareExtension.appex\n预计占用 App ID：4 个（含主程序与扩展）\nBundle ID：com.kdt.livecontainer\nSHA-256：8f5f8b33af86cd23b651b9b773a527b6c1105f7192d7ccfdd1adcc27d01d6bfc",
+      "iconURL": "https://softmgr.github.io/Sideload/icons/livecontainer-official-nightly.png",
+      "tintColor": "#0784FC",
+      "category": "utilities",
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/1.png"
+      ],
+      "versions": [
+        {
+          "version": "3.8.18",
+          "buildVersion": "3.8.18",
+          "date": "2026-12-27T12:37:09Z",
+          "localizedDescription": "Nightly build from [527ea7e](https://github.com/LiveContainer/LiveContainer/commit/527ea7e): allow add-on to set badge for a tab\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/52115113882/attempts/1).\n\n已移除 LiveWidgetExtension.appex；保留插件：LaunchAppExtension.appex, LiveProcess.appex, ShareExtension.appex；预计占用 4 个 App ID。上游：https://github.com/LiveContainer/LiveContainer",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/softmgr/Sideload/releases/download/livecontainer-lite-20261230/LiveContainer-Official-Nightly%2BSideStore.ipa",
+          "size": 18455729,
+          "sha256": "8f5f8b33af86cd23b651b9b773a527b6c1105f7192d7ccfdd1adcc27d01d6bfc",
+          "commit": "527ea7e",
+          "headline": "allow add-on to set badge for a tab"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "com.apple.security.application-groups",
+          "get-task-allow",
+          "keychain-access-groups",
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.developer.healthkit.background-delivery",
+          "com.apple.developer.healthkit",
+          "com.apple.developer.healthkit.access"
+        ],
+        "privacy": {
+          "NSAlarmKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSAppleMusicUsageDescription": "The guest app is requesting for this permission.",
+          "NSBluetoothAlwaysUsageDescription": "The guest app is requesting for this permission.",
+          "NSBluetoothPeripheralUsageDescription": "The guest app is requesting for this permission.",
+          "NSCalendarsFullAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSCalendarsWriteOnlyAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSCameraUsageDescription": "The guest app is requesting for this permission.",
+          "NSContactsUsageDescription": "The guest app is requesting for this permission.",
+          "NSFaceIDUsageDescription": "The guest app is requesting for this permission.",
+          "NSFallDetectionUsageDescription": "The guest app is requesting for this permission.",
+          "NSGKFriendListUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthClinicalHealthRecordsShareUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthShareUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthUpdateUsageDescription": "The guest app is requesting for this permission.",
+          "NSHomeKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSIdentityUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocalNetworkUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationWhenInUseUsageDescription": "The guest app is requesting for this permission.",
+          "NSMicrophoneUsageDescription": "The guest app is requesting for this permission.",
+          "NSMotionUsageDescription": "The guest app is requesting for this permission.",
+          "NSNearbyInteractionAllowOnceUsageDescription": "The guest app is requesting for this permission.",
+          "NSNearbyInteractionUsageDescription": "The guest app is requesting for this permission.",
+          "NSPhotoLibraryAddUsageDescription": "The guest app is requesting for this permission.",
+          "NSPhotoLibraryUsageDescription": "The guest app is requesting for this permission.",
+          "NSRemindersFullAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSSensorKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSSiriUsageDescription": "The guest app is requesting for this permission.",
+          "NSSpeechRecognitionUsageDescription": "The guest app is requesting for this permission.",
+          "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
+        }
+      }
+    }
+  ],
+  "news": [
+    {
+      "title": "精简版安装说明（livecontainer-lite-20261230）",
+      "identifier": "news-io.github.softmgr.sideload.lc-official-lite-livecontainer-lite-20261230",
+      "caption": "本源为官方 LiveContainer+SideStore nightly 精简版（与 LinkPass888 / Ultimate 三选一）。",
+      "date": "2026-12-30T14:56:59+08:00",
+      "tintColor": "#0784FC",
+      "notify": false
+    }
+  ]
+}
