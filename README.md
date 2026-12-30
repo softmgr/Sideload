@@ -26,9 +26,10 @@
 | 软件源 | 说明 | 订阅地址 / 上游 |
 | :--- | :--- | :--- |
 | **传送门 (MFiles) 正式版** | 传送门 (MFiles) 正式发布版 | `https://softmgr.github.io/Sideload/source-public.json` · [发布页](https://github.com/softmgr/MFiles-Public/releases) |
+| **LiveContainer+SideStore 官方版（精简版）** | 同步自官方 nightly（已移除小组件扩展；与 LinkPass888 分支及 Ultimate 主题版共享 Bundle ID，三选一添加） | `https://softmgr.github.io/Sideload/source-lc-official-lite.json` · [上游仓库](https://github.com/LiveContainer/LiveContainer) |
 | **zContainer（第三方镜像源）** | 同步自 [getzeus.app](https://getzeus.app/cn/app/zeus/app.reiko.zcontainer/)（Zeus Team，基于 LiveContainer / AGPL） | `https://softmgr.github.io/Sideload/source-zcontainer.json` · [上游仓库](https://github.com/getzeusapp/LiveContainer) |
-| **LiveContainer+SideStore（精简版）** | 含 LinkPass888 分支与 zContainer（已移除小组件扩展，源内两款可共存；与 Ultimate 精简源二选一添加） | `https://softmgr.github.io/Sideload/source-lc-sidestore-lite.json` · [上游仓库](https://github.com/LinkPass888/LiveContainer) |
-| **LiveContainer Ultimate（精简版）** | 含 123huaiyy 主题版与 zContainer（已移除小组件扩展，源内两款可共存；与标准版精简源二选一添加） | `https://softmgr.github.io/Sideload/source-lc-ultimate-lite.json` · [上游仓库](https://github.com/123huaiyy/LiveContainer-Ultimate) |
+| **LiveContainer+SideStore（精简版）** | 含 LinkPass888 分支与 zContainer（已移除小组件扩展，源内两款可共存；与官方版及 Ultimate 精简源三选一添加） | `https://softmgr.github.io/Sideload/source-lc-sidestore-lite.json` · [上游仓库](https://github.com/LinkPass888/LiveContainer) |
+| **LiveContainer Ultimate（精简版）** | 含 123huaiyy 主题版与 zContainer（已移除小组件扩展，源内两款可共存；与官方版及 LinkPass888 版精简源三选一添加） | `https://softmgr.github.io/Sideload/source-lc-ultimate-lite.json` · [上游仓库](https://github.com/123huaiyy/LiveContainer-Ultimate) |
 
 ## 使用方法
 
@@ -39,7 +40,7 @@
 ## 注意事项
 
 - **免费账号 App ID 限制**：使用免费 Apple ID 侧载通常存在 7 天有效期与每周期 10 个 App ID 的限制。精简源移除了小组件扩展（`LiveWidgetExtension.appex`），以减少名额占用；若此前已安装完整版，旧扩展对应的 App ID 一般需等待到期后自动释放。
-- **同 Bundle ID 应用互斥**：不同分支或改版应用若共享相同的 `Bundle Identifier`，iOS 通常只允许保留一个（安装另一个时会覆盖前者），此类源请按主页提示二选一添加。
+- **同 Bundle ID 应用互斥**：不同分支或改版应用若共享相同的 `Bundle Identifier`，iOS 通常只允许保留一个（安装另一个时会覆盖前者），此类源请按主页提示择一添加。
 - **更新检测说明**：AltStore / SideStore 通常仅在源内版本号高于设备已装版本时显示更新按钮；若版本号相同、仅重新打包，一般需使用客户端的本地导入覆盖功能（或使用支持重新安装的客户端，如 BariStore）。
 - **隐私与来源说明**：本仓库不包含任何个人 Apple ID 或签名证书；第三方 IPA 均来自对应上游项目，仅做源索引、镜像同步或常规扩展精简。
 
