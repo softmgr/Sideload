@@ -67,20 +67,20 @@
       "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/pxx917144686-app.png",
       "tintColor": "#007AFF",
       "category": "other",
-      "version": "3.3.7",
-      "versionDate": "2026-12-29T06:59:28Z",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.7/APP_3.3.7.ipa",
-      "size": 69202904,
+      "version": "3.3.8",
+      "versionDate": "2026-12-30T12:09:07Z",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa",
+      "size": 69218408,
       "versions": [
         {
-          "version": "3.3.7",
-          "date": "2026-12-29T06:59:28Z",
-          "localizedDescription": "1.改进：“玻璃”的效果",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.7/APP_3.3.7.ipa",
-          "size": 69202904,
+          "version": "3.3.8",
+          "date": "2026-12-30T12:09:07Z",
+          "localizedDescription": "1.修改：修改已知问题",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa",
+          "size": 69218408,
           "buildVersion": "1",
           "minOSVersion": "17.0",
-          "sha256": "51a9bcb826637942eaafc49967910b5bd571ec9dec8629a85edb37241b2bae2f"
+          "sha256": "c8161ad629d2b9579fe7fac508db7b0db8551d5cf88ab2e8ac7c34105ac29e2c"
         }
       ],
       "subtitle": "多区账号切换、应用降级、IPA提取与签名助手"
@@ -276,19 +276,19 @@
       "tintColor": "#007AFF",
       "category": "other",
       "version": "5.0.1",
-      "versionDate": "2026-12-30T00:54:10Z",
-      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.9/FilzaJailed27.ipa",
-      "size": 21287835,
+      "versionDate": "2026-12-30T03:04:22Z",
+      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.9.1/FilzaJailed27.ipa",
+      "size": 21291580,
       "versions": [
         {
           "version": "5.0.1",
-          "date": "2026-12-30T00:54:10Z",
-          "localizedDescription": "Fixes for devices that 3.8 broke (4b21a0e)\n\n3.8 moved to a new kernel engine, and on several chips it chose different models from the ones 3.7.3 used. This release puts the 3.7.3 choices back where reports showed 3.8 failing:\n\n- A13 on iOS 27.0 – 27.0.1 (iPhone 11 / 11 Pro / SE 2, iPad 9): ANE subtype 3 has no confirmed plan for redirect geometry. Fixed. These devices also try the faster socket-based read/write now, and continue the old way if that set-up does not succeed.\n- A16 on iOS 27.0 – 27.0.1 (iPhone 14 Pro / 14 Pro Max): observed write timed out while getting the sandbox tokens. Fixed.\n- A14 / M1 on iOS 27.1 and later: Program load failed — operation not permitted (error 57). Fixed; any other device that gets error 57 now retries through the other loading route by itself.\n- Kernelcache download: tried twice, and the log says why it failed.\n- App Manager: the data path of an app pointed to its bundle on some devices; it is now looked up among the data containers.\n\nNot tested on a device. I had none of the affected devices within reach for this build, so every fix above comes from the logs in your reports and from checks against the kernelcaches. If 3.9 fails, please open an issue with the Copy text, and use 3.7.3 meanwhile.\n\nIf you are on iPhone 11 with iOS 27.2.x, an M-series iPad, or an A17/A18 iPhone and 3.8 works for you, nothing changes for your device in this release.\n\nDo not close Filza while it is working on a protected folder (a second or two after a paste or delete there): an interrupted kernel session can hang the next one until a reboot, and on A13 – A18 it can restart the phone.",
-          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.9/FilzaJailed27.ipa",
-          "size": 21287835,
+          "date": "2026-12-30T03:04:22Z",
+          "localizedDescription": "Safety fix (cf81911)\n- If Filza was closed or removed from memory while it was working on the kernel, opening it again could restart the device (#146). Filza now notices that the last kernel session was cut off and asks for a restart of the device instead of starting a new one. After the restart everything works as before.\n\nEverything else is 3.9. If you run Filza inside LiveContainer, please install it on its own instead: the container can end Filza in the middle of its work.\n\nTested: iPhone Duo, iOS 27.1 — the sandbox escape runs and finishes cleanly. The refusal after a cut-off session was not provoked on a device. The devices fixed in 3.9 (A13 and A16 on 27.0.x, A14/M1 on 27.1+) are still unconfirmed; reports are welcome.",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.9.1/FilzaJailed27.ipa",
+          "size": 21291580,
           "buildVersion": "8",
           "minOSVersion": "15.0",
-          "sha256": "34269b5ce9d19f33904e435c4fd1e5390f29275e99b51b236b9f6fd69e843f85"
+          "sha256": "b49085a86fa41e5c7429614f07e69bbb1511806ce0868d34d953393263b4d377"
         }
       ],
       "subtitle": "FilzaJailed27, support iOS 17.0-26.0.1 & 27.0-27.2.1. This repo open source..."
@@ -588,19 +588,19 @@
       "tintColor": "#007AFF",
       "category": "other",
       "version": "2.2.2",
-      "versionDate": "2026-12-27T13:25:45Z",
-      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_ios_2.2.2%2B5726.ipa",
-      "size": 25155285,
+      "versionDate": "2026-12-30T06:08:53Z",
+      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_ios_2.2.2%2B5765.ipa",
+      "size": 25433314,
       "versions": [
         {
           "version": "2.2.2",
-          "date": "2026-12-27T13:25:45Z",
-          "localizedDescription": "修复 #3796 #3824\n修复 #3801 by @prolet1966\n修复 #3792 by @ShionjiArt\n修复 #3773 by @xiaquwan1001\n\n直播支持长按点赞点亮灯牌 #3776 co-by @Rim-World",
-          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_ios_2.2.2%2B5726.ipa",
-          "size": 25155285,
-          "buildVersion": "5726",
+          "date": "2026-12-30T06:08:53Z",
+          "localizedDescription": "修复直播间点赞 #3857\n修复 #3831 #3842 #3847\n修复重载评论时回顶 #3867\n修复 bug #3879 by @qianyouwu\n修复粗体跟随自定义字体粗细 #3805\n修复 DLNA, test #3822 by @qwe795138426\n修复 iOS 27 滑动卡顿 #3886 by @yddxyi\n修复下载文件写入方式 #3827 by @huocai250\n修复动态加载检查 offset #3828 by @huocai250\n修复登录输入时错误隐藏输入法 #3869 by @xiaquwan1001\n修复图片大图链接，支持关闭查看大图时显示加载进度条 #3868\n修复 WBI key #3826 by @huocai250 #3889 by @MiohalationM\n修复空检查 #3875 by @MiohalationM #3891 by @xiaquwan1001\n修复返回上一个视频后，晚到的播放地址不再替换当前视频 #3830 by @ShionjiArt\n\n桌面端隐藏标题栏时支持拖拽窗口 #3367\n增加 AppStream metainfo 文件 #3834 by @guoyunhe\n番剧复制链接时可选是否带播放进度 #3862 by @mmy-001\n本地黑名单UID框支持换行符分隔导入多条UID #3839 by @AoiAihana\n搜索放开结束时间可选范围，自动重置未改动起始时间 #3860 by @Alann454",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_ios_2.2.2%2B5765.ipa",
+          "size": 25433314,
+          "buildVersion": "5765",
           "minOSVersion": "15.0",
-          "sha256": "ddd9a8ff3f9584d277bf67bb2831de1a528f12017c0e4d72a203fee41f2f886c"
+          "sha256": "defb5f0396553b51183ba57b44da038f6c5b828d91640ba0464be758c256d443"
         }
       ],
       "subtitle": "使用Flutter开发的BiliBili第三方客户端"
@@ -718,19 +718,19 @@
       "tintColor": "#007AFF",
       "category": "other",
       "version": "13.5",
-      "versionDate": "2026-12-29T15:14:47Z",
-      "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34675/Reza-13.5-b34675.ipa",
-      "size": 133482049,
+      "versionDate": "2026-12-30T10:00:49Z",
+      "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34676/Reza-13.5-b34676.ipa",
+      "size": 133481943,
       "versions": [
         {
           "version": "13.5",
-          "date": "2026-12-29T15:14:47Z",
-          "localizedDescription": "更新内容\n\n问题修复与体验改进\n\n- 「全部对话」重排后点击跳回首个自定义分组（#74）：\n  - 修复将「全部对话」分组拖动到非首位后，从其他分组点击「全部」标签被误判回退到首个自定义分组（而非切换至「全部对话」）的问题；抽取共享的 rgResolvedSelectedChatListFilterId 统一解析 ChatList v2（ChatListV2ScreenFolders）与传统聊天列表（ChatListController）的标签选择，在「全部对话」可见时始终保留显式 .all 切换，仅在隐藏「全部对话」或目标分组已被删除时回退至首个可见分组。\n- 从聊天列表搜索进入会话返回后自动退出搜索（#73）：\n  - 修复在聊天列表搜索结果中点进任意会话、消息、话题、频道 / 小程序标签或搜索链接后，返回聊天列表仍停留在搜索界面且底栏保持隐藏的问题；统一在 ChatList v2 与传统聊天列表的 viewDidDisappear 中执行无动画即时退出（跳过并清空 0.6 秒切换防抖、同步移除无占位节点时的 SearchBarNode 并即时恢复底栏），同时保持搜索内切换标签、筛选条件、预览弹窗与相册 / 动态浮层不误关搜索。\n\n从旧版升级\n\n- b34674 / b34673 / b34672 / b34671 / b34670 / b34669 / b34668 / b34667 / b34666 可通过「设置 → Reza Pro → 管理与工具 → Reza 更新」直接检查并升级，或添加 AltStore / SideStore 源 https://reza.vki.im/source.json 自动追踪更新；也可下载下方 Reza-13.5-b34675.ipa，沿用原安装方式覆盖安装。\n- b34665 及更早版本请下载下方 Reza-13.5-b34675.ipa，沿用原安装身份（证书签名或 TrollStore）直接覆盖安装。\n\n构建与验证\n\n- Xcode 27.3（27C47）+ Bazel 9.2.0 已完成 //Telegram:Reza 的 arm64 Release 构建（含 13 份匹配 dSYM，构建源码 0e0485d8d9）；RGAdFilterTests（93/93）、check-reza-features.py（90/90）、run-folder-tags-checks.py（114/114）、run-search-return-dismiss-checks.py（39/39）、check-reza-branding.py、ICUImportCheck.py、build-system/ci/test_*.py（25/25）及 package.py 全量校验通过，并已完成真机实测验收。\n- 主应用和 6 个扩展已重新解包校验：codesign --verify --deep --strict 通过，Signature=adhoc，0 个描述文件；Bundle ID、App Group、URL Schemes、全部 entitlements、28 套明暗图标（Assets.car）与三语词条与 b34674 逐项一致。\n- 源码提交：4ce35ba31d（PR #75，Closes #73, #74）。\n\n文件  大小（字节）  SHA-256\nReza-13.5-b34675.ipa  133482049  563a6403351fea8ae9aeb77f2d775e84f85475659b1abd32fb2e857dfbb149e2",
-          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34675/Reza-13.5-b34675.ipa",
-          "size": 133482049,
-          "buildVersion": "34675",
+          "date": "2026-12-30T10:00:49Z",
+          "localizedDescription": "更新内容\n\n问题修复与变更说明\n\n- 回退 #73 聊天列表搜索返回自动退出改动（#76）：\n  - 完整回退 b34675 中针对 #73 引入的提交 0e0485d8d9（将 ChatListV2Screen、ChatListV2ScreenSearch、ChatListController、ChatListControllerNode、SearchDisplayController 与 SearchBarNode 恢复至 fe8847963f 状态，并移除对应的离线回归脚本 Reza/RGSimpleSettings/Tests/run-search-return-dismiss-checks.py 及其在 build-system/check-reza-features.py 中的挂载项）。\n  - 完整保留 #74「全部对话」重排后点击跳回首个自定义分组修复（rgResolvedSelectedChatListFilterId）与 b34675 其余全部功能。\n\n从旧版升级\n\n- b34675 / b34674 / b34673 / b34672 / b34671 / b34670 / b34669 / b34668 / b34667 / b34666 可通过「设置 → Reza Pro → 管理与工具 → Reza 更新」直接检查并升级，或添加 AltStore / SideStore 源 https://reza.vki.im/source.json 自动追踪更新；也可下载下方 Reza-13.5-b34676.ipa，沿用原安装方式覆盖安装。\n- b34665 及更早版本请下载下方 Reza-13.5-b34676.ipa，沿用原安装身份（证书签名或 TrollStore）直接覆盖安装。\n\n构建与验证\n\n- Xcode 27.3（27C47）+ Bazel 9.2.0 已完成 //Telegram:Reza 的 arm64 Release 构建（15,157 actions，含 13 份匹配 dSYM，构建源码 1a5da62717 / 代码回退 ff7c21f9fa）；RGAdFilterTests（93/93）、check-reza-features.py（89/89）、run-folder-tags-checks.py（114/114）、check-reza-branding.py、ICUImportCheck.py、JSCImportCheck.py release_arm64、build-system/ci/test_*.py（25/25）、build-system/Make/tests（83/83）及 package.py 全量校验通过。\n- 主应用和 6 个扩展已独立解包校验：codesign --verify --deep --strict 通过，Signature=adhoc，TeamIdentifier=not set，0 个描述文件；Bundle ID、App Group、URL Schemes、全部 entitlements、28 套明暗图标（Assets.car）与三语词条与 b34675 逐项一致。\n- 未验证范围：本版本尚未在真实 iOS 设备上执行真机实测验收（侧载安装、实际启动运行、回退 #73 后的聊天列表搜索行为及交互 UI 流程均未经真机验证）。\n- 源码提交：e56f01693d（PR #77，Closes #76）。\n\n文件  大小（字节）  SHA-256\nReza-13.5-b34676.ipa  133481943  89881109d2e087431a6f3172321cd5c656585e496f9078ad77fb5530bc397786",
+          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34676/Reza-13.5-b34676.ipa",
+          "size": 133481943,
+          "buildVersion": "34676",
           "minOSVersion": "15.0",
-          "sha256": "563a6403351fea8ae9aeb77f2d775e84f85475659b1abd32fb2e857dfbb149e2"
+          "sha256": "89881109d2e087431a6f3172321cd5c656585e496f9078ad77fb5530bc397786"
         }
       ],
       "subtitle": "Telegram-iOS"
@@ -743,20 +743,20 @@
       "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/mikasa-san-samae.png",
       "tintColor": "#007AFF",
       "category": "other",
-      "version": "3.3",
-      "versionDate": "2026-12-29T16:38:53Z",
-      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.3/Samae_3.3.ipa",
-      "size": 19581879,
+      "version": "3.7.1",
+      "versionDate": "2026-12-30T13:25:12Z",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.7.1/Samae_3.7.1.ipa",
+      "size": 20912520,
       "versions": [
         {
-          "version": "3.3",
-          "date": "2026-12-29T16:38:53Z",
-          "localizedDescription": "Samae 3.3\n\nA major Terminus update with more confirmed devices, Experimental device support, and a new set of one-shot SpringBoard tweaks.\n\nTerminus Beta 6 engine\n\n- Synced the bundled Terminus integration to upstream Beta 6 (main at 620b70d), including 560 exact device/build profiles and a kernel manifest. The default allowlist admits 151 pairs; 21 more can be tried through Experimental; beta builds get kernel access and file tools only.\n- iPhone 16, 16 Plus and 16 Pro Max on iOS 27.2.1 get the new write method and lower memory use while getting kernel access.\n- iPhone 15 Pro and 15 Pro Max on 27.2 and 27.2.1 can reach the Home Screen again; the engine finds the required value on the phone itself.\n- iPhone 11 on 27.2 (build 24B120) uses the 24B119 kernelcache and offsets. iPhone 16 Pro Max on 27.2 beta 2 (24B5089g) now has a runtime-validated RemoteCall target and supports tweaks.\n- iPhone 13 models resolve their live process list again, iPhone 17 on 27.2.1 has its own allproc row, and the A17 Pro shared-cache slide fix covers 27.0.1.\n- The sealed model set is now 11 HWX templates; the iPad Air 5/M1 profile is admitted on iPadOS 27.0 and 27.0.1.\n- Terminus kernel access remains limited to iOS 27.0–27.2.1. iOS 27.3 and later keep the hotd0g/Splork route.\n\nExperimental devices\n\n- Settings → Access now has an Experimental Terminus switch when the device has a provisional manifest profile that is not on the default allowlist yet. Enabling it can make a run fail or restart the iPhone; the existing Run Terminus confirmation still applies.\n- Devices that the upstream project has not confirmed can now be tried without waiting for a new Samae build.\n\nOne-Shot Tweaks\n\n- New One-Shot Tweaks tool: Disable App Library, Disable Icon Fly-In, Hide New App Dots, Hide Dock Background, Hide Page Dots, Zero Wake Animation, Zero Backlight Fade, Double-Tap to Lock, and Drag Coefficient.\n- Home Layout Extras adds Home Screen and Dock padding and per-icon scaling, including smaller icons.\n- iPad Dock now works on iOS 27. The installed Dock and SBCustomizer include the upstream Beta 6 fixes...",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.3/Samae_3.3.ipa",
-          "size": 19581879,
-          "buildVersion": "17",
+          "version": "3.7.1",
+          "date": "2026-12-30T13:25:12Z",
+          "localizedDescription": "Samae 3.7.1\n\nThis release collects the changelogs from 3.4 through 3.7.1 because the previous published release was 3.3.\n\n3.7.1\n\nSpringBoard key cleanup.\n\n- Removed nine duplicate quick switches from Hidden SpringBoard Settings that already exist in System Tweaks: Show Touches, Show Build Version, Metal HUD in All Apps, Disable Low Battery Alerts, Disable Breadcrumbs, Disable Lock After Respring, Play Sound on Paste, System Paste Notifications and App Store Debug Gesture. Notes Debug Mode and Reduce Motion remain on that page because they aren't in the central catalog.\n- Gave the Feedback Assistant and Performance Trace visibility switches unique internal IDs while preserving their real SBIconVisibility preference key and domains. This removes the duplicate SpringBoard catalog identifier without changing what is written to disk.\n- Added regression coverage for duplicate SpringBoard identifiers and for accidental overlap between the hidden quick switches and the central catalog.\n\nBuild\n\n- Version 3.7.1 (22), arm64e.\n\n3.7\n\nProcess Viewer, Daemon Manager and App Decrypt, ported as native SwiftUI tools.\n\nProcess Viewer\n\n- A userspace process list with CPU, memory, thread count, PID and process-kind filters. It reads Apple's MetricMeasurement trace and the private MXM live-metrics API; it never reads kernel memory.\n- The list has search, sorting, auto-refresh, pull-to-refresh and a compact CPU baseline. CPU is the delta between two snapshots; the first capture is followed by a second one so the list is not all dashes.\n- Each process has a detail screen with memory and scheduling, CPU time, cumulative I/O, thread states and on-demand live metrics. A fresh capture, the usage sampler and the detail metrics all stay off the main actor where they do real work.\n- Available on every Samae-supported iOS version. Force Quit is not included; there is no kernel process manager in this release.\n\nDaemon Manager\n\n- A modern launchd daemon manager backed by a vetted catalog. Search everyday and advanced groups, toggle a whole group or individual services, and stage a batch before saving...",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.7.1/Samae_3.7.1.ipa",
+          "size": 20912520,
+          "buildVersion": "22",
           "minOSVersion": "26.0",
-          "sha256": "32f70723645fd216ca24eca99dfde9dc0928685927b7c62ae74ab12f4e6b698c"
+          "sha256": "2ed5a57ec3d251de9742b33d107405dd8137c36b5e1df4b834a97a2d33cae2c0"
         }
       ],
       "subtitle": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon..."
