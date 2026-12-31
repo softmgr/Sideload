@@ -67,20 +67,20 @@
       "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/pxx917144686-app.png",
       "tintColor": "#007AFF",
       "category": "other",
-      "version": "3.3.8",
-      "versionDate": "2026-12-30T12:09:07Z",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa",
-      "size": 69218408,
+      "version": "3.3.9",
+      "versionDate": "2026-12-31T08:32:46Z",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.9/APP_3.3.9.ipa",
+      "size": 69427040,
       "versions": [
         {
-          "version": "3.3.8",
-          "date": "2026-12-30T12:09:07Z",
-          "localizedDescription": "1.修改：修改已知问题",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa",
-          "size": 69218408,
+          "version": "3.3.9",
+          "date": "2026-12-31T08:32:46Z",
+          "localizedDescription": "1.修改：找了找 bug\n2.改进：Rust下载器，修改了lib.rs文件",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.9/APP_3.3.9.ipa",
+          "size": 69427040,
           "buildVersion": "1",
           "minOSVersion": "17.0",
-          "sha256": "c8161ad629d2b9579fe7fac508db7b0db8551d5cf88ab2e8ac7c34105ac29e2c"
+          "sha256": "04f3e2afcebc9c96fad7a964eb64c974d2a37cebc36aa02f488744846737f12b"
         }
       ],
       "subtitle": "多区账号切换、应用降级、IPA提取与签名助手"
@@ -145,20 +145,20 @@
       "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/ckopoer-bilisail.png",
       "tintColor": "#007AFF",
       "category": "other",
-      "version": "1.3.4",
-      "versionDate": "2026-12-27T07:27:33Z",
-      "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.4%2B7/BiliSail-1.3.4%2B7-ios-arm64-unsigned.ipa",
-      "size": 49308789,
+      "version": "1.3.5",
+      "versionDate": "2026-12-30T14:49:20Z",
+      "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.5%2B0/BiliSail-1.3.5%2B0-ios-arm64-unsigned.ipa",
+      "size": 49553154,
       "versions": [
         {
-          "version": "1.3.4",
-          "date": "2026-12-27T07:27:33Z",
-          "localizedDescription": "⚠️ 重要提醒\n\n默认界面字体已从 HarmonyOS Sans 改为抖音美好体。 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观与显示 → 界面字体」选回 HarmonyOS Sans，后续启动和升级都会保留这项选择。\n\n从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。 登录后，请前往「设置 → 推荐与过滤 → 推荐来源」选择 App 推荐。\n\nBiliSail 1.3.4+7 · 应用内更新、快速设置与可定制连播 ⛵\n\n本次汇总自 1.3.4+2 以来的更新。桌面和 Android 直发版可在应用内下载并校验更新。快速设置可预览常用偏好，普通视频可自定义连播顺序，精选在全屏和桌面小窗中也能连续切条。\n\n⚙️ 更新与快速设置\n\n- 应用内更新 在「设置 → 关于」检查更新后，可按平台、架构和安装方式下载对应的安装包。核对文件大小与 SHA-256 后，再由你确认安装或另存。Windows 和 Android 可打开系统安装流程，macOS 可打开 DMG，Linux 根据包类型交给关联程序或另存。首次升级到支持此功能的版本仍需手动安装，iOS 继续从发布页下载。\n- 更新下载源 版本检查和安装包下载共用所选线路。可选 GitHub 直连、预设镜像或自定义 HTTPS 镜像。旧预设 ghproxy.net 已移除，之前选用该地址的用户可在「设置 → 关于 → 更新下载源」换源。\n- 快速设置 首次进入时可逐步预览外观布局、首页推荐、播放习惯、画质声音、弹幕字幕与片段跳过，确认后保存，也可直接跳过。宽屏并排显示预览与设置，窄屏可折叠预览。以后仍可从设置目录顶部重新打开。\n\n🎬 连播、精选与播放修复\n\n- 连续播放顺序 在「播放与进度 → 连播与跳过」可开关并排序分 P、视频列表、视频合集和相关推荐，预览从列表进入与直接打开时的下一项。启用连续播放后，默认先播下一 P，从列表进入时接着播列表下一条，直接打开时接着播合集下一条。默认留在原播放列表内，相关推荐与跳出列表均可单独开启。普通视频的本地连播和投屏共用这套顺序，默认播放模式仍是「播完暂停」。\n- 精选与上下滑 桌面全屏和小窗可用滚轮或方向键切条，画面连续上下滑动，小窗还原后保留当前视频和进度。全屏也可查看简介、评论及进行互动。「精选／上下滑自动连播」默认关闭，开启后播完自动接下一条。反馈 #274\n- 精选预载 切条时进度与缓冲条跟随滑入的画面。前台缓冲不足时暂缓未就绪的离屏预载，正在播放的视频优先使用带宽。记忆倍速变更也会同步到待播视频。\n- 桌面多路播放与退出 改用事件通知读取 mpv 加载状态，缓解保留多个播放页时出现的周期性界面卡顿。小窗播放中退出时，先移除视频画面，再释放播放器。\n- iOS 全屏与截图 调整系统状态栏、播放器顶栏和图标明暗，避免系统栏仍显示时与播放器时钟重叠。修复 VideoToolbox 硬解画面截图时可能无法读取当前帧的问题。\n\n📶 移动画质与流量\n\n- 按网络选择画质 Android 手机、平板和 iOS 可分别设置 Wi-Fi 与移动数据下的视频和直播画质。升级后移动数据档初始沿用原来的画质选择。从 Wi-Fi 切到移动数据时会提示，可用更低档位时可一键切换。反馈 #273\n- B站定向流量支持 可在清晰度菜单或播放器设置中开启，默认关闭。移动数据下，符合条件的在线点播和下载会尝试兼容线路，并保留普通线路作为备选。回退时会提示可能消耗通用流量，实际抵扣以运营商明细为准。\n\n💬 分享、评论与账号\n\n- 视频分享与私信撤回 普通视频和精选可分享给多个站内联系人、附言或转发到动态，也可复制带分 P 和播放时间的链接。支持的平台可打开系统分享面板。单聊中可在两分钟内撤回符合条件的自己发送的消息。反馈 #271\n- 楼中楼排序 默认从最早的回复读起，可切换「最新」或「最热」。切换只刷新当前楼内回复，保留主评论的阅读位置和回复草稿。\n- 账号与推荐过滤 扫码、密码和短信登录可选 Android 手机或平板身份，现有账号可继续使用。退出登录前会确认。推荐过滤新增 UP 主名称关键词，可在「推荐与过滤 → 内容过滤」中管理。\n\n🖥️ 界面与 Windows 安装\n\n- 全局过渡动画 可在「外观与显示」控制标签、筛选、评论、私信、播放器面板和操作提示等过渡。展开动态、进出楼中楼时保留列表位置，精选关闭信息面板后可继续滑动。\n- 导航与播放页 移动端内容可延伸到系统手势区，短列表滚动时底栏保持可见。多标签模式的播放页默认隐藏左侧工作区导航，可在「导航与布局 → 工作区」打开。收起视频信息区后，返回操作会先恢复信息区，侧栏开关也会随播放器控件一起淡出。\n- 窗口标题 窗口标题随可见页面、视频或剧集更新。桌面双窗口分别显示浏览和播放内容，移动端同步系统场景或最近任务标题。反馈 #278...",
-          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.4%2B7/BiliSail-1.3.4%2B7-ios-arm64-unsigned.ipa",
-          "size": 49308789,
-          "buildVersion": "7",
+          "version": "1.3.5",
+          "date": "2026-12-30T14:49:20Z",
+          "localizedDescription": "⚠️ 重要提醒\n\n重要版本更新！！！各平台支持原生分层输出，高清晰度、HDR、杜比视界性能大幅优化，设置 → 画质与声音 → 视频输出开启，同时加入插帧、超分辨率，建议更新\n\nBiliSail 1.3.5+0 · 原生视频分层、画面增强与首页自定义 ⛵\n\n本次汇总自 1.3.4+7 以来的更新。支持的设备可将点播画面与弹幕、字幕和控件分层显示。看番时可以开启 Anime4K 超分辨率，横放平板看竖屏视频也能保持横屏。首页标签支持隐藏和排序，评论与动态可分别过滤关键词和带货内容。\n\n🎬 视频输出与画面增强\n\n- 原生独立分层 Windows、macOS、iOS、Android 11 及以上和 Linux Wayland 支持在兼容设备上分层播放。新安装或旧版没有保存输出偏好时默认启用，升级会保留已保存的选择，包括「兼容渲染」。软件解码时暂用兼容渲染，Linux X11 沿用原有输出。\n- 画面异常时切换输出 在「设置 → 画质与声音 → 视频输出」中选择「兼容渲染」，重新打开视频即可生效。Android 对应选项为「Android 视频输出」。在线点播失败时，播放器也会提示尝试更换「优先视频编码」或视频输出方式。离线文件只提示切换输出。\n- Android HDR 直出 Android 14 及以上设备在硬解和屏幕支持时，可将音视频分轨的 HEVC HDR 画面直接输出到独立视频层。检测未通过时沿用原有渲染方式，HDR 截图保存为 SDR 图片。\n- Anime4K 超分辨率 在「画质与声音 → 画面增强」选择「效率」或「画质」，增强动画线条和放大后的细节。选定档位后默认只对番剧和国创自动开启，可取消这一限制。播放器内也能临时调整当前视频的档位，换 P 或换集后恢复全局设置。\n- 实验性插帧 支持显示同步时，可混合相邻帧来减轻运动抖动，快速运动时可能有重影。超分和插帧默认关闭，仅适用于兼容的 SDR 点播画面。Android 使用独立视频层时，请在打开视频前启用画面增强，或改用兼容渲染。\n- 起播与清晰度 Windows 可直接在独立视频层起播，减少首帧等待，密集弹幕改为批量绘制。修复部分设备因临时播放列表写入失败而打不开媒体的问题。按原分辨率显示时对齐屏幕像素，减少居中或界面缩放引起的模糊。反馈 #287 · 反馈 #296\n\n📱 全屏与播放页操作\n\n- 全屏方向 手机默认按视频方向全屏，平板和折叠大屏沿用应用方向。可在「播放与进度 → 全屏方向」指定横屏或竖屏，也能在全屏的「播放配置 → 播放」中临时调整。临时选择在换 P、换集和连播时保留，退出全屏后清除。反馈 #290\n- 移动端播放导航 iOS 单、双标签播放页移除额外的固定标题栏。Android 和 iOS 的「返回」「回到主页」随播放器控件显隐。双标签下，点「回到主页」可保留播放页并切回浏览页，非全屏时点「关闭播放」可直接结束播放，无需逐条返回。反馈 #299\n- 加载失败操作 手机和平板加载播放页详情失败时，可在提示下方直接返回或回到主页，支持重试的页面也会显示「重试」按钮。\n- 精选与上下滑 全屏时可用快捷键打开、切换或收起简介和评论。重新打开同一视频的评论面板时，保留已加载的内容与阅读位置。修复「还原画面」按钮被遮挡后无法点击的问题。反馈 #280 · 反馈 #286\n\n🧭 首页、标签与外观\n\n- 首页标签管理 在「设置 → 导航与布局 → 首页标签管理」或快速设置中，可隐藏热门、直播、精选等入口，拖动手柄或点击箭头调整顺序。窄屏和宽屏共用显示开关，首页顶部、动态顶部、底栏和侧边栏的顺序可分别保存。首页、推荐、动态和我的始终显示，位置可调。反馈 #297\n- 多标签拖动排序 鼠标拖动标签图标或标题，触屏长按后拖动。工作区首页固定在首位。排序不会切换页面或打断播放，重启应用后不保留本次顺序。\n- 中性深灰主题 可在「外观与显示 → 应用主题」或快速设置中预览并选择「中性深灰」。「跟随系统」在深色模式下仍使用原来的蓝灰配色。\n\n💬 内容过滤、弹幕与直播\n\n- 评论与动态过滤 在「设置 → 推荐与过滤 → 评论与动态过滤」中，可分别设置关键词和带货屏蔽开关。楼中楼回复、转发的原动态和商品卡片也在过滤范围内。默认关闭，保存后立即筛选已加载的内容。\n- 推荐关键词扩容 标题和分区各可保存 256 个关键词，UP 主名称可保存 1000 个。升级保留原有词表。设置页显示总数和前 3 个关键词，点开可编辑完整列表。\n- 桌面小窗弹幕 视频、精选和直播小窗都能显示弹幕。字号随窗口缩小，还原后恢复原字号。小窗与普通播放页共用弹幕开关。反馈 #281\n- 直播醒目留言 在「设置 → 弹幕 → 直播间」开启「长期保留 SC」后，倒计时结束仍可查看本次观看期间最近的 100 条留言。已撤回的留言会移除，换房或切换账号后清空。此项默认关闭。\n\n🖥️ 平台与界面修复\n\n- Windows 媒体键 可在「播放与进度 → 开始播放」关闭默认开启的「系统媒体控制（SMTC）」。关闭后，哔帆退出系统媒体面板，停止响应键盘和耳机的系统媒体键，应用内快捷键仍可用。反馈 #279...",
+          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.5%2B0/BiliSail-1.3.5%2B0-ios-arm64-unsigned.ipa",
+          "size": 49553154,
+          "buildVersion": "0",
           "minOSVersion": "15.0",
-          "sha256": "116982f20d0380cd5da6488845046e64a47a4c7b75e7090cc9ef87519e46bf54"
+          "sha256": "a60a06d196bc5403e59d172697084aada490d3f71a89888e8a5b666322da2d82"
         }
       ],
       "subtitle": "哔帆 · 开源跨平台B站第三方客户端，支持 Windows、macOS、Linux、Android、Android TV 和..."
@@ -249,20 +249,20 @@
       "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/huami1314-facet.png",
       "tintColor": "#007AFF",
       "category": "other",
-      "version": "0.4.5",
-      "versionDate": "2026-12-29T18:09:42Z",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
-      "size": 4176267,
+      "version": "0.4.12",
+      "versionDate": "2026-12-31T08:22:32Z",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.12/Facet_0.4.12.ipa",
+      "size": 4251661,
       "versions": [
         {
-          "version": "0.4.5",
-          "date": "2026-12-29T18:09:42Z",
-          "localizedDescription": "English | 简体中文\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\nAdded\n\n- Lock Screen clock font: import any font to restyle the Lock Screen clock digits, with adjustable size and spacing and a live preview.",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
-          "size": 4176267,
-          "buildVersion": "7",
+          "version": "0.4.12",
+          "date": "2026-12-31T08:22:32Z",
+          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\nFixed\n\n- Fixed the time colon overlapping the digits next to it with some fonts.\n- Fixed letters, digits, punctuation and Japanese kana sitting slightly off to one side after applying a font.\n- Fixed character size and line spacing adjustments having no effect on English, digits and Japanese.\n\nAdded\n\n- Added a Chinese punctuation spacing adjustment.\n\n支持 iOS/iPadOS 27.0–27.2.1。\n\n修复\n\n- 修复部分字体的时间冒号与旁边数字重叠的问题。\n- 修复应用字体后英文、数字、标点和日文假名左右位置略有偏移的问题。\n- 修复字面大小和行距调整对英文、数字和日文不生效的问题。\n\n新增\n\n- 新增中文标点间距调整。",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.12/Facet_0.4.12.ipa",
+          "size": 4251661,
+          "buildVersion": "13",
           "minOSVersion": "16.0",
-          "sha256": "b52af33f8980b2138bc0c3aee902b8ee2f71934b77ed73f63bcc8fd2e861d2e0"
+          "sha256": "01daf3bec071e8684c18cc034660e96981f3e47d2a205b8522a9e3040d96c39a"
         }
       ],
       "subtitle": "iOS Wallet card face, status bar & system customization utility (iOS..."
@@ -743,20 +743,20 @@
       "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/mikasa-san-samae.png",
       "tintColor": "#007AFF",
       "category": "other",
-      "version": "3.7.1",
-      "versionDate": "2026-12-30T13:25:12Z",
-      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.7.1/Samae_3.7.1.ipa",
-      "size": 20912520,
+      "version": "3.9.1",
+      "versionDate": "2026-12-31T06:51:02Z",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.1/Samae_3.9.1.ipa",
+      "size": 21593961,
       "versions": [
         {
-          "version": "3.7.1",
-          "date": "2026-12-30T13:25:12Z",
-          "localizedDescription": "Samae 3.7.1\n\nThis release collects the changelogs from 3.4 through 3.7.1 because the previous published release was 3.3.\n\n3.7.1\n\nSpringBoard key cleanup.\n\n- Removed nine duplicate quick switches from Hidden SpringBoard Settings that already exist in System Tweaks: Show Touches, Show Build Version, Metal HUD in All Apps, Disable Low Battery Alerts, Disable Breadcrumbs, Disable Lock After Respring, Play Sound on Paste, System Paste Notifications and App Store Debug Gesture. Notes Debug Mode and Reduce Motion remain on that page because they aren't in the central catalog.\n- Gave the Feedback Assistant and Performance Trace visibility switches unique internal IDs while preserving their real SBIconVisibility preference key and domains. This removes the duplicate SpringBoard catalog identifier without changing what is written to disk.\n- Added regression coverage for duplicate SpringBoard identifiers and for accidental overlap between the hidden quick switches and the central catalog.\n\nBuild\n\n- Version 3.7.1 (22), arm64e.\n\n3.7\n\nProcess Viewer, Daemon Manager and App Decrypt, ported as native SwiftUI tools.\n\nProcess Viewer\n\n- A userspace process list with CPU, memory, thread count, PID and process-kind filters. It reads Apple's MetricMeasurement trace and the private MXM live-metrics API; it never reads kernel memory.\n- The list has search, sorting, auto-refresh, pull-to-refresh and a compact CPU baseline. CPU is the delta between two snapshots; the first capture is followed by a second one so the list is not all dashes.\n- Each process has a detail screen with memory and scheduling, CPU time, cumulative I/O, thread states and on-demand live metrics. A fresh capture, the usage sampler and the detail metrics all stay off the main actor where they do real work.\n- Available on every Samae-supported iOS version. Force Quit is not included; there is no kernel process manager in this release.\n\nDaemon Manager\n\n- A modern launchd daemon manager backed by a vetted catalog. Search everyday and advanced groups, toggle a whole group or individual services, and stage a batch before saving...",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.7.1/Samae_3.7.1.ipa",
-          "size": 20912520,
-          "buildVersion": "22",
+          "version": "3.9.1",
+          "date": "2026-12-31T06:51:02Z",
+          "localizedDescription": "Samae 3.9.1\nSamae 3.9.1\n\nThis release collects the changelogs from 3.8.9 through 3.9.1 because the previous published release was 3.8.8.\n\n3.9.1\n\nFix the duplicate Tools row reported on 3.8.8.\n\n- No duplicate Tools rows. Tools rows used only their SF Symbol as the SwiftUI identity. In App Tweaks, \"Real App Icon\" and \"3 App Bypass\" both use app.badge.checkmark, so SwiftUI could draw Real App Icon twice and leave 3 App Bypass out. Row identity now includes icon, title and detail; all 39 tools across 10 sections appear once.\n- Distinct credit rows. Credits project rows now identify by name and URL. Contributors whose projects share one repository link (34306 and kolbicz) no longer share a row identity.\n- Checks. Added a catalog audit covering every Tools section, the seven App Tweaks rows and the credit-project identities. No runtime behavior changed in this patch.\n\nBuild\n\n- Version 3.9.1 (36), arm64e.\n\n3.9.0\n\nJinSB 2.0 native runtime with tweaks inside apps, and a strict iOS 27.0–27.2.1 gate for every Terminus surface.\n\n- Tweaks inside apps. Samae Native Runtime now has JinSB 2.0's Apps tab. After SpringBoard is injected, choose Facebook, YouTube, X or TikTok and tap Inject to run installed source tweaks inside that app. Each entered app gets its own isolated engine copy (three per run), and the tweaks last until the app is closed.\n- Built-in app tweaks. The built-in source adds Facebook Plus Lite 1.1, YouTube Lite 1.0, X Lite 1.0 and TikTok Lite 1.0. The script API adds always() and filter(); package.json accepts an app bundle identifier, and tools/make_source.py and source_template carry it.\n- Safer injection. The runtime marks its sleeping helper thread TH_OPT_IDLE before taking the task lock, so an iOS CPU-time query cannot freeze the phone. It remembers the deepest stack slot where the lock swap last succeeded and checks that the app's arm64e slice matches the phone's system binaries. Entering an app now stops it while its threads are examined, arms only idle candidate threads, and handles a target that ends. Hook thread-state flags use inj_state_flags on arm64 targets...",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.1/Samae_3.9.1.ipa",
+          "size": 21593961,
+          "buildVersion": "36",
           "minOSVersion": "26.0",
-          "sha256": "2ed5a57ec3d251de9742b33d107405dd8137c36b5e1df4b834a97a2d33cae2c0"
+          "sha256": "afa4c1d3398d57ca87e04a688cca5b4f9d50077a252e97db12fc105b28e45187"
         }
       ],
       "subtitle": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon..."
@@ -795,20 +795,20 @@
       "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/infinityf4p-tiebapure-ios.png",
       "tintColor": "#007AFF",
       "category": "other",
-      "version": "1.5.0",
-      "versionDate": "2026-12-28T22:01:14Z",
-      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.0/TiebaPure-v1.5.0-unsigned.ipa",
-      "size": 9640960,
+      "version": "1.5.1",
+      "versionDate": "2026-12-30T22:47:47Z",
+      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.1/TiebaPure-v1.5.1-unsigned.ipa",
+      "size": 9595357,
       "versions": [
         {
-          "version": "1.5.0",
-          "date": "2026-12-28T22:01:14Z",
-          "localizedDescription": "这次更新\n\n- 修复去广告误删正常回复和楼中楼的问题。楼中楼缺少子楼号时仍可翻页，图片可以点开看大图。\n- 首页增加热点、分区和话题。左右滑动切换，点击工具栏或再点一次当前首页即可刷新。\n- 「登录百度账号」支持百度网页提供的多种方式。也可以用另一台设备上的百度 App 扫码确认。\n- 阅读设置可选「看图时自动加载原图」。修复横屏、单侧安全区、大字号下的错位，关图后保留首页阅读位置。\n- 视频使用系统全屏播放器，加载或失败时也能直接退出。下载期间切到后台，回来后不会自行播放。\n- 在帖子主楼或「更多」菜单可找到「开启回帖」。回帖仍默认关闭，发帖和点赞开关默认开启。修复部分吧页加载失败、草稿恢复、离线保存和账号切换问题。\n\n安装与校验\n\n适用于 iOS 16.4 及以上系统。下载 TiebaPure-v1.5.0-unsigned.ipa 后需自行签名。构建号 60。\n\nSHA-256 为 0cf40982be990d218a5104f2adc1aba0379787f6eeb5b6d0e3633d60142143ba。\n\n版本说明和测试边界 · 全部代码变更",
-          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.0/TiebaPure-v1.5.0-unsigned.ipa",
-          "size": 9640960,
-          "buildVersion": "60",
+          "version": "1.5.1",
+          "date": "2026-12-30T22:47:47Z",
+          "localizedDescription": "这次更新\n\n- 修复 iOS 27 再点「首页」不刷新的问题。在推荐或热点列表点当前标签，回到顶部并刷新。正在看首页打开的帖子或搜索结果时，第一次点击先返回列表。\n- 切到后台再回来，保留原来的内容、热点分区和滚动位置。下拉刷新、工具栏刷新和已开启的每日签到仍然可用。\n- 适配 iPhone Duo。横向展开后可同时看列表和帖子，折回外屏、转屏或放大字号时能继续阅读。搜索、作者资料、楼中楼、回复草稿和附件可随窗口切换保留。\n- 修复从楼中楼的头像或昵称开始上滑时，手指松开后偶尔误进用户主页的问题。轻点头像仍能打开主页，滚动和下拉关闭保持原来的操作。\n- 修复偶尔点完楼中楼的「完成」后，灰色遮罩还挡着帖子、无法继续操作的问题。\n- 修复从链接进入指定回复时偶尔停在主楼的问题。开始滑动后，应用会停止自动定位。\n- 回复选图后，给缩略图和移除按钮留出空间，减少键盘弹出时的遮挡。添加、移除和重新打开草稿时会保留正文。\n- 修复点击标题框边缘后文字仍然输入正文的问题。改善小屏横向编辑、进吧页大字号操作和全屏图片居中。修复连续开合后工具栏按钮消失、返回网页后无法再次打开链接，以及恢复阅读位置的提示过早消失等问题。扩大「回到顶部」按钮，把提示放在回复栏上方，避免盖住楼层作者。\n- 把语音播放和视频切换声音时可能耗时的操作移出主线程，减少卡顿。关闭播放器、切到后台或断开耳机后，未完成的加载不会重新启动播放。修复发帖提示关闭时重复更新界面的问题。\n\n安装与校验\n\n适用于 iOS 16.4 及以上系统。下载 TiebaPure-v1.5.1-unsigned.ipa 后需自行签名。构建号 65，使用 Xcode 27.3 构建。Duo 相关验证使用苹果模拟器。\n\nSHA-256 为 ca69f34776ec9bc5110f380193f1cce1f1376597913cc57b756188c25737e6d4。\n\n版本说明和测试范围 · 全部代码变更",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.1/TiebaPure-v1.5.1-unsigned.ipa",
+          "size": 9595357,
+          "buildVersion": "65",
           "minOSVersion": "16.4",
-          "sha256": "0cf40982be990d218a5104f2adc1aba0379787f6eeb5b6d0e3633d60142143ba"
+          "sha256": "ca69f34776ec9bc5110f380193f1cce1f1376597913cc57b756188c25737e6d4"
         }
       ],
       "subtitle": "原生 SwiftUI 构建的非官方贴吧 iOS 客户端，支持浏览、搜索、收藏、媒体查看与本地阅读记录。"
