@@ -15,20 +15,20 @@
       "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/softmgr-mfiles-public.png",
       "tintColor": "#007AFF",
       "category": "other",
-      "version": "1.1.5",
-      "versionDate": "2026-12-29T09:10:11Z",
-      "downloadURL": "https://github.com/softmgr/MFiles-Public/releases/download/1.1.5/MFiles-Unsigned-public.ipa",
-      "size": 3804898,
+      "version": "1.2.0",
+      "versionDate": "2027-01-01T08:22:30Z",
+      "downloadURL": "https://github.com/softmgr/MFiles-Public/releases/download/1.2.0/MFiles-Unsigned-public.ipa",
+      "size": 8376142,
       "versions": [
         {
-          "version": "1.1.5",
-          "date": "2026-12-29T09:10:11Z",
-          "localizedDescription": "优化 传送文件的速度。\n修复 iOS 在接收大文件过程中会熄屏的BUG。\n修复已知的 BUG。",
-          "downloadURL": "https://github.com/softmgr/MFiles-Public/releases/download/1.1.5/MFiles-Unsigned-public.ipa",
-          "size": 3804898,
-          "buildVersion": "16",
+          "version": "1.2.0",
+          "date": "2027-01-01T08:22:30Z",
+          "localizedDescription": "新增 Windows Shell 扩展。\n新增 Windows 长路径支持。\n新增 iOS/安卓 “打开方式”：\n    快速查看：以默认方式打开文件，可预览安装包信息。\n    图片查看：使用内置图片查看器。\n    网页查看：内置 WebView 显示本地网页内容。\n    属性表编辑：显示属性表内容，可编辑未加密的属性表。\n    文本编辑：纯文本查找替换与编辑保存。\n    SQLite3编辑：数据库浏览与编辑。\n    Zip/RAR/7z编辑：Zip编辑，RAR/7z浏览和解压。(内置压缩器)\n    媒体播放：音视频播放，支持锁屏播放与定时停止。(内置解码器)\n    Hex编辑：十六进制查找替换与编辑保存。\n新增 iOS/安卓 压缩选中项目为Zip文件。\n修复 多端同时传输的文件锁定和冲突问题。\n修复已知的 BUG。",
+          "downloadURL": "https://github.com/softmgr/MFiles-Public/releases/download/1.2.0/MFiles-Unsigned-public.ipa",
+          "size": 8376142,
+          "buildVersion": "21",
           "minOSVersion": "14.0",
-          "sha256": "40bc7f5ba1b73598678ff9a9a90ae5a8784bfd1e2c22398177fbc96c754ded38"
+          "sha256": "4715ef93ec4c297f66631efebb3461c59853d15638092eded66b8b467abf6def"
         }
       ],
       "subtitle": "轻量级跨平台文件与剪贴板互通工具，支持 Windows、iOS 与 Android..."
@@ -67,20 +67,20 @@
       "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/pxx917144686-app.png",
       "tintColor": "#007AFF",
       "category": "other",
-      "version": "3.3.9",
-      "versionDate": "2026-12-31T08:32:46Z",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.9/APP_3.3.9.ipa",
-      "size": 69424428,
+      "version": "3.4.0",
+      "versionDate": "2027-01-01T07:40:02Z",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.4.0/APP_3.4.0.ipa",
+      "size": 69461021,
       "versions": [
         {
-          "version": "3.3.9",
-          "date": "2026-12-31T08:32:46Z",
-          "localizedDescription": "1.修改：找了找 bug\n2.改进：Rust下载器，修改了lib.rs文件",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.9/APP_3.3.9.ipa",
-          "size": 69424428,
+          "version": "3.4.0",
+          "date": "2027-01-01T07:40:02Z",
+          "localizedDescription": "1.新增：搜索页-搜索结果-显示：版本更新内容+文件大小",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.4.0/APP_3.4.0.ipa",
+          "size": 69461021,
           "buildVersion": "1",
           "minOSVersion": "17.0",
-          "sha256": "62156bf7d1ad5a7a9750c7836738757fb3d9fe74339416ad58e2ba6cbd63ad60"
+          "sha256": "194ff54be75fd7e7b6a12f0671aa6851d6754c900aa26090136ee2eb6ccfb25b"
         }
       ],
       "subtitle": "多区账号切换、应用降级、IPA提取与签名助手"
@@ -115,24 +115,24 @@
       "name": "哔哩哔哩",
       "bundleIdentifier": "tv.danmaku.bilianime",
       "developerName": "TouchFriend",
-      "localizedDescription": "系统版本要求：iOS 13.0+\n一个通过 iOS 逆向分析实现的 无广告版哔哩哔哩 客户端，感谢使用，欢迎Star。",
+      "localizedDescription": "系统版本要求：iOS 15.0+\n一个通过 iOS 逆向分析实现的 无广告版哔哩哔哩 客户端，感谢使用，欢迎Star。",
       "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/touchfriend-bilibilimapp.png",
       "tintColor": "#007AFF",
       "category": "other",
-      "version": "8.89.0",
-      "versionDate": "2026-11-19T07:47:01Z",
-      "downloadURL": "https://github.com/TouchFriend/BiliBiliMApp/releases/download/3.2.0/BiliBiliMApp_8.89.0.v3.2.0.ipa",
-      "size": 283797631,
+      "version": "9.24.0",
+      "versionDate": "2027-01-01T08:04:34Z",
+      "downloadURL": "https://github.com/TouchFriend/BiliBiliMApp/releases/download/4.0.0/BiliBiliMApp_9.24.0.v4.0.0.ipa",
+      "size": 388494818,
       "versions": [
         {
-          "version": "8.89.0",
-          "date": "2026-11-19T07:47:01Z",
-          "localizedDescription": "功能\n- 重构插件设置页面，从b站设置页面右上角的「插件」按钮进入\n- 增加搜索选项\n- 增加直播间观看人数选项\n- 增加直播收入面板选项\n- 增加[首页-标签]选项\n- 移除[我的-联系客服]\n- 移除[搜索-热搜]\n- 移除[直播-运营添加的广告，比如仰望汽车直播]\n- 移除[首页-推荐-图文]\n- 移除[首页-推荐-漫画卡片]",
-          "downloadURL": "https://github.com/TouchFriend/BiliBiliMApp/releases/download/3.2.0/BiliBiliMApp_8.89.0.v3.2.0.ipa",
-          "size": 283797631,
-          "buildVersion": "88900100",
-          "minOSVersion": "13.0",
-          "sha256": "9e69852d4850b355e63eedd6bc30a43ed57c990f5ec3ecfab22f12a6889e52c3"
+          "version": "9.24.0",
+          "date": "2027-01-01T08:04:34Z",
+          "localizedDescription": "功能\n- 适配9.24.0版本\n- 移除活动版块，比如跨年晚会\n- 8.89.0版本适配三倍速\n\n修复\n- 修复[未登录-点击我的]闪退问题",
+          "downloadURL": "https://github.com/TouchFriend/BiliBiliMApp/releases/download/4.0.0/BiliBiliMApp_9.24.0.v4.0.0.ipa",
+          "size": 388494818,
+          "buildVersion": "92400100",
+          "minOSVersion": "15.0",
+          "sha256": "cb6732474e60bf80a9e0eed8b5a527fb19566bd30f29e9e1665c5344c3855f56"
         }
       ],
       "subtitle": "一个通过 iOS 逆向分析实现的 无广告版哔哩哔哩 客户端，感谢使用，欢迎Star。"
@@ -146,19 +146,19 @@
       "tintColor": "#007AFF",
       "category": "other",
       "version": "1.3.5",
-      "versionDate": "2026-12-30T14:49:20Z",
-      "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.5%2B0/BiliSail-1.3.5%2B0-ios-arm64-unsigned.ipa",
-      "size": 49553154,
+      "versionDate": "2027-01-01T06:30:17Z",
+      "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.5%2B2/BiliSail-1.3.5%2B2-ios-arm64-unsigned.ipa",
+      "size": 49595076,
       "versions": [
         {
           "version": "1.3.5",
-          "date": "2026-12-30T14:49:20Z",
-          "localizedDescription": "⚠️ 重要提醒\n\n重要版本更新！！！各平台支持原生分层输出，高清晰度、HDR、杜比视界性能大幅优化，设置 → 画质与声音 → 视频输出开启，同时加入插帧、超分辨率，建议更新\n\nBiliSail 1.3.5+0 · 原生视频分层、画面增强与首页自定义 ⛵\n\n本次汇总自 1.3.4+7 以来的更新。支持的设备可将点播画面与弹幕、字幕和控件分层显示。看番时可以开启 Anime4K 超分辨率，横放平板看竖屏视频也能保持横屏。首页标签支持隐藏和排序，评论与动态可分别过滤关键词和带货内容。\n\n🎬 视频输出与画面增强\n\n- 原生独立分层 Windows、macOS、iOS、Android 11 及以上和 Linux Wayland 支持在兼容设备上分层播放。新安装或旧版没有保存输出偏好时默认启用，升级会保留已保存的选择，包括「兼容渲染」。软件解码时暂用兼容渲染，Linux X11 沿用原有输出。\n- 画面异常时切换输出 在「设置 → 画质与声音 → 视频输出」中选择「兼容渲染」，重新打开视频即可生效。Android 对应选项为「Android 视频输出」。在线点播失败时，播放器也会提示尝试更换「优先视频编码」或视频输出方式。离线文件只提示切换输出。\n- Android HDR 直出 Android 14 及以上设备在硬解和屏幕支持时，可将音视频分轨的 HEVC HDR 画面直接输出到独立视频层。检测未通过时沿用原有渲染方式，HDR 截图保存为 SDR 图片。\n- Anime4K 超分辨率 在「画质与声音 → 画面增强」选择「效率」或「画质」，增强动画线条和放大后的细节。选定档位后默认只对番剧和国创自动开启，可取消这一限制。播放器内也能临时调整当前视频的档位，换 P 或换集后恢复全局设置。\n- 实验性插帧 支持显示同步时，可混合相邻帧来减轻运动抖动，快速运动时可能有重影。超分和插帧默认关闭，仅适用于兼容的 SDR 点播画面。Android 使用独立视频层时，请在打开视频前启用画面增强，或改用兼容渲染。\n- 起播与清晰度 Windows 可直接在独立视频层起播，减少首帧等待，密集弹幕改为批量绘制。修复部分设备因临时播放列表写入失败而打不开媒体的问题。按原分辨率显示时对齐屏幕像素，减少居中或界面缩放引起的模糊。反馈 #287 · 反馈 #296\n\n📱 全屏与播放页操作\n\n- 全屏方向 手机默认按视频方向全屏，平板和折叠大屏沿用应用方向。可在「播放与进度 → 全屏方向」指定横屏或竖屏，也能在全屏的「播放配置 → 播放」中临时调整。临时选择在换 P、换集和连播时保留，退出全屏后清除。反馈 #290\n- 移动端播放导航 iOS 单、双标签播放页移除额外的固定标题栏。Android 和 iOS 的「返回」「回到主页」随播放器控件显隐。双标签下，点「回到主页」可保留播放页并切回浏览页，非全屏时点「关闭播放」可直接结束播放，无需逐条返回。反馈 #299\n- 加载失败操作 手机和平板加载播放页详情失败时，可在提示下方直接返回或回到主页，支持重试的页面也会显示「重试」按钮。\n- 精选与上下滑 全屏时可用快捷键打开、切换或收起简介和评论。重新打开同一视频的评论面板时，保留已加载的内容与阅读位置。修复「还原画面」按钮被遮挡后无法点击的问题。反馈 #280 · 反馈 #286\n\n🧭 首页、标签与外观\n\n- 首页标签管理 在「设置 → 导航与布局 → 首页标签管理」或快速设置中，可隐藏热门、直播、精选等入口，拖动手柄或点击箭头调整顺序。窄屏和宽屏共用显示开关，首页顶部、动态顶部、底栏和侧边栏的顺序可分别保存。首页、推荐、动态和我的始终显示，位置可调。反馈 #297\n- 多标签拖动排序 鼠标拖动标签图标或标题，触屏长按后拖动。工作区首页固定在首位。排序不会切换页面或打断播放，重启应用后不保留本次顺序。\n- 中性深灰主题 可在「外观与显示 → 应用主题」或快速设置中预览并选择「中性深灰」。「跟随系统」在深色模式下仍使用原来的蓝灰配色。\n\n💬 内容过滤、弹幕与直播\n\n- 评论与动态过滤 在「设置 → 推荐与过滤 → 评论与动态过滤」中，可分别设置关键词和带货屏蔽开关。楼中楼回复、转发的原动态和商品卡片也在过滤范围内。默认关闭，保存后立即筛选已加载的内容。\n- 推荐关键词扩容 标题和分区各可保存 256 个关键词，UP 主名称可保存 1000 个。升级保留原有词表。设置页显示总数和前 3 个关键词，点开可编辑完整列表。\n- 桌面小窗弹幕 视频、精选和直播小窗都能显示弹幕。字号随窗口缩小，还原后恢复原字号。小窗与普通播放页共用弹幕开关。反馈 #281\n- 直播醒目留言 在「设置 → 弹幕 → 直播间」开启「长期保留 SC」后，倒计时结束仍可查看本次观看期间最近的 100 条留言。已撤回的留言会移除，换房或切换账号后清空。此项默认关闭。\n\n🖥️ 平台与界面修复\n\n- Windows 媒体键 可在「播放与进度 → 开始播放」关闭默认开启的「系统媒体控制（SMTC）」。关闭后，哔帆退出系统媒体面板，停止响应键盘和耳机的系统媒体键，应用内快捷键仍可用。反馈 #279...",
-          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.5%2B0/BiliSail-1.3.5%2B0-ios-arm64-unsigned.ipa",
-          "size": 49553154,
-          "buildVersion": "0",
+          "date": "2027-01-01T06:30:17Z",
+          "localizedDescription": "⚠️ 重要提醒\n\n重要版本更新！！！各平台支持原生分层输出，高清晰度、HDR、杜比视界性能大幅优化，设置 → 画质与声音 → 视频输出开启，同时加入插帧、超分辨率，建议更新\n\nBiliSail 1.3.5+2 · 跨端续播、弹幕互动与收藏夹 ⛵\n\n本次汇总自 1.3.5+0 以来的更新。登录后重新打开视频会优先从云端进度续播。视频、精选和上下滑观看支持弹幕互动，收藏视频时可以直接新建收藏夹，快速设置也加入了更多播放和画质选项。\n\n🎬 播放与跨端续播\n\n- 优先使用云端进度 开启「记住播放进度」后，登录用户新打开视频、影视或课程时优先使用云端进度。直接进入番剧详情时，也会优先续播云端记录中仍可播放的剧集。读取进度时可先起播。云端读取失败时沿用本地进度，等实际播放推进后再恢复上报，暂停、退出或切换视频时提交最新位置。反馈 #305\n- Android 小窗与分屏全屏 修复系统小窗和分屏内点击全屏时可能漏发方向请求的问题。播放器会铺满当前窗口，能否在多窗口内旋转仍由系统决定。\n\n💬 弹幕与直播\n\n- 弹幕互动 在「设置 → 弹幕」或播放器的弹幕设置中开启「弹幕互动」，即可点按、右键或悬停弹幕打开菜单。支持普通播放、全屏、精选和上下滑观看。可复制弹幕全文，登录后可对符合条件的点播弹幕点赞或举报。该功能默认关闭。\n- 直播醒目留言 聊天顶部的 SC 气泡和展开详情会在倒计时结束后收起。开启「长期保留 SC」时，仍可在 SC 页查看本次观看期间最近 100 条留言。SC 页默认跟随最新留言，向上滚动时保留阅读位置，回到底部后继续跟随。\n\n🧭 收藏、搜索与快速设置\n\n- 新建收藏夹 视频的「收藏到」弹窗和「我的 → 我的收藏 → 我创建的收藏夹」都能新建收藏夹，可填写简介并选择公开或私密。在弹窗里新建的收藏夹会置顶并勾选，点「保存」即可将当前视频加入其中。\n- 收藏夹双列布局 「收藏到」弹窗在宽度足够时显示两列，窄屏显示单列，调整窗口大小时保留勾选。反馈 #306\n- 搜索分区 修复综合搜索与视频搜索中选择「时尚」或「美食」时可能筛到错误分区的问题。\n- 快速设置 支持预览推荐筛选和弹幕滚动速度，并可设置带货内容过滤、精选自动播放和连播、移动端全屏方向、视频输出、超分辨率与默认音量。点确认后统一应用。\n\n🛠️ 更新与打包\n\n- 更新提醒 自动检查失败后，下次启动会重试。点「稍后再说」后，次日启动时仍可收到提醒。点「跳过此版本」可关闭该完整版本的自动提醒，仍可手动检查更新。\n- Windows MSIX 更新 修复部分 Windows 10 设备从应用内打开已下载的 MSIX 时提示解析失败的问题。从旧版升级时若仍遇到此提示，可选择「另存为」再手动安装。\n- 构建流程 并行运行平台构建、测试和打包任务，复用固定版本的 Windows 视频 SDK、Flutter 引擎及封装库缓存，减少重复构建与下载。\n\n完整更新范围：v1.3.5+0 → v1.3.5+2\n\n国内下载：夸克网盘\n\n📦 构建与安装说明\n\n- 源码提交：a9bec032d4b3cbc75426b44435cd8be65ff74e55\n- Flutter stable；各平台 SDK、签名信息及 mux 源码归档见 Actions 构建记录 中所列的来源构建产物。\n- BiliSail-1.3.5+2-release-bundle.zip 汇总本次所选平台的安装包、签名公钥证书、构建信息、mux 源码归档、SHA-256 校验文件与第三方说明，可一次下载。\n- Windows 同时提供 MSIX、MSI 和 EXE 安装包；EXE 内嵌同一 MSI，任选一种安装。MSI 向导可选择安装目录，EXE 通过 Options → Browse 选择，升级默认沿用原目录。三者复用同一签名证书，测试签名需先信任包旁的 .cer。\n- Android 复用仓库配置的固定 release keystore；macOS 仅 ad-hoc 签名，未 notarize。\n- macOS 分别提供 Apple Silicon arm64 与 Intel x64 DMG，按芯片选择；打开后将 BiliSail.app 拖到 Applications 安装。\n- iOS 提供 arm64 未签名 IPA，安装前须使用自己的 Apple 证书及 provisioning profile 签名。\n- Linux x64 提供 AppImage、DEB 和 Flatpak。AppImage 和 DEB 以 Ubuntu 24.04 为基线，可在下载目录运行 sudo apt install ./BiliSail-1.3.5+2-linux-x64.deb 安装 DEB。Flatpak 使用 Freedesktop 25.08 runtime。优先使用原生 Wayland，兼容 X11 桌面。登录需可用的系统 Secret Service。...",
+          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.5%2B2/BiliSail-1.3.5%2B2-ios-arm64-unsigned.ipa",
+          "size": 49595076,
+          "buildVersion": "2",
           "minOSVersion": "15.0",
-          "sha256": "a60a06d196bc5403e59d172697084aada490d3f71a89888e8a5b666322da2d82"
+          "sha256": "04edce7bd28a4bbfb44e1f7258a4450ba94f4922890b0667759fe7c990621fb6"
         }
       ],
       "subtitle": "哔帆 · 开源跨平台B站第三方客户端，支持 Windows、macOS、Linux、Android、Android TV 和..."
