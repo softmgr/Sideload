@@ -58,4 +58,4 @@
 
 ## 版权与声明
 
-© 2026 [softmgr](https://github.com/softmgr). 保留所有权利。第三方软件归各自原作者所有。
+© 2027 [softmgr](https://github.com/softmgr). 保留所有权利。第三方软件归各自原作者所有。
