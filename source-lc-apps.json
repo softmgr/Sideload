@@ -15,20 +15,20 @@
       "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/softmgr-mfiles-public.png",
       "tintColor": "#007AFF",
       "category": "other",
-      "version": "1.2.0",
-      "versionDate": "2027-01-01T08:22:30Z",
-      "downloadURL": "https://github.com/softmgr/MFiles-Public/releases/download/1.2.0/MFiles-Unsigned-public.ipa",
-      "size": 8376142,
+      "version": "1.2.1",
+      "versionDate": "2027-01-01T13:07:28Z",
+      "downloadURL": "https://github.com/softmgr/MFiles-Public/releases/download/1.2.1/MFiles-Unsigned-public.ipa",
+      "size": 8388922,
       "versions": [
         {
-          "version": "1.2.0",
-          "date": "2027-01-01T08:22:30Z",
-          "localizedDescription": "新增 Windows Shell 扩展。\n新增 Windows 长路径支持。\n新增 iOS/安卓 “打开方式”：\n    快速查看：以默认方式打开文件，可预览安装包信息。\n    图片查看：使用内置图片查看器。\n    网页查看：内置 WebView 显示本地网页内容。\n    属性表编辑：显示属性表内容，可编辑未加密的属性表。\n    文本编辑：纯文本查找替换与编辑保存。\n    SQLite3编辑：数据库浏览与编辑。\n    Zip/RAR/7z编辑：Zip编辑，RAR/7z浏览和解压。(内置压缩器)\n    媒体播放：音视频播放，支持锁屏播放与定时停止。(内置解码器)\n    Hex编辑：十六进制查找替换与编辑保存。\n新增 iOS/安卓 压缩选中项目为Zip文件。\n修复 多端同时传输的文件锁定和冲突问题。\n修复已知的 BUG。",
-          "downloadURL": "https://github.com/softmgr/MFiles-Public/releases/download/1.2.0/MFiles-Unsigned-public.ipa",
-          "size": 8376142,
-          "buildVersion": "21",
+          "version": "1.2.1",
+          "date": "2027-01-01T13:07:28Z",
+          "localizedDescription": "新增 Windows 设置界面 \"添加桌面快捷方式图标\" 按钮。\n修复 Windows 在传送文件过程中，\"HTTP 传输\" 可以操作文件的漏洞。\n修复 iOS/安卓 在传送文件过程中，在文件管理中可以操作文件的漏洞。\n修复 iOS/安卓 在传送文件过程中，\"Wi-Fi 传输\" 可以操作文件的漏洞。\n优化 iOS/安卓 媒体播放，在横屏时先返回坚屏。\n修复已知的 BUG。",
+          "downloadURL": "https://github.com/softmgr/MFiles-Public/releases/download/1.2.1/MFiles-Unsigned-public.ipa",
+          "size": 8388922,
+          "buildVersion": "22",
           "minOSVersion": "14.0",
-          "sha256": "4715ef93ec4c297f66631efebb3461c59853d15638092eded66b8b467abf6def"
+          "sha256": "a978a0c58aee469d96fbd19cd3a94f696086c5600021aa29c162b396cdd656e0"
         }
       ],
       "subtitle": "轻量级跨平台文件与剪贴板互通工具，支持 Windows、iOS 与 Android..."
@@ -115,24 +115,24 @@
       "name": "哔哩哔哩",
       "bundleIdentifier": "tv.danmaku.bilianime",
       "developerName": "TouchFriend",
-      "localizedDescription": "系统版本要求：iOS 15.0+\n一个通过 iOS 逆向分析实现的 无广告版哔哩哔哩 客户端，感谢使用，欢迎Star。",
+      "localizedDescription": "系统版本要求：iOS 13.0+\n一个通过 iOS 逆向分析实现的 无广告版哔哩哔哩 客户端，感谢使用，欢迎Star。",
       "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/touchfriend-bilibilimapp.png",
       "tintColor": "#007AFF",
       "category": "other",
-      "version": "9.24.0",
+      "version": "8.89.0",
       "versionDate": "2027-01-01T08:04:34Z",
-      "downloadURL": "https://github.com/TouchFriend/BiliBiliMApp/releases/download/4.0.0/BiliBiliMApp_9.24.0.v4.0.0.ipa",
-      "size": 388494818,
+      "downloadURL": "https://github.com/TouchFriend/BiliBiliMApp/releases/download/4.0.0/BiliBiliMApp_8.89.0.v4.0.0.ipa",
+      "size": 280133757,
       "versions": [
         {
-          "version": "9.24.0",
+          "version": "8.89.0",
           "date": "2027-01-01T08:04:34Z",
           "localizedDescription": "功能\n- 适配9.24.0版本\n- 移除活动版块，比如跨年晚会\n- 8.89.0版本适配三倍速\n\n修复\n- 修复[未登录-点击我的]闪退问题",
-          "downloadURL": "https://github.com/TouchFriend/BiliBiliMApp/releases/download/4.0.0/BiliBiliMApp_9.24.0.v4.0.0.ipa",
-          "size": 388494818,
-          "buildVersion": "92400100",
-          "minOSVersion": "15.0",
-          "sha256": "cb6732474e60bf80a9e0eed8b5a527fb19566bd30f29e9e1665c5344c3855f56"
+          "downloadURL": "https://github.com/TouchFriend/BiliBiliMApp/releases/download/4.0.0/BiliBiliMApp_8.89.0.v4.0.0.ipa",
+          "size": 280133757,
+          "buildVersion": "88900100",
+          "minOSVersion": "13.0",
+          "sha256": "bcc957e3f990f28415842505aab6c2ba7c63d120266bc166428cad14c526e910"
         }
       ],
       "subtitle": "一个通过 iOS 逆向分析实现的 无广告版哔哩哔哩 客户端，感谢使用，欢迎Star。"

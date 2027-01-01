@@ -4,7 +4,7 @@
   "description": "收录 LiveContainer+SideStore (Lite) 与 zContainer (Lite)。\n【重要说明】LiveContainer+SideStore（LinkPass888 版）、LiveContainer Ultimate-ThemeMod 与官方 nightly 版的 Bundle ID 均为 com.kdt.livecontainer，三者只能选其一安装（后装会覆盖先装）。zContainer 使用独立 Bundle ID，可单独安装，也可在 10 个 App ID 额度内与上述任一共存。\n如需改用 Ultimate 主题版，请订阅 source-lc-ultimate-lite.json。",
   "website": "https://github.com/softmgr/Sideload",
   "tintColor": "#2563EB",
-  "iconURL": "https://softmgr.github.io/Sideload/icons/livecontainer-sidestore.png",
+  "iconURL": "https://softmgr.github.io/Sideload/icons/livecontainer-sidestore-lp.png",
   "featuredApps": [
     "com.kdt.livecontainer",
     "app.reiko.zcontainer"
@@ -15,7 +15,7 @@
       "bundleIdentifier": "com.kdt.livecontainer",
       "developerName": "LinkPass888",
       "localizedDescription": "【安装提示】本应用与 LiveContainer Ultimate-ThemeMod 共享 com.kdt.livecontainer，请二选一安装。\n\n上游项目：https://github.com/LinkPass888/LiveContainer\n精简状态：已移除 LiveWidgetExtension.appex\n保留插件：LaunchAppExtension.appex, LiveProcess.appex, ShareExtension.appex\n预计占用 App ID：4 个（含主程序与扩展）\nBundle ID：com.kdt.livecontainer\nSHA-256：51e16d0fb0c053cd07545418ace00d78b81d989062bcb4647d97081fb1ed0c2f",
-      "iconURL": "https://softmgr.github.io/Sideload/icons/livecontainer-sidestore.png",
+      "iconURL": "https://softmgr.github.io/Sideload/icons/livecontainer-sidestore-lp.png",
       "tintColor": "#2563EB",
       "category": "utilities",
       "versions": [

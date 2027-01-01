@@ -24,15 +24,15 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.2.0",
-          "buildVersion": "21",
-          "date": "2027-01-01T08:04:04Z",
-          "downloadURL": "https://github.com/softmgr/Sideload/releases/download/1.2.0/MFiles-Unsigned-internal.ipa",
-          "size": 8376144,
-          "sha256": "4e919cbb253b8c6113ce503e215a083d76049477c31f229fa4e485030ff3b99b",
+          "version": "1.2.1",
+          "buildVersion": "22",
+          "date": "2027-01-01T13:11:34Z",
+          "downloadURL": "https://github.com/softmgr/Sideload/releases/download/1.2.1/MFiles-Unsigned-internal.ipa",
+          "size": 8388864,
+          "sha256": "c68fb6e0fc1bf0e8aea3549a0649e95497290b030bc20100265994e784c65aa7",
           "minOSVersion": "14.0",
-          "localizedDescription": "Internal 内部测试版 1.2.0（build 21）。兼容 iOS 14–27，支持 SideStore 与 LiveContainer 安装。",
-          "marketingVersion": "1.2.0"
+          "localizedDescription": "Internal 内部测试版 1.2.1（build 22）。兼容 iOS 14–27，支持 SideStore 与 LiveContainer 安装。",
+          "marketingVersion": "1.2.1"
         }
       ]
     }

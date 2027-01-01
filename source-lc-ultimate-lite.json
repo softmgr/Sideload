@@ -14,20 +14,20 @@
       "name": "LiveContainer Ultimate-ThemeMod (Lite)",
       "bundleIdentifier": "com.kdt.livecontainer",
       "developerName": "123huaiyy",
-      "localizedDescription": "【安装提示】本应用与 LiveContainer+SideStore 共享 com.kdt.livecontainer，请二选一安装。\n\n上游项目：https://github.com/123huaiyy/LiveContainer-Ultimate\n精简状态：已移除 LiveWidgetExtension.appex\n保留插件：LaunchAppExtension.appex, LiveProcess.appex, ShareExtension.appex\n预计占用 App ID：4 个（含主程序与扩展）\nBundle ID：com.kdt.livecontainer\nSHA-256：bcdce7bbf6e5393c1b667abe3b5cf49ef28dbc895453abeccd86a81596d35a73",
+      "localizedDescription": "【安装提示】本应用与 LiveContainer+SideStore 共享 com.kdt.livecontainer，请二选一安装。\n\n上游项目：https://github.com/123huaiyy/LiveContainer-Ultimate\n精简状态：已移除 LiveWidgetExtension.appex\n保留插件：LaunchAppExtension.appex, LiveProcess.appex, ShareExtension.appex\n预计占用 App ID：4 个（含主程序与扩展）\nBundle ID：com.kdt.livecontainer\nSHA-256：242b315b2ebd7dcb84d5968cf9e235713355ffdb8a1b8ac845fd92724d184a8c",
       "iconURL": "https://softmgr.github.io/Sideload/icons/livecontainer-ultimate.png",
       "tintColor": "#7C3AED",
       "category": "utilities",
       "versions": [
         {
-          "version": "3.8.18",
-          "buildVersion": "3818.7",
-          "date": "2026-12-31T20:58:50+08:00",
+          "version": "3.8.19",
+          "buildVersion": "3819.1",
+          "date": "2027-01-01T21:16:17+08:00",
           "localizedDescription": "已移除 LiveWidgetExtension.appex；保留插件：LaunchAppExtension.appex, LiveProcess.appex, ShareExtension.appex；预计占用 4 个 App ID。上游：https://github.com/123huaiyy/LiveContainer-Ultimate",
           "minOSVersion": "15.0",
-          "downloadURL": "https://github.com/softmgr/Sideload/releases/download/livecontainer-lite-20261231/LiveContainer-SideStore-3.8.18-Ultimate-ThemeMod.ipa",
-          "size": 86270128,
-          "sha256": "bcdce7bbf6e5393c1b667abe3b5cf49ef28dbc895453abeccd86a81596d35a73"
+          "downloadURL": "https://github.com/softmgr/Sideload/releases/download/livecontainer-lite-20270101/LiveContainer-SideStore-3.8.19-Ultimate-ThemeMod.ipa",
+          "size": 86041109,
+          "sha256": "242b315b2ebd7dcb84d5968cf9e235713355ffdb8a1b8ac845fd92724d184a8c"
         }
       ],
       "appPermissions": {
@@ -127,10 +127,10 @@
   ],
   "news": [
     {
-      "title": "精简版安装说明（livecontainer-lite-20261231）",
-      "identifier": "news-io.github.softmgr.sideload.lc-ultimate-lite-livecontainer-lite-20261231",
+      "title": "精简版安装说明（livecontainer-lite-20270101）",
+      "identifier": "news-io.github.softmgr.sideload.lc-ultimate-lite-livecontainer-lite-20270101",
       "caption": "本源为 Ultimate 主题版组合（与 LinkPass888 版二选一）；zContainer 可单独安装或共存。",
-      "date": "2026-12-31T20:58:54+08:00",
+      "date": "2027-01-01T21:16:17+08:00",
       "tintColor": "#7C3AED",
       "notify": false
     }
