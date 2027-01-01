@@ -14,7 +14,7 @@
       "name": "LiveContainer+SideStore (Official Nightly Lite)",
       "bundleIdentifier": "com.kdt.livecontainer",
       "developerName": "LiveContainer Team",
-      "localizedDescription": "【安装提示】官方 LiveContainer+SideStore nightly 精简版（已移除 LiveWidgetExtension.appex）。与 LinkPass888 版及 Ultimate 主题版共享 com.kdt.livecontainer，三者只能选其一安装。\n\nRun iOS apps without actually installing them!\nNightly：527ea7e — allow add-on to set badge for a tab\n上游项目：https://github.com/LiveContainer/LiveContainer\n精简状态：已移除 LiveWidgetExtension.appex\n保留插件：LaunchAppExtension.appex, LiveProcess.appex, ShareExtension.appex\n预计占用 App ID：4 个（含主程序与扩展）\nBundle ID：com.kdt.livecontainer\nSHA-256：8f5f8b33af86cd23b651b9b773a527b6c1105f7192d7ccfdd1adcc27d01d6bfc",
+      "localizedDescription": "【安装提示】官方 LiveContainer+SideStore nightly 精简版（已移除 LiveWidgetExtension.appex）。与 LinkPass888 版及 Ultimate 主题版共享 com.kdt.livecontainer，三者只能选其一安装。\n\nRun iOS apps without actually installing them!\nNightly：9e6197d — Add back list view, show version number in app settings, fix unable to send insecure requests, bump version\n上游项目：https://github.com/LiveContainer/LiveContainer\n精简状态：已移除 LiveWidgetExtension.appex\n保留插件：LaunchAppExtension.appex, LiveProcess.appex, ShareExtension.appex\n预计占用 App ID：4 个（含主程序与扩展）\nBundle ID：com.kdt.livecontainer\nSHA-256：1240ac21d96068df82069848316cf82fa0064d095ae7c4d8e251486dafec2de6",
       "iconURL": "https://softmgr.github.io/Sideload/icons/livecontainer-official-nightly.png",
       "tintColor": "#0784FC",
       "category": "utilities",
@@ -23,16 +23,16 @@
       ],
       "versions": [
         {
-          "version": "3.8.18",
-          "buildVersion": "3.8.18",
-          "date": "2026-12-27T12:37:09Z",
-          "localizedDescription": "Nightly build from [527ea7e](https://github.com/LiveContainer/LiveContainer/commit/527ea7e): allow add-on to set badge for a tab\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/52115113882/attempts/1).\n\n已移除 LiveWidgetExtension.appex；保留插件：LaunchAppExtension.appex, LiveProcess.appex, ShareExtension.appex；预计占用 4 个 App ID。上游：https://github.com/LiveContainer/LiveContainer",
+          "version": "3.8.19",
+          "buildVersion": "3.8.19",
+          "date": "2026-12-27T13:27:13Z",
+          "localizedDescription": "Nightly build from [9e6197d](https://github.com/LiveContainer/LiveContainer/commit/9e6197d): Add back list view, show version number in app settings, fix unable to send insecure requests, bump version\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/53009779278/attempts/1).\n\n已移除 LiveWidgetExtension.appex；保留插件：LaunchAppExtension.appex, LiveProcess.appex, ShareExtension.appex；预计占用 4 个 App ID。上游：https://github.com/LiveContainer/LiveContainer",
           "minOSVersion": "15.0",
-          "downloadURL": "https://github.com/softmgr/Sideload/releases/download/livecontainer-lite-20261230/LiveContainer-Official-Nightly%2BSideStore.ipa",
-          "size": 18455729,
-          "sha256": "8f5f8b33af86cd23b651b9b773a527b6c1105f7192d7ccfdd1adcc27d01d6bfc",
-          "commit": "527ea7e",
-          "headline": "allow add-on to set badge for a tab"
+          "downloadURL": "https://github.com/softmgr/Sideload/releases/download/livecontainer-lite-20270101/LiveContainer-Official-Nightly%2BSideStore.ipa",
+          "size": 18477589,
+          "sha256": "1240ac21d96068df82069848316cf82fa0064d095ae7c4d8e251486dafec2de6",
+          "commit": "9e6197d",
+          "headline": "Add back list view, show version number in app settings, fix unable to send insecure requests, bump version"
         }
       ],
       "appPermissions": {
@@ -85,10 +85,10 @@
   ],
   "news": [
     {
-      "title": "精简版安装说明（livecontainer-lite-20261230）",
-      "identifier": "news-io.github.softmgr.sideload.lc-official-lite-livecontainer-lite-20261230",
+      "title": "精简版安装说明（livecontainer-lite-20270101）",
+      "identifier": "news-io.github.softmgr.sideload.lc-official-lite-livecontainer-lite-20270101",
       "caption": "本源为官方 LiveContainer+SideStore nightly 精简版（与 LinkPass888 / Ultimate 三选一）。",
-      "date": "2026-12-30T14:56:59+08:00",
+      "date": "2027-01-01T12:57:22+08:00",
       "tintColor": "#0784FC",
       "notify": false
     }

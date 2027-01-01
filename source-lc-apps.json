@@ -70,17 +70,17 @@
       "version": "3.3.9",
       "versionDate": "2026-12-31T08:32:46Z",
       "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.9/APP_3.3.9.ipa",
-      "size": 69427040,
+      "size": 69424428,
       "versions": [
         {
           "version": "3.3.9",
           "date": "2026-12-31T08:32:46Z",
           "localizedDescription": "1.修改：找了找 bug\n2.改进：Rust下载器，修改了lib.rs文件",
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.9/APP_3.3.9.ipa",
-          "size": 69427040,
+          "size": 69424428,
           "buildVersion": "1",
           "minOSVersion": "17.0",
-          "sha256": "04f3e2afcebc9c96fad7a964eb64c974d2a37cebc36aa02f488744846737f12b"
+          "sha256": "62156bf7d1ad5a7a9750c7836738757fb3d9fe74339416ad58e2ba6cbd63ad60"
         }
       ],
       "subtitle": "多区账号切换、应用降级、IPA提取与签名助手"
@@ -223,20 +223,20 @@
       "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/81199000-douduo.png",
       "tintColor": "#007AFF",
       "category": "other",
-      "version": "3.3.0",
-      "versionDate": "2026-12-25T12:07:02Z",
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.3.0/DouDuo-3.3.0-unsigned.ipa",
-      "size": 25364557,
+      "version": "3.4.0",
+      "versionDate": "2026-12-31T16:13:28Z",
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.4.0/DouDuo-3.4.0-unsigned.ipa",
+      "size": 25406829,
       "versions": [
         {
-          "version": "3.3.0",
-          "date": "2026-12-25T12:07:02Z",
-          "localizedDescription": "DouDuo 3.3.0\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n- 「我的」里长按或多选，可以把自己的作品发到壁纸广场，不受下载开关限制\n- 壁纸广场横屏、竖屏都收，可以按横竖筛选\n- 不连电视也能逛壁纸广场、分享作品\n- 抖音作品显示原作者和原链接，可以复制，也能直接看原视频\n\n优化\n- 壁纸广场换新界面：首张放大，分类浮在底部，排序和横竖收进「更多」\n- 分享别人的作品前会先确认作者开放了下载，没开放的不能分享\n\n修复\n- 双击点赞的爱心出现在手指位置（感谢 @huami1314）\n- 电视壁纸支持连接多台电视，选哪台传哪台\n\n使用前要知道\n- 旧版不能再往壁纸广场分享抖音作品，更新到这一版就可以\n- 未公开的作品不能发到壁纸广场\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。官网 oneduo.app 是长期固定入口。",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.3.0/DouDuo-3.3.0-unsigned.ipa",
-          "size": 25364557,
-          "buildVersion": "163",
+          "version": "3.4.0",
+          "date": "2026-12-31T16:13:28Z",
+          "localizedDescription": "DouDuo 3.4.0\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n- 「更多」菜单加了画中画开关，打开后退出 App 会自动进小窗；菜单里显示哪些按钮和设置可以自己选\n- 评论和简介里的 @用户 可以点进主页\n- 私信能显示和播放语音消息\n- 手机号登录可以填国家/地区区号\n\n优化\n- 转发给朋友改回在网页朋友列表里亲手点发送，减少部分账号转发后掉登录的情况\n- 当前视频下载过慢时，自动换连接接着下\n- 「展开」加大，展开回复整行都能点，不容易误触暂停\n\n修复\n- 播放途中画面卡住、声音还在走时，会自动恢复\n- 系统锁定竖屏时不再被转成横屏\n- 搜索时切后台或熄屏，回来不再跳回推荐\n- 评论面板跟随当前视频更新；折叠屏展开时，从消息打开评论不再误弹底部面板\n- 弹幕偶尔整批消失\n- 看大图时双指滑动不再影响后面的首页\n- 私信转屏后输入栏位置不对\n- iPhone Duo 外屏直播间顶部按钮不再被摄像头挡住\n- 自动续火花：发送后如果登录失效，会自动关闭，不再反复重发\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.4.0/DouDuo-3.4.0-unsigned.ipa",
+          "size": 25406829,
+          "buildVersion": "164",
           "minOSVersion": "26.0",
-          "sha256": "dabe4052eb299116280740a1b415cd7f2dbe6fe7155291414f7580d93083a546"
+          "sha256": "22cdf92e43ef2f8166af0cfc532c468c39ded3a1b4ef4843a654f5b221f11d55"
         }
       ],
       "subtitle": "抖多：第三方抖音客户端，原生 SwiftUI，适配 iPhone、iPhone Duo 折叠屏和 iPad"
@@ -743,20 +743,20 @@
       "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/mikasa-san-samae.png",
       "tintColor": "#007AFF",
       "category": "other",
-      "version": "3.9.1",
-      "versionDate": "2026-12-31T06:51:02Z",
-      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.1/Samae_3.9.1.ipa",
-      "size": 21593961,
+      "version": "3.9.3",
+      "versionDate": "2026-12-31T15:19:43Z",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.3/Samae_3.9.3.ipa",
+      "size": 21661201,
       "versions": [
         {
-          "version": "3.9.1",
-          "date": "2026-12-31T06:51:02Z",
-          "localizedDescription": "Samae 3.9.1\nSamae 3.9.1\n\nThis release collects the changelogs from 3.8.9 through 3.9.1 because the previous published release was 3.8.8.\n\n3.9.1\n\nFix the duplicate Tools row reported on 3.8.8.\n\n- No duplicate Tools rows. Tools rows used only their SF Symbol as the SwiftUI identity. In App Tweaks, \"Real App Icon\" and \"3 App Bypass\" both use app.badge.checkmark, so SwiftUI could draw Real App Icon twice and leave 3 App Bypass out. Row identity now includes icon, title and detail; all 39 tools across 10 sections appear once.\n- Distinct credit rows. Credits project rows now identify by name and URL. Contributors whose projects share one repository link (34306 and kolbicz) no longer share a row identity.\n- Checks. Added a catalog audit covering every Tools section, the seven App Tweaks rows and the credit-project identities. No runtime behavior changed in this patch.\n\nBuild\n\n- Version 3.9.1 (36), arm64e.\n\n3.9.0\n\nJinSB 2.0 native runtime with tweaks inside apps, and a strict iOS 27.0–27.2.1 gate for every Terminus surface.\n\n- Tweaks inside apps. Samae Native Runtime now has JinSB 2.0's Apps tab. After SpringBoard is injected, choose Facebook, YouTube, X or TikTok and tap Inject to run installed source tweaks inside that app. Each entered app gets its own isolated engine copy (three per run), and the tweaks last until the app is closed.\n- Built-in app tweaks. The built-in source adds Facebook Plus Lite 1.1, YouTube Lite 1.0, X Lite 1.0 and TikTok Lite 1.0. The script API adds always() and filter(); package.json accepts an app bundle identifier, and tools/make_source.py and source_template carry it.\n- Safer injection. The runtime marks its sleeping helper thread TH_OPT_IDLE before taking the task lock, so an iOS CPU-time query cannot freeze the phone. It remembers the deepest stack slot where the lock swap last succeeded and checks that the app's arm64e slice matches the phone's system binaries. Entering an app now stops it while its threads are examined, arms only idle candidate threads, and handles a target that ends. Hook thread-state flags use inj_state_flags on arm64 targets...",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.1/Samae_3.9.1.ipa",
-          "size": 21593961,
-          "buildVersion": "36",
+          "version": "3.9.3",
+          "date": "2026-12-31T15:19:43Z",
+          "localizedDescription": "Samae 3.9.3\n\nThis release collects the changelogs from 3.9.2 through 3.9.3; the previous published release was 3.9.1.\n\n3.9.3\n\nPort JinSB 2.0.1 through 2.1.2 onto Samae Native Runtime; keep 3.9.2's Icon Themes fixes.\n\n- New compiled tweaks. Add RealActionButton (one and two Action-button presses, with separate app/shortcut targets), ClipLog (copied-text/image history opened from the keyboard or the Action button) and Themes (SnowBoard/Anemone icon themes from Documents/Themes). Add their schemas to the Tweaks tab and regenerate the app engines. ClipLog reads the pasteboard off SpringBoard's main thread, preserves picked images without a file address, and the new tweaks use the shared timer and preference runtime.\n- Atria, 2nd and NetHUD. Atria gets Home Screen/folder/App Library label switches plus welcome-text and weather-icon switches. Its App Library falls back to the stock layout provider when the tweak arrives late. 2nd leaves two-line clock text alone; NetHUD applies the last colour of a quick burst instead of the first.\n- Injection on a different shared-cache address. App targets that map the system libraries elsewhere (WeChat on A15 and later) now get relocated shared-cache pointers in both directions, and app injection finds their system libraries. The 27.0.1 lock swap checks the known stack depth first, cutting the time the task lock is held. Early 27.0 beta ANE errors reported as Program load failure (0x10004) are accepted as the pinned post-store reject.\n- Lower battery use. The call pump waits on the result word for the target's wake-up instead of polling every 0.5 ms, with fallback if wake-ups fail. Tweak and JavaScript timers rest while the display is off. The keep-alive assertion asks RunningBoard for stronger termination resistance and a jetsam priority.\n- Model-copy cleanup. Remember models loaded or compiled with an ANE statistics mask and purge their copies through the ANE client after the kernel session. The native Log tab gains a trash button that asks iOS to run its dangling-model cleanup, warns that it can take minutes, and logs free space at one, three, five and ten minutes. iOS keeps copies younger than a day...",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.3/Samae_3.9.3.ipa",
+          "size": 21661201,
+          "buildVersion": "38",
           "minOSVersion": "26.0",
-          "sha256": "afa4c1d3398d57ca87e04a688cca5b4f9d50077a252e97db12fc105b28e45187"
+          "sha256": "c3a85b1f6e0c9d0d9b2480b4b2181b148a2b309d428dc0e15263613e4a108660"
         }
       ],
       "subtitle": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon..."
@@ -769,20 +769,20 @@
       "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/whykang-ssts--android.png",
       "tintColor": "#007AFF",
       "category": "other",
-      "version": "6.1",
-      "versionDate": "2026-12-20T03:59:50Z",
-      "downloadURL": "https://github.com/whykang/ssts--Android/releases/download/v6.1/ssts-ios-6.1-unsigned.ipa",
-      "size": 17141317,
+      "version": "6.2",
+      "versionDate": "2027-01-01T02:21:37Z",
+      "downloadURL": "https://github.com/whykang/ssts--Android/releases/download/v6.2/ssts-ios-6.2-unsigned.ipa",
+      "size": 17243622,
       "versions": [
         {
-          "version": "6.1",
-          "date": "2026-12-20T03:59:50Z",
-          "localizedDescription": "为了更好的持续维护本软件，本版本开始加入了 pro 用户专属功能。\n\n🎧 播放体验\n\n- 全新设计播放界面，优化操作布局与视觉效果。\n- 新增播放器主题，支持经典、沉浸、黑胶、极简、文稿五种风格，经典模式免费，其他主题为 Pro 专属。\n- 新增高级音效，提供多种听感选择。【Pro】\n- 新增智能识别并跳过片头片尾，保留手动设置。【Pro】\n- 优化跳过静音算法，减少轻声、呼吸声及句尾被误删的问题。\n- 新增通知栏按钮布局，支持默认、听书、切集三种模式。\n- 优化循环播放按钮及章节切换体验。\n\n📝 智能文稿\n\n- 新增音频文稿识别功能，支持普通话、粤语、英语、日语及自动识别。\n- 支持文稿实时滚动、同步高亮、点击文字跳转播放。\n- 支持文稿搜索及全书搜索。\n- 支持优先读取已有字幕和内嵌歌词，不消耗识别次数。\n- 支持打开文稿时自动识别，可手动关闭。\n- 支持 HLS 分段点播音频识别，优先识别当前播放位置附近的内容。\n- 识别模型按需下载。\n- 普通用户可免费体验 3 次文稿识别。\n- 无限次文稿识别。【Pro】\n\n☁️ 网盘与阅读\n\n- 新增迅雷云盘支持。\n- 优化网盘登录页面及显示适配。\n- 优化网盘在线播放稳定性。\n- 增强 EPUB 电子书解析能力，提升本地及网盘电子书兼容性。\n\n🎨 界面优化\n\n- 优化书架首页、迷你播放器及底部导航栏。\n- 优化章节目录、定时关闭、倍速和音量弹窗。\n- 精简设置页面，减少冗余说明。\n- 优化小屏幕及大字号显示效果。\n\n🛠️ 性能优化与问题修复\n\n- 优化应用启动速度，减少启动白屏时间。\n- 优化页面加载及列表滚动流畅度。\n- 修复按集定时关闭可能导致的闪退问题。\n- 修复部分音源反复加载、暂停及循环重试问题。\n- 修复朗读过程中异常暂停及崩溃问题。\n- 优化后台播放稳定性。\n- 修复其他已知问题，提升整体使用体验。",
-          "downloadURL": "https://github.com/whykang/ssts--Android/releases/download/v6.1/ssts-ios-6.1-unsigned.ipa",
-          "size": 17141317,
-          "buildVersion": "11",
+          "version": "6.2",
+          "date": "2027-01-01T02:21:37Z",
+          "localizedDescription": "修复已知问题",
+          "downloadURL": "https://github.com/whykang/ssts--Android/releases/download/v6.2/ssts-ios-6.2-unsigned.ipa",
+          "size": 17243622,
+          "buildVersion": "12",
           "minOSVersion": "15.0",
-          "sha256": "e3e7e85d66e0bf75e982cd4bfa588eef4de75e1a0e7f3bcd0aae02b93f73dac6"
+          "sha256": "51c52532193c29052ad57b139772af244424a6ec7e4888d65328b652ab9f2d19"
         }
       ],
       "subtitle": "随身听书 安卓和iOS版 —— 一个聚合听书工具，支持自定义源"
