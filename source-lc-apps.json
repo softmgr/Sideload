@@ -67,20 +67,20 @@
       "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/pxx917144686-app.png",
       "tintColor": "#007AFF",
       "category": "other",
-      "version": "3.4.0",
-      "versionDate": "2027-01-01T07:40:02Z",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.4.0/APP_3.4.0.ipa",
-      "size": 69461021,
+      "version": "3.4.1",
+      "versionDate": "2027-01-02T07:21:00Z",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.4.1/APP_3.4.1.ipa",
+      "size": 69492440,
       "versions": [
         {
-          "version": "3.4.0",
-          "date": "2027-01-01T07:40:02Z",
-          "localizedDescription": "1.新增：搜索页-搜索结果-显示：版本更新内容+文件大小",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.4.0/APP_3.4.0.ipa",
-          "size": 69461021,
+          "version": "3.4.1",
+          "date": "2027-01-02T07:21:00Z",
+          "localizedDescription": "Apple 2027-01-01 新规则，登录接口直接拒绝所有携带序列号 C02000000000 的请求，返回 -20970\n\n1.修复：Apple ID 登录\n2.修复：TF页下载ipa，在下载页面，出现界面显示问题\n3.新增：TF页-历史Build，更新内容，三行显示 与“更多”按钮",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.4.1/APP_3.4.1.ipa",
+          "size": 69492440,
           "buildVersion": "1",
           "minOSVersion": "17.0",
-          "sha256": "194ff54be75fd7e7b6a12f0671aa6851d6754c900aa26090136ee2eb6ccfb25b"
+          "sha256": "b169ffb3c9d976068701a9e39b2308c62e44e110501b90b2d5ef4d369d320efa"
         }
       ],
       "subtitle": "多区账号切换、应用降级、IPA提取与签名助手"
@@ -115,24 +115,24 @@
       "name": "哔哩哔哩",
       "bundleIdentifier": "tv.danmaku.bilianime",
       "developerName": "TouchFriend",
-      "localizedDescription": "系统版本要求：iOS 13.0+\n一个通过 iOS 逆向分析实现的 无广告版哔哩哔哩 客户端，感谢使用，欢迎Star。",
+      "localizedDescription": "系统版本要求：iOS 15.0+\n一个通过 iOS 逆向分析实现的 无广告版哔哩哔哩 客户端，感谢使用，欢迎Star。",
       "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/touchfriend-bilibilimapp.png",
       "tintColor": "#007AFF",
       "category": "other",
-      "version": "8.89.0",
+      "version": "9.24.0",
       "versionDate": "2027-01-01T08:04:34Z",
-      "downloadURL": "https://github.com/TouchFriend/BiliBiliMApp/releases/download/4.0.0/BiliBiliMApp_8.89.0.v4.0.0.ipa",
-      "size": 280133757,
+      "downloadURL": "https://github.com/TouchFriend/BiliBiliMApp/releases/download/4.0.0/BiliBiliMApp_9.24.0.v4.0.0.ipa",
+      "size": 388494818,
       "versions": [
         {
-          "version": "8.89.0",
+          "version": "9.24.0",
           "date": "2027-01-01T08:04:34Z",
           "localizedDescription": "功能\n- 适配9.24.0版本\n- 移除活动版块，比如跨年晚会\n- 8.89.0版本适配三倍速\n\n修复\n- 修复[未登录-点击我的]闪退问题",
-          "downloadURL": "https://github.com/TouchFriend/BiliBiliMApp/releases/download/4.0.0/BiliBiliMApp_8.89.0.v4.0.0.ipa",
-          "size": 280133757,
-          "buildVersion": "88900100",
-          "minOSVersion": "13.0",
-          "sha256": "bcc957e3f990f28415842505aab6c2ba7c63d120266bc166428cad14c526e910"
+          "downloadURL": "https://github.com/TouchFriend/BiliBiliMApp/releases/download/4.0.0/BiliBiliMApp_9.24.0.v4.0.0.ipa",
+          "size": 388494818,
+          "buildVersion": "92400100",
+          "minOSVersion": "15.0",
+          "sha256": "cb6732474e60bf80a9e0eed8b5a527fb19566bd30f29e9e1665c5344c3855f56"
         }
       ],
       "subtitle": "一个通过 iOS 逆向分析实现的 无广告版哔哩哔哩 客户端，感谢使用，欢迎Star。"
@@ -146,19 +146,19 @@
       "tintColor": "#007AFF",
       "category": "other",
       "version": "1.3.5",
-      "versionDate": "2027-01-01T06:30:17Z",
-      "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.5%2B2/BiliSail-1.3.5%2B2-ios-arm64-unsigned.ipa",
-      "size": 49595076,
+      "versionDate": "2027-01-01T17:20:16Z",
+      "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.5%2B4/BiliSail-1.3.5%2B4-ios-arm64-unsigned.ipa",
+      "size": 32853733,
       "versions": [
         {
           "version": "1.3.5",
-          "date": "2027-01-01T06:30:17Z",
-          "localizedDescription": "⚠️ 重要提醒\n\n重要版本更新！！！各平台支持原生分层输出，高清晰度、HDR、杜比视界性能大幅优化，设置 → 画质与声音 → 视频输出开启，同时加入插帧、超分辨率，建议更新\n\nBiliSail 1.3.5+2 · 跨端续播、弹幕互动与收藏夹 ⛵\n\n本次汇总自 1.3.5+0 以来的更新。登录后重新打开视频会优先从云端进度续播。视频、精选和上下滑观看支持弹幕互动，收藏视频时可以直接新建收藏夹，快速设置也加入了更多播放和画质选项。\n\n🎬 播放与跨端续播\n\n- 优先使用云端进度 开启「记住播放进度」后，登录用户新打开视频、影视或课程时优先使用云端进度。直接进入番剧详情时，也会优先续播云端记录中仍可播放的剧集。读取进度时可先起播。云端读取失败时沿用本地进度，等实际播放推进后再恢复上报，暂停、退出或切换视频时提交最新位置。反馈 #305\n- Android 小窗与分屏全屏 修复系统小窗和分屏内点击全屏时可能漏发方向请求的问题。播放器会铺满当前窗口，能否在多窗口内旋转仍由系统决定。\n\n💬 弹幕与直播\n\n- 弹幕互动 在「设置 → 弹幕」或播放器的弹幕设置中开启「弹幕互动」，即可点按、右键或悬停弹幕打开菜单。支持普通播放、全屏、精选和上下滑观看。可复制弹幕全文，登录后可对符合条件的点播弹幕点赞或举报。该功能默认关闭。\n- 直播醒目留言 聊天顶部的 SC 气泡和展开详情会在倒计时结束后收起。开启「长期保留 SC」时，仍可在 SC 页查看本次观看期间最近 100 条留言。SC 页默认跟随最新留言，向上滚动时保留阅读位置，回到底部后继续跟随。\n\n🧭 收藏、搜索与快速设置\n\n- 新建收藏夹 视频的「收藏到」弹窗和「我的 → 我的收藏 → 我创建的收藏夹」都能新建收藏夹，可填写简介并选择公开或私密。在弹窗里新建的收藏夹会置顶并勾选，点「保存」即可将当前视频加入其中。\n- 收藏夹双列布局 「收藏到」弹窗在宽度足够时显示两列，窄屏显示单列，调整窗口大小时保留勾选。反馈 #306\n- 搜索分区 修复综合搜索与视频搜索中选择「时尚」或「美食」时可能筛到错误分区的问题。\n- 快速设置 支持预览推荐筛选和弹幕滚动速度，并可设置带货内容过滤、精选自动播放和连播、移动端全屏方向、视频输出、超分辨率与默认音量。点确认后统一应用。\n\n🛠️ 更新与打包\n\n- 更新提醒 自动检查失败后，下次启动会重试。点「稍后再说」后，次日启动时仍可收到提醒。点「跳过此版本」可关闭该完整版本的自动提醒，仍可手动检查更新。\n- Windows MSIX 更新 修复部分 Windows 10 设备从应用内打开已下载的 MSIX 时提示解析失败的问题。从旧版升级时若仍遇到此提示，可选择「另存为」再手动安装。\n- 构建流程 并行运行平台构建、测试和打包任务，复用固定版本的 Windows 视频 SDK、Flutter 引擎及封装库缓存，减少重复构建与下载。\n\n完整更新范围：v1.3.5+0 → v1.3.5+2\n\n国内下载：夸克网盘\n\n📦 构建与安装说明\n\n- 源码提交：a9bec032d4b3cbc75426b44435cd8be65ff74e55\n- Flutter stable；各平台 SDK、签名信息及 mux 源码归档见 Actions 构建记录 中所列的来源构建产物。\n- BiliSail-1.3.5+2-release-bundle.zip 汇总本次所选平台的安装包、签名公钥证书、构建信息、mux 源码归档、SHA-256 校验文件与第三方说明，可一次下载。\n- Windows 同时提供 MSIX、MSI 和 EXE 安装包；EXE 内嵌同一 MSI，任选一种安装。MSI 向导可选择安装目录，EXE 通过 Options → Browse 选择，升级默认沿用原目录。三者复用同一签名证书，测试签名需先信任包旁的 .cer。\n- Android 复用仓库配置的固定 release keystore；macOS 仅 ad-hoc 签名，未 notarize。\n- macOS 分别提供 Apple Silicon arm64 与 Intel x64 DMG，按芯片选择；打开后将 BiliSail.app 拖到 Applications 安装。\n- iOS 提供 arm64 未签名 IPA，安装前须使用自己的 Apple 证书及 provisioning profile 签名。\n- Linux x64 提供 AppImage、DEB 和 Flatpak。AppImage 和 DEB 以 Ubuntu 24.04 为基线，可在下载目录运行 sudo apt install ./BiliSail-1.3.5+2-linux-x64.deb 安装 DEB。Flatpak 使用 Freedesktop 25.08 runtime。优先使用原生 Wayland，兼容 X11 桌面。登录需可用的系统 Secret Service。...",
-          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.5%2B2/BiliSail-1.3.5%2B2-ios-arm64-unsigned.ipa",
-          "size": 49595076,
-          "buildVersion": "2",
+          "date": "2027-01-01T17:20:16Z",
+          "localizedDescription": "⚠️ 重要提醒\n\n重要版本更新！！！各平台支持原生分层输出，高清晰度、HDR、杜比视界性能大幅优化，设置 → 画质与声音 → 视频输出开启，同时加入插帧、超分辨率，建议更新\n\nBiliSail 1.3.5+4 · 剪贴板播放链接、字幕偏好与播放页布局 ⛵\n\n本次汇总自 1.3.5+2 以来的更新。复制哔哩哔哩链接后，切回哔帆即可确认打开。你可以选择何时自动显示 AI 字幕，在快速设置里预览不同宽度的播放页，也可以让精选视频的标题和互动按钮随播放控件一起隐藏。\n\n🔗 剪贴板与快速设置\n\n- 识别播放链接 启动或切回应用时，哔帆会在本地识别剪贴板中的视频、直播、影视和课程链接，也支持 BV 号、AV 号和分享文案中的 b23.tv 短链。确认后才联网解析或打开，并保留链接中有效的分 P 和播放时间。\n- 剪贴板访问 这项功能默认开启，手机系统可能提示剪贴板访问。可在「设置 → 导航与布局 → 工作区」关闭「自动识别剪贴板播放链接」。电视设备和电视模式下不会自动读取。\n- 播放页布局预览 在「快速设置 → 播放页布局」中拖动「示例页宽」，可对比上下布局和左右分栏的效果。视频、番剧、课程和直播可分别设置标题与简介的位置，也可统一调整分栏起始宽度、右侧栏宽度和是否自动收起。确认后才保存。\n\n🎬 字幕与播放界面\n\n- 自动开启字幕 在「设置 → 弹幕与字幕」、播放器设置或快速设置中，可选「默认不显示字幕」「优先选择非 AI 字幕」「跳过 AI 字幕」或「静音下允许 AI 字幕」。升级前已开启自动字幕的用户会默认选择「优先选择非 AI 字幕」，只有 AI 字幕时仍会显示。原来关闭的保持关闭。\n- 静音下允许 AI 字幕 选用此项后，有非 AI 字幕时优先显示。只有 AI 字幕时，会在加载字幕或更改偏好时检查是否静音。播放中单独调节音量不会切换当前字幕。\n- 精选与上下滑 在「设置 → 播放界面与手势 → 画面控件」中，可将作者、标题和互动按钮设为「默认显示」「默认隐藏」或「跟随播放控件」。用眼睛按钮临时切换后，在当前页面上下滑动或进出全屏都会保留选择。反馈 #308\n- 窄屏播放控件 普通播放和全屏都会按可用宽度排列按钮。底栏优先保留播放、时间和全屏等常用操作，放不下的选集、清晰度和倍速等可在顶部「更多播放选项」中找到。\n- 原生分层画面 修复调整窗口大小时，画面边缘偶尔露出一条背景色细线的问题。\n\n💬 弹幕与交互\n\n- 弹幕选择 开启弹幕互动后，经过播放器顶栏标题、时间和电量等位置的弹幕也能点选。鼠标悬停菜单会在指针附近展开，移向菜单时位置保持固定。\n- 精选弹幕输入 修复点击弹幕输入框时，当前视频可能跟着向下一条滑动的问题。\n- 弹幕过滤与加载 加快点播和直播的屏蔽词匹配，减少密集点播弹幕的解析和排序耗时。同一时刻的弹幕仍按原顺序显示。\n\n🛠️ 字体与应用更新\n\n- 字体调整 移除内置 HarmonyOS Sans。原先使用该内置字体的界面、弹幕或字幕会自动改用抖音美好体，升级后会提示一次具体变更。其他字体选择保持不变，包括自行安装的同名字体。\n- 应用内更新 窄屏下更新弹窗的操作按钮会自动换行。下载速度按实际速率切换显示单位，低速下载时也能看清进度。\n\n完整更新范围：v1.3.5+2 → v1.3.5+4\n\n国内下载：夸克网盘\n\n📦 构建与安装说明\n\n- 源码提交：0e08fc6e473190a2d5f63824188acad2bc46ffc3\n- Flutter stable；各平台 SDK、签名信息及 mux 源码归档见 Actions 构建记录 中所列的来源构建产物。\n- BiliSail-1.3.5+4-release-bundle.zip 汇总本次所选平台的安装包、签名公钥证书、构建信息、mux 源码归档、SHA-256 校验文件与第三方说明，可一次下载。\n- Windows 同时提供 MSIX、MSI 和 EXE 安装包；EXE 内嵌同一 MSI，任选一种安装。MSI 向导可选择安装目录，EXE 通过 Options → Browse 选择，升级默认沿用原目录。三者复用同一签名证书，测试签名需先信任包旁的 .cer。\n- Android 复用仓库配置的固定 release keystore；macOS 仅 ad-hoc 签名，未 notarize。\n- macOS 分别提供 Apple Silicon arm64 与 Intel x64 DMG，按芯片选择；打开后将 BiliSail.app 拖到 Applications 安装。\n- iOS 提供 arm64 未签名 IPA，安装前须使用自己的 Apple 证书及 provisioning profile 签名。\n- Linux x64 提供 AppImage、DEB 和 Flatpak。AppImage 和 DEB 以 Ubuntu 24.04 为基线，可在下载目录运行 sudo apt install ./BiliSail-1.3.5+4-linux-x64.deb 安装 DEB。Flatpak 使用 Freedesktop 25.08 runtime。优先使用原生 Wayland，兼容 X11 桌面。登录需可用的系统 Secret Service。...",
+          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.5%2B4/BiliSail-1.3.5%2B4-ios-arm64-unsigned.ipa",
+          "size": 32853733,
+          "buildVersion": "4",
           "minOSVersion": "15.0",
-          "sha256": "04edce7bd28a4bbfb44e1f7258a4450ba94f4922890b0667759fe7c990621fb6"
+          "sha256": "d92c63aa2cffc6ee18160de8a3a61149ba9ef7fc0b17d514bcb54caf8385440f"
         }
       ],
       "subtitle": "哔帆 · 开源跨平台B站第三方客户端，支持 Windows、macOS、Linux、Android、Android TV 和..."
@@ -510,19 +510,19 @@
       "tintColor": "#007AFF",
       "category": "other",
       "version": "13.5.1",
-      "versionDate": "2026-12-26T04:49:41Z",
-      "downloadURL": "https://github.com/NextAlone/Nagram-iOS/releases/download/v13.5.1-283676/Nagram-13.5.1-283676.ipa",
-      "size": 138294479,
+      "versionDate": "2027-01-02T01:03:47Z",
+      "downloadURL": "https://github.com/NextAlone/Nagram-iOS/releases/download/v13.5.1-283727/Nagram-13.5.1-283727.ipa",
+      "size": 138333511,
       "versions": [
         {
           "version": "13.5.1",
-          "date": "2026-12-26T04:49:41Z",
-          "localizedDescription": "新增\n\n- 设置-Nagram-聊天 新增「隐藏频道发送 Star 表情回应」与「发送 Star 表情回应前确认」开关（需要 Telegram Premium）。\n\n修复\n\n- 「对话列表」 | 滑动露出操作栏后切换文件夹时，行内容溢出到相邻文件夹、界面错位及切回后操作栏未自动收起的问题；\n- 「对话列表」 | 打开话题群组返回后，相邻文件夹右侧边缘残留高亮色块的问题；\n- 「对话列表」 | 下拉刷新回弹时顶部分组文件夹选中胶囊圆角丢失变方的问题；\n- 「全部会话」 | 隐藏「全部会话」文件夹后，长按底栏聊天按钮选择「所有聊天」无法进入的问题；\n- 「发言身份」 | 切换发言身份的选择浮窗重复弹出且旧弹窗不消失的问题；\n- 「自动翻译」 | 开启自动翻译的频道每次进入都会重新翻译最后一条消息的问题；\n- 「底栏」 | iPad 端底栏标签显示设置未生效的问题。\n\n安装\n\n- TestFlight：直接安装，自动更新，推荐使用。\n- IPA：频道里的 IPA 没有签名，不能直接安装。需要用自己的证书签名后侧载（如 AltStore、SideStore、Sideloadly、TrollStore）。自行签名的安装包收不到推送通知，扩展（分享、小组件等）是否可用取决于签名方式。",
-          "downloadURL": "https://github.com/NextAlone/Nagram-iOS/releases/download/v13.5.1-283676/Nagram-13.5.1-283676.ipa",
-          "size": 138294479,
-          "buildVersion": "283676",
+          "date": "2027-01-02T01:03:47Z",
+          "localizedDescription": "新增\n\n- 设置-Nagram-消息-发送-转发与分享弹窗 新增自定义转发与分享弹窗样式配置，支持全局与按场景（聊天消息、快捷转发、媒体画廊与音频、链接与其它分享）选择底部头像宫格或全屏聊天列表，并可单独控制文件夹分组、联系人、外部分享及列表单选直接发送。\n- 设置-Nagram-消息-通知 新增「置顶消息通知」开关，关闭后静音群组内的置顶消息不再强制触发通知。\n\n安装\n\n- TestFlight：直接安装，自动更新，推荐使用。\n- IPA：频道里的 IPA 没有签名，不能直接安装。需要用自己的证书签名后侧载（如 AltStore、SideStore、Sideloadly、TrollStore）。自行签名的安装包收不到推送通知，扩展（分享、小组件等）是否可用取决于签名方式。",
+          "downloadURL": "https://github.com/NextAlone/Nagram-iOS/releases/download/v13.5.1-283727/Nagram-13.5.1-283727.ipa",
+          "size": 138333511,
+          "buildVersion": "283727",
           "minOSVersion": "15.0",
-          "sha256": "367d82f9bfec6ce7745eac08efb35bb830650d2933c4c745c3c57699a6bbb78d"
+          "sha256": "4b9788473c503b6e5a7c3ddf7d9de1ea0ef6c1d19f67d4a1d7752aa74402dc27"
         }
       ],
       "subtitle": "基于 Telegram-iOS 官方源码的第三方增强分支，面向中文用户做功能增强与隐私强化"
@@ -557,27 +557,27 @@
       "name": "pikapika",
       "bundleIdentifier": "opensource.pikapika",
       "developerName": "ComicSparks",
-      "localizedDescription": "系统版本要求：iOS 13.0+\nbika 哔咔 全平台客户端。A comic browser，support Android / iOS / MacOS / Windows / Linux.",
+      "localizedDescription": "系统版本要求：iOS 15.1+\nbika 哔咔 全平台客户端。支持Ai上色。A comic browser，support Android / iOS / MacOS / Windows / Linux.",
       "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/comicsparks-pikapika.png",
       "tintColor": "#007AFF",
       "category": "other",
-      "version": "1.8.32",
-      "versionDate": "2026-12-19T12:08:32Z",
-      "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.32/pikapika-v1.8.32-ios_nosign-flutter_3.38.4.ipa",
-      "size": 22241531,
+      "version": "1.8.34",
+      "versionDate": "2027-01-02T06:00:39Z",
+      "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.34/pikapika-v1.8.34-ios_nosign-flutter_3.38.4.ipa",
+      "size": 32933609,
       "versions": [
         {
-          "version": "1.8.32",
-          "date": "2026-12-19T12:08:32Z",
-          "localizedDescription": "心浮气躁不宜起飞: 不会打开软件 / 不知道怎么发电 就仔细看当前页面的中文 / 有疑问先搜issues\n\n若在软件里点了“网络加速”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\n\nThe author will not publish this software’s source code or build artifacts through any channel other than GitHub. This project is provided solely for programming communication and learning purposes. Please comply with all applicable laws and regulations in your jurisdiction. The author assumes no responsibility for any actions or consequences arising from your downloading, using, or distributing the source code or build artifacts of this project; any resulting legal disputes or liabilities shall be borne solely by you.\n\n作者不会在 GitHub 以外的任何渠道发布本软件的源代码或构建产物。本项目仅用于编程交流与学习之目的。请您遵守所在地适用的法律法规。对于您下载、使用、传播本项目源代码或构建产物所引发的任何行为与后果，作者不承担任何责任；由此产生的任何法律纠纷或责任均由您自行承担。\n\n作者は、GitHub 以外のいかなる手段でも本ソフトウェアのソースコードまたはビルド成果物を公開しません。本プロジェクトは、プログラミングに関する交流および学習目的のみに提供されます。居住地域で適用される法令を遵守してください。本プロジェクトのソースコードまたはビルド成果物のダウンロード、使用、配布等に起因する一切の行為および結果について、作者は責任を負いません。これにより生じたいかなる法的紛争または責任も、利用者ご自身が負担するものとします。\n\n작성자는 GitHub 이외의 어떠한 경로로도 본 소프트웨어의 소스 코드 및 빌드 산출물을 배포하지 않습니다. 본 프로젝트는 프로그래밍 교류 및 학습 목적에 한하여 제공됩니다. 거주 지역의 관련 법률 및 규정을 준수하시기 바랍니다. 본 프로젝트의 소스 코드 또는 빌드 산출물을 다운로드, 사용, 배포하는 행위로 인해 발생하는 모든 행위 및 결과에 대해 작성자는 어떠한 책임도 지지 않으며, 이로 인해 발생하는 모든 법적 분쟁 및 책임은 전적으로 사용자 본인에게 있습니다.\n\nEl autor no publicará el código fuente ni los artefactos de compilación de este software por ningún canal distinto de GitHub. Este proyecto se proporciona únicamente con fines de comunicación y aprendizaje de programación. Cumpla las leyes y normativas aplicables en su jurisdicción. El autor no asume responsabilidad alguna por las acciones o consecuencias derivadas de la descarga, uso o distribución del código fuente o de los artefactos de compilación de este proyecto; cualquier disputa o responsabilidad legal resultante será asumida exclusivamente por usted.\n\nL’auteur ne publiera pas le code source ni les artefacts de compilation de ce logiciel par un autre canal que GitHub. Ce projet est fourni uniquement à des fins d’échange et d’apprentissage en programmation. Veuillez respecter les lois et réglementations applicables dans votre juridiction. L’auteur décline toute responsabilité quant aux actes ou conséquences résultant du téléchargement, de l’utilisation ou de la diffusion du code source ou des artefacts de compilation de ce projet ; tout litige ou toute responsabilité juridique en découlant sera entièrement à votre charge...",
-          "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.32/pikapika-v1.8.32-ios_nosign-flutter_3.38.4.ipa",
-          "size": 22241531,
-          "buildVersion": "55",
-          "minOSVersion": "13.0",
-          "sha256": "860d813958cd24f2b9f74b27ac79a78d041ecf10878d0a15057e907bbf757ea5"
+          "version": "1.8.34",
+          "date": "2027-01-02T06:00:39Z",
+          "localizedDescription": "心浮气躁不宜起飞: 不会打开软件 / 不知道怎么发电 就仔细看当前页面的中文 / 有疑问先搜issues\n\n若在软件里点了“网络加速”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\n\n禁止商用大模型参考仓库\nManga Light Colorizer，sharky172/manga-light-colorizer，CC BY-NC-SA 4.0\nNLLB-200 distilled 600M，Xenova/nllb-200-distilled-600M，CC-BY-NC-4.0\n\nThe author will not publish this software’s source code or build artifacts through any channel other than GitHub. This project is provided solely for programming communication and learning purposes. Please comply with all applicable laws and regulations in your jurisdiction. The author assumes no responsibility for any actions or consequences arising from your downloading, using, or distributing the source code or build artifacts of this project; any resulting legal disputes or liabilities shall be borne solely by you.\n\n作者不会在 GitHub 以外的任何渠道发布本软件的源代码或构建产物。本项目仅用于编程交流与学习之目的。请您遵守所在地适用的法律法规。对于您下载、使用、传播本项目源代码或构建产物所引发的任何行为与后果，作者不承担任何责任；由此产生的任何法律纠纷或责任均由您自行承担。\n\n作者は、GitHub 以外のいかなる手段でも本ソフトウェアのソースコードまたはビルド成果物を公開しません。本プロジェクトは、プログラミングに関する交流および学習目的のみに提供されます。居住地域で適用される法令を遵守してください。本プロジェクトのソースコードまたはビルド成果物のダウンロード、使用、配布等に起因する一切の行為および結果について、作者は責任を負いません。これにより生じたいかなる法的紛争または責任も、利用者ご自身が負担するものとします。\n\n작성자는 GitHub 이외의 어떠한 경로로도 본 소프트웨어의 소스 코드 및 빌드 산출물을 배포하지 않습니다. 본 프로젝트는 프로그래밍 교류 및 학습 목적에 한하여 제공됩니다. 거주 지역의 관련 법률 및 규정을 준수하시기 바랍니다. 본 프로젝트의 소스 코드 또는 빌드 산출물을 다운로드, 사용, 배포하는 행위로 인해 발생하는 모든 행위 및 결과에 대해 작성자는 어떠한 책임도 지지 않으며, 이로 인해 발생하는 모든 법적 분쟁 및 책임은 전적으로 사용자 본인에게 있습니다.\n\nEl autor no publicará el código fuente ni los artefactos de compilación de este software por ningún canal distinto de GitHub. Este proyecto se proporciona únicamente con fines de comunicación y aprendizaje de programación. Cumpla las leyes y normativas aplicables en su jurisdicción. El autor no asume responsabilidad alguna por las acciones o consecuencias derivadas de la descarga, uso o distribución del código fuente o de los artefactos de compilación de este proyecto; cualquier disputa o responsabilidad legal resultante será asumida exclusivamente por usted.\n\nL’auteur ne publiera pas le code source ni les artefacts de compilation de ce logiciel par un autre canal que GitHub. Ce projet est fourni uniquement à des fins d’échange et d’apprentissage en programmation. Veuillez respecter les lois et réglementations applicables dans votre juridiction. L’auteur décline toute responsabilité quant aux actes ou conséquences résultant du téléchargement, de l’utilisation ou de la diffusion du code source ou des artefacts de compilation de ce projet ; tout litige ou toute responsabilité juridique en découlant sera entièrement à votre charge...",
+          "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.34/pikapika-v1.8.34-ios_nosign-flutter_3.38.4.ipa",
+          "size": 32933609,
+          "buildVersion": "57",
+          "minOSVersion": "15.1",
+          "sha256": "612d2b14345d048371eac79af2fb65ba87f6edd008debafb334580472be49b76"
         }
       ],
-      "subtitle": "bika 哔咔 全平台客户端。A comic browser，support Android / iOS / MacOS / Windows / Linux."
+      "subtitle": "bika 哔咔 全平台客户端。支持Ai上色。A comic browser，support Android / iOS / MacOS /..."
     },
     {
       "name": "PiliPlus",
@@ -743,20 +743,20 @@
       "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/mikasa-san-samae.png",
       "tintColor": "#007AFF",
       "category": "other",
-      "version": "3.9.3",
-      "versionDate": "2026-12-31T15:19:43Z",
-      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.3/Samae_3.9.3.ipa",
-      "size": 21661201,
+      "version": "3.9.11",
+      "versionDate": "2027-01-02T04:52:51Z",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.11/Samae_3.9.11.ipa",
+      "size": 22918640,
       "versions": [
         {
-          "version": "3.9.3",
-          "date": "2026-12-31T15:19:43Z",
-          "localizedDescription": "Samae 3.9.3\n\nThis release collects the changelogs from 3.9.2 through 3.9.3; the previous published release was 3.9.1.\n\n3.9.3\n\nPort JinSB 2.0.1 through 2.1.2 onto Samae Native Runtime; keep 3.9.2's Icon Themes fixes.\n\n- New compiled tweaks. Add RealActionButton (one and two Action-button presses, with separate app/shortcut targets), ClipLog (copied-text/image history opened from the keyboard or the Action button) and Themes (SnowBoard/Anemone icon themes from Documents/Themes). Add their schemas to the Tweaks tab and regenerate the app engines. ClipLog reads the pasteboard off SpringBoard's main thread, preserves picked images without a file address, and the new tweaks use the shared timer and preference runtime.\n- Atria, 2nd and NetHUD. Atria gets Home Screen/folder/App Library label switches plus welcome-text and weather-icon switches. Its App Library falls back to the stock layout provider when the tweak arrives late. 2nd leaves two-line clock text alone; NetHUD applies the last colour of a quick burst instead of the first.\n- Injection on a different shared-cache address. App targets that map the system libraries elsewhere (WeChat on A15 and later) now get relocated shared-cache pointers in both directions, and app injection finds their system libraries. The 27.0.1 lock swap checks the known stack depth first, cutting the time the task lock is held. Early 27.0 beta ANE errors reported as Program load failure (0x10004) are accepted as the pinned post-store reject.\n- Lower battery use. The call pump waits on the result word for the target's wake-up instead of polling every 0.5 ms, with fallback if wake-ups fail. Tweak and JavaScript timers rest while the display is off. The keep-alive assertion asks RunningBoard for stronger termination resistance and a jetsam priority.\n- Model-copy cleanup. Remember models loaded or compiled with an ANE statistics mask and purge their copies through the ANE client after the kernel session. The native Log tab gains a trash button that asks iOS to run its dangling-model cleanup, warns that it can take minutes, and logs free space at one, three, five and ten minutes. iOS keeps copies younger than a day...",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.3/Samae_3.9.3.ipa",
-          "size": 21661201,
-          "buildVersion": "38",
+          "version": "3.9.11",
+          "date": "2027-01-02T04:52:51Z",
+          "localizedDescription": "Samae 3.9.11\n\nFixes Icon Themes on iOS versions without Terminus (iOS 26 and 27.3–27.4 beta 1), with automatic carrier recovery and clearer helper errors. The previous published release was 3.9.10.\n\n3.9.11\n\nIcon Themes on iOS versions without Terminus (iOS 26 and iOS 27.3–27.4 beta 1) no longer tries the Terminus-only Assets.car engine. It now stays on the WebClips route and recovers from a stale carrier that leaves the hotd0g helper XPC interrupted.\n\n- No Assets.car attempt on non-Terminus iOS. The Icon Themes apply path already selected Terminus real icons only when Terminus was available; now the Advanced Real App Icon row is also hidden when SamaeTerminusAccess.isSupported is false. The Icon Themes screen explains that on those versions it creates WebClips through the hotd0g helper and does not modify Assets.car. The Terminus real-icon path on supported iOS 27.0–27.2.1 builds and the A18/M4 manual-start rule are unchanged.\n- Stale carrier recovery. A helper grant that fails with an interrupted or invalidated XPC connection (the screenshot's grant: blobswap: ...; hotd0g: ... error) now triggers Hotd0g.refreshCarrierForHelper(). It temporarily forgets the saved carrier, removes and recreates the visible Samae.carrier file in the app's Documents folder so iOS gives it a new FileProvider identifier, retries discovery up to five times while it is indexed, clears the storage-class grant/refusal cache on success, and retries the grant once. If every attempt fails the previous carrier bookmark is restored, so a manual carrier is never silently lost. A 20-second cooldown prevents a failed large batch from repeating the refresh for every icon.\n- Recovery is non-Terminus only. The refresh is skipped when Terminus owns the route and when a direct/WebClips-entitled build does not need the helper. Icon Theme file grants and storage-class grants all use the recovery wrapper.\n- Actionable helper errors. An unrecovered interrupted XPC error now tells the user to choose a carrier folder under On My iPhone in Settings → Access, and if it still fails, to re-sign Samae with a profile whose application identifier matches the bundle ID. The app no longer presents the raw interrupted-helper failure as if it were an icon/Assets.car error...",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.11/Samae_3.9.11.ipa",
+          "size": 22918640,
+          "buildVersion": "46",
           "minOSVersion": "26.0",
-          "sha256": "c3a85b1f6e0c9d0d9b2480b4b2181b148a2b309d428dc0e15263613e4a108660"
+          "sha256": "429d216fbae2d59886c59e6224d169fa850dbcec479cceb72f0dc07ab9bacc84"
         }
       ],
       "subtitle": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon..."
@@ -795,20 +795,20 @@
       "iconURL": "https://softmgr.github.io/Sideload/icons/lc-apps/infinityf4p-tiebapure-ios.png",
       "tintColor": "#007AFF",
       "category": "other",
-      "version": "1.5.1",
-      "versionDate": "2026-12-30T22:47:47Z",
-      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.1/TiebaPure-v1.5.1-unsigned.ipa",
-      "size": 9595357,
+      "version": "1.5.2",
+      "versionDate": "2027-01-01T15:01:21Z",
+      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.2/TiebaPure-v1.5.2-unsigned.ipa",
+      "size": 9727719,
       "versions": [
         {
-          "version": "1.5.1",
-          "date": "2026-12-30T22:47:47Z",
-          "localizedDescription": "这次更新\n\n- 修复 iOS 27 再点「首页」不刷新的问题。在推荐或热点列表点当前标签，回到顶部并刷新。正在看首页打开的帖子或搜索结果时，第一次点击先返回列表。\n- 切到后台再回来，保留原来的内容、热点分区和滚动位置。下拉刷新、工具栏刷新和已开启的每日签到仍然可用。\n- 适配 iPhone Duo。横向展开后可同时看列表和帖子，折回外屏、转屏或放大字号时能继续阅读。搜索、作者资料、楼中楼、回复草稿和附件可随窗口切换保留。\n- 修复从楼中楼的头像或昵称开始上滑时，手指松开后偶尔误进用户主页的问题。轻点头像仍能打开主页，滚动和下拉关闭保持原来的操作。\n- 修复偶尔点完楼中楼的「完成」后，灰色遮罩还挡着帖子、无法继续操作的问题。\n- 修复从链接进入指定回复时偶尔停在主楼的问题。开始滑动后，应用会停止自动定位。\n- 回复选图后，给缩略图和移除按钮留出空间，减少键盘弹出时的遮挡。添加、移除和重新打开草稿时会保留正文。\n- 修复点击标题框边缘后文字仍然输入正文的问题。改善小屏横向编辑、进吧页大字号操作和全屏图片居中。修复连续开合后工具栏按钮消失、返回网页后无法再次打开链接，以及恢复阅读位置的提示过早消失等问题。扩大「回到顶部」按钮，把提示放在回复栏上方，避免盖住楼层作者。\n- 把语音播放和视频切换声音时可能耗时的操作移出主线程，减少卡顿。关闭播放器、切到后台或断开耳机后，未完成的加载不会重新启动播放。修复发帖提示关闭时重复更新界面的问题。\n\n安装与校验\n\n适用于 iOS 16.4 及以上系统。下载 TiebaPure-v1.5.1-unsigned.ipa 后需自行签名。构建号 65，使用 Xcode 27.3 构建。Duo 相关验证使用苹果模拟器。\n\nSHA-256 为 ca69f34776ec9bc5110f380193f1cce1f1376597913cc57b756188c25737e6d4。\n\n版本说明和测试范围 · 全部代码变更",
-          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.1/TiebaPure-v1.5.1-unsigned.ipa",
-          "size": 9595357,
-          "buildVersion": "65",
+          "version": "1.5.2",
+          "date": "2027-01-01T15:01:21Z",
+          "localizedDescription": "我的回帖和草稿\n\n- 在「我的 → 我的回帖」点一条回复，可以回到原帖并定位到那一楼。回复在楼中楼里时，应用会打开父楼层，继续查找目标回复。翻页失败可以原地重试。\n- 删除回帖前会显示内容供你确认。如果贴吧没有明确返回结果，先刷新列表核对，避免重复删除。切换账号后，原来的删除操作会失效。\n- 「我的草稿」列出当前账号在这台设备上保存的草稿。点一条草稿就能回到对应的吧或帖子。重新保存后，旧的删除确认不会删掉新内容。\n\n阅读和编辑\n\n- 在 iPhone 12 mini 上使用标准字号时，回复筛选和排序现在能排在同一行。字号较大时会按可用空间分行。滑动楼中楼时，头像和昵称保持正常显示。\n- 改善他人主页的加载。资料缺失时，应用会用头像标识重试并核对作者身份。仍然读不到完整资料时，可以查看对方公开的帖子并重试。隐藏的帖子仍然不可见。\n- 修复快速编辑标题或正文时偶尔漏字的问题。刷新推荐列表后不再混入旧列表的尾部，翻页遇到重复内容会继续查找新帖。\n- 改善关注吧头像的显示，统一登录和获取操作凭据的请求。\n\n感谢 IamNewHands 提交的 #102 和 #103，也感谢 #104 和 #105 的反馈。\n\n安装与校验\n\n适用于 iOS 16.4 及以上系统。下载 TiebaPure-v1.5.2-unsigned.ipa 后需自行签名。构建号 66，使用 Xcode 27.3 构建。\n\n发帖、回帖和删除等操作使用非官方接口，可能存在账号风险。此次线上验证仅涉及读取，写操作使用离线测试数据。\n\nSHA-256 为 3cfb24663d7549d5cdf85ba423e2c09dad4e0e1af0a1d6de93c5844a42c32db2。\n\n全部代码变更",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.2/TiebaPure-v1.5.2-unsigned.ipa",
+          "size": 9727719,
+          "buildVersion": "66",
           "minOSVersion": "16.4",
-          "sha256": "ca69f34776ec9bc5110f380193f1cce1f1376597913cc57b756188c25737e6d4"
+          "sha256": "3cfb24663d7549d5cdf85ba423e2c09dad4e0e1af0a1d6de93c5844a42c32db2"
         }
       ],
       "subtitle": "原生 SwiftUI 构建的非官方贴吧 iOS 客户端，支持浏览、搜索、收藏、媒体查看与本地阅读记录。"
